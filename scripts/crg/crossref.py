@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import html
 import re
+import time
 import urllib.parse
 
 from crg import net
@@ -31,8 +32,18 @@ def strip_markup(text: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(_TAG_RE.sub(" ", text or ""))).strip()
 
 
+# Crossref asks public API users to stay at a few requests per second. A
+# first import of a long ORCID record makes ~100 calls in a row.
+MIN_INTERVAL_S = 0.5
+_last_call = [0.0]
+
+
 def fetch(doi: str) -> dict:
-    """Return the Crossref ``message`` for a DOI."""
+    """Return the Crossref ``message`` for a DOI, pacing calls MIN_INTERVAL_S apart."""
+    wait = _last_call[0] + MIN_INTERVAL_S - time.monotonic()
+    if wait > 0:
+        time.sleep(wait)
+    _last_call[0] = time.monotonic()
     data = net.get_json(f"https://api.crossref.org/works/{urllib.parse.quote(doi)}")
     if "message" not in data:
         raise CrgError(f"Crossref answer for {doi} has no 'message' field")
@@ -59,7 +70,7 @@ def to_page(msg: dict, source: str) -> tuple[str, dict, str]:
     titles = msg.get("title") or []
     if not titles:
         raise CrgError(f"Crossref record for {doi} has no title")
-    title = strip_markup(titles[0])
+    title = strip_markup(titles[0]).rstrip(".")
     authors = []
     for a in msg.get("author") or []:
         name = " ".join(x for x in (a.get("given"), a.get("family")) if x) or a.get("name")
@@ -91,7 +102,7 @@ def to_page(msg: dict, source: str) -> tuple[str, dict, str]:
         meta["preprint_only"] = True
     abstract = strip_markup(msg.get("abstract", ""))
     abstract = re.sub(r"^Abstract\s+", "", abstract)
-    body = abstract or "[Abstract not provided by Crossref. Add a short summary or leave this line out.]"
+    body = abstract  # empty when Crossref has no abstract; nothing placeholder-like reaches the page
     first_family = ((msg.get("author") or [{}])[0].get("family")) or authors[0].split()[-1]
     slug = f"{year}-{slugify(first_family, 2)}-{slugify(title, 5)}"
     return slug, meta, body

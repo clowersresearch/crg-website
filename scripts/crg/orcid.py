@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import re
+
 from crg import net
 from crg.crossref import normalize_doi
 from crg.errors import CrgError
@@ -37,12 +39,36 @@ def dois(works: dict) -> list[tuple[str, str]]:
     return out
 
 
+def _norm(title: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()
+
+
 def without_doi(works: dict) -> list[str]:
-    """Titles of works that carry no DOI and so cannot be added automatically."""
-    titles = []
+    """Titles of works that carry no DOI and so cannot be added automatically.
+
+    ORCID keeps a second, DOI-less copy of a paper when it was also imported
+    from another source (for example a BibTeX file). Such copies share their
+    title with a work that has a DOI and are left out here; ``duplicates``
+    counts them.
+    """
+    return _split_without_doi(works)[0]
+
+
+def duplicates(works: dict) -> int:
+    """Number of DOI-less entries whose title matches a work that has a DOI."""
+    return len(_split_without_doi(works)[1])
+
+
+def _split_without_doi(works: dict) -> tuple[list[str], list[str]]:
+    with_doi, without = set(), []
     for group in works.get("group", []):
         ids = ((group.get("external-ids") or {}).get("external-id")) or []
-        if not any(str(i.get("external-id-type")).lower() == "doi" for i in ids):
-            summary = (group.get("work-summary") or [{}])[0]
-            titles.append((((summary.get("title") or {}).get("title")) or {}).get("value", "(untitled)"))
-    return titles
+        summary = (group.get("work-summary") or [{}])[0]
+        title = (((summary.get("title") or {}).get("title")) or {}).get("value", "(untitled)")
+        if any(str(i.get("external-id-type")).lower() == "doi" for i in ids):
+            with_doi.add(_norm(title))
+        else:
+            without.append(title)
+    unique = [t for t in without if _norm(t) not in with_doi]
+    dupes = [t for t in without if _norm(t) in with_doi]
+    return unique, dupes

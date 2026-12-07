@@ -20,6 +20,7 @@ class Report:
     present: list[str] = field(default_factory=list)                # DOIs already on the site
     failed: list[tuple[str, str]] = field(default_factory=list)     # (doi or line, reason)
     no_doi: list[str] = field(default_factory=list)                 # ORCID works without a DOI
+    orcid_duplicates: int = 0                                       # DOI-less copies of works that have a DOI
 
     def markdown(self, heading: str) -> str:
         lines = [f"## {heading}", ""]
@@ -28,6 +29,8 @@ class Report:
         lines.append(f"- Could not be added: {len(self.failed)}")
         if self.no_doi:
             lines.append(f"- On ORCID without a DOI (add by hand if wanted): {len(self.no_doi)}")
+        if self.orcid_duplicates:
+            lines.append(f"- DOI-less duplicate entries on ORCID (ignored; can be deleted on ORCID): {self.orcid_duplicates}")
         if self.added:
             lines += ["", "### Added (each needs topics and a TOC graphic)", ""]
             lines += [f"- [ ] `{folder}` ({doi})" for doi, folder in self.added]
@@ -88,7 +91,7 @@ def sync_orcid(root: Path, orcid_id: str,
             f"The ORCID record {orcid_id} lists no public works, so nothing could be checked. "
             f"Open https://orcid.org/{orcid_id} while signed out: works must be visible to 'Everyone' "
             "for the public API to see them.")
-    report = Report(no_doi=orcid.without_doi(works))
+    report = Report(no_doi=orcid.without_doi(works), orcid_duplicates=orcid.duplicates(works))
     _add_many(root, [d for d, _ in orcid.dois(works)], "orcid", fetch, report)
     return report
 

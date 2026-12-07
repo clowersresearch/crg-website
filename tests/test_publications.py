@@ -26,7 +26,7 @@ def test_article_to_page():
 def test_preprint_to_page():
     _, meta, body = crossref.to_page(load("crossref_preprint.json")["message"], "queue")
     assert meta["venue"] == "ChemRxiv" and meta["preprint_only"] is True
-    assert body.startswith("[Abstract not provided")
+    assert body == ""
 
 
 def test_orcid_dois_and_missing():
@@ -71,3 +71,17 @@ def test_sync_refuses_empty_record(site, fake_crossref):
     with pytest.raises(CrgError, match="lists no public works"):
         publications.sync_orcid(site, "0000-0002-5809-9379",
                                 fetch_works=lambda _: {"group": []}, fetch=fake_crossref)
+
+
+def test_title_trailing_period_removed():
+    msg = load("crossref_article.json")["message"]
+    msg = dict(msg, title=["A title ending with a period."])
+    assert crossref.to_page(msg, "orcid")[1]["title"] == "A title ending with a period"
+
+
+def test_doi_less_duplicates_are_not_reported_as_missing():
+    works = load("orcid_works.json")
+    works["group"].append({"external-ids": {"external-id": []},
+                           "work-summary": [{"title": {"title": {"value": "FIXTURE PAPER"}}}]})
+    assert orcid.without_doi(works) == ["Conference abstract without DOI"]
+    assert orcid.duplicates(works) == 1
