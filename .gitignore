@@ -7,3 +7,12 @@ __pycache__/
 
 /.quarto/
 **/*.quarto_ipynb
+
+# Reports written by workflow steps; never part of the site
+/body.md
+/check.md
+/links.md
+/orcid.md
+/pr-body.md
+/queue.md
+/reply.md

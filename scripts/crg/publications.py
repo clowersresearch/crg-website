@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Callable
@@ -61,7 +62,12 @@ def add_doi(root: Path, doi: str, source: str, fetch: Callable[[str], dict] = cr
     slug, meta, body = crossref.to_page(fetch(doi), source)
     page = Path(root) / "publications" / slug / "index.qmd"
     if page.exists():
-        raise CrgError(f"{page.parent} already exists with a different DOI; rename one of them")
+        # Same year, first author and opening words, different DOI: usually a
+        # preprint and its journal version. Keep both, told apart by the DOI's end.
+        tail = re.sub(r"[^a-z0-9]+", "-", doi.split("/")[-1].lower()).strip("-")[-20:]
+        page = page.parent.with_name(f"{slug}-{tail}") / "index.qmd"
+        if page.exists():
+            raise CrgError(f"{page.parent} already exists with a different DOI; rename one of them")
     frontmatter.write(page, meta, body)
     return page
 

@@ -35,3 +35,4 @@ Read before working on this repository.
 - 2026-12-07 First live import: Crossref answered HTTP 429 to 64 of 129 DOIs requested back to back. Calls are now paced 0.5 s apart and 429/503 answers are retried up to 4 times (Retry-After, else 2-16 s), then refused with the status.
 - 2026-12-07 ORCID can hold a DOI-less copy of a paper next to the DOI version (from a second import source). Such copies are counted as duplicates, not listed as missing.
 - 2026-12-07 Crossref has no abstract for many papers. The page body is then left empty; a placeholder sentence would have been published on the site.
+- 2026-12-07 peter-evans/create-pull-request commits every changed or new file in the working tree, including report files written by earlier steps (orcid.md, queue.md, pr-body.md reached main this way). Report file names are now in .gitignore.

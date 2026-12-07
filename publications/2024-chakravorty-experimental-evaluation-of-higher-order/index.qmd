@@ -19,4 +19,3 @@ source: orcid
 toc_status: missing
 ---
 
-[Abstract not provided by Crossref. Add a short summary or leave this line out.]
