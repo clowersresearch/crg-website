@@ -1,0 +1,19 @@
+---
+title: Comprehensive software suite for the operation, maintenance, and evaluation of an ion mobility spectrometer
+date: '2011-09-01'
+year: 2011
+authors:
+- Eric James Davis
+- Brian H. Clowers
+- William F. Siems
+- Herbert H. Hill
+venue: International Journal for Ion Mobility Spectrometry
+volume: '14'
+page_range: '117'
+doi: 10.1007/s12127-011-0068-7
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

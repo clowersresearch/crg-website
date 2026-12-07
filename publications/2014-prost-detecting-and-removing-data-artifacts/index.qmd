@@ -1,0 +1,24 @@
+---
+title: Detecting and Removing Data Artifacts in Hadamard Transform Ion Mobility-Mass Spectrometry Measurements
+date: '2014-12-01'
+year: 2014
+authors:
+- Spencer A. Prost
+- Kevin L. Crowell
+- Erin S. Baker
+- Yehia M. Ibrahim
+- Brian H. Clowers
+- Matthew E. Monroe
+- Gordon A. Anderson
+- Richard D. Smith
+- Samuel H. Payne
+venue: Journal of the American Society for Mass Spectrometry
+volume: '25'
+page_range: 2020-2027
+doi: 10.1007/s13361-014-0895-y
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

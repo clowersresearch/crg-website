@@ -1,0 +1,26 @@
+---
+title: On-line Digestion System for Protein Characterization and Proteome Analysis
+date: '2008-12-01'
+year: 2008
+authors:
+- Daniel López-Ferrer
+- Konstantinos Petritis
+- Natacha M. Lourette
+- Brian Clowers
+- Kim K. Hixson
+- Tyler Heibeck
+- David C. Prior
+- Ljiljana Paša-Tolić
+- David G. Camp
+- Mikhail E. Belov
+- Richard D. Smith
+venue: Analytical Chemistry
+volume: '80'
+page_range: 8930-8936
+doi: 10.1021/ac800927v
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

@@ -1,0 +1,18 @@
+---
+title: Enhanced Mixture Separations of Metal Adducted Tetrasaccharides Using Frequency Encoded Ion Mobility Separations and Tandem Mass Spectrometry
+date: '2017-04-01'
+year: 2017
+authors:
+- Kelsey A. Morrison
+- Brad K. Bendiak
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '28'
+page_range: 664-677
+doi: 10.1007/s13361-016-1505-y
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

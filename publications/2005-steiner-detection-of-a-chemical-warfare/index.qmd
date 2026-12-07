@@ -1,0 +1,20 @@
+---
+title: Detection of a Chemical Warfare Agent Simulant in Various Aerosol Matrixes by Ion Mobility Time-of-Flight Mass Spectrometry
+date: '2005-08-01'
+year: 2005
+authors:
+- Wes E. Steiner
+- Steve J. Klopsch
+- William A. English
+- Brian H. Clowers
+- Herbert H. Hill
+venue: Analytical Chemistry
+volume: '77'
+page_range: 4792-4799
+doi: 10.1021/ac050278f
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

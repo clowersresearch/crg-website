@@ -1,0 +1,20 @@
+---
+title: 'Atmospheric Pressure Drift Tube Ion Mobility–Orbitrap Mass Spectrometry: Initial Performance Characterization'
+date: '2017-11-07'
+year: 2017
+authors:
+- Joel D. Keelor
+- Stephen Zambrzycki
+- Anyin Li
+- Brian H. Clowers
+- Facundo M. Fernández
+venue: Analytical Chemistry
+volume: '89'
+page_range: 11301-11309
+doi: 10.1021/acs.analchem.7b01866
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

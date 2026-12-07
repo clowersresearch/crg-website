@@ -1,0 +1,18 @@
+---
+title: Assessment of Dimeric Metal-Glycan Adducts via Isotopic Labeling and Ion Mobility-Mass Spectrometry
+date: '2018-08-01'
+year: 2018
+authors:
+- Kelsey A. Morrison
+- Brad K. Bendiak
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '29'
+page_range: 1638-1649
+doi: 10.1007/s13361-018-1982-2
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

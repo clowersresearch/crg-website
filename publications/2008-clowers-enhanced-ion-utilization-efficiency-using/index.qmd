@@ -1,0 +1,21 @@
+---
+title: Enhanced Ion Utilization Efficiency Using an Electrodynamic Ion Funnel Trap as an Injection Mechanism for Ion Mobility Spectrometry
+date: '2008-02-01'
+year: 2008
+authors:
+- Brian H. Clowers
+- Yehia M. Ibrahim
+- David C. Prior
+- William F. Danielson
+- Mikhail E. Belov
+- Richard D. Smith
+venue: Analytical Chemistry
+volume: '80'
+page_range: 612-623
+doi: 10.1021/ac701648p
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

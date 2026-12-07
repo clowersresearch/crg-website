@@ -1,0 +1,18 @@
+---
+title: 'SLIM Tricks: Tools, Concepts, and Strategies for the Development of Planar Ion Guides'
+date: '2023-08-02'
+year: 2023
+authors:
+- Cullen Greer
+- Zackary Kinlein
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '34'
+page_range: 1715-1723
+doi: 10.1021/jasms.3c00163
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

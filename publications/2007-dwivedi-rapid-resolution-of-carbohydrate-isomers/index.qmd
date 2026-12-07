@@ -1,0 +1,19 @@
+---
+title: Rapid resolution of carbohydrate isomers by electrospray ionization ambient pressure ion mobility spectrometry-time-of-flight mass spectrometry (ESI-APIMS-TOFMS)
+date: '2007-07-01'
+year: 2007
+authors:
+- Prabha Dwivedi
+- Brad Bendiak
+- Brian H. Clowers
+- Herbert H. Hill
+venue: Journal of the American Society for Mass Spectrometry
+volume: '18'
+page_range: 1163-1175
+doi: 10.1016/j.jasms.2007.04.007
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

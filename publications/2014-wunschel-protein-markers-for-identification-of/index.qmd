@@ -1,0 +1,24 @@
+---
+title: Protein markers for identification of Yersinia pestis and their variation related to culture
+date: '2014-04-01'
+year: 2014
+authors:
+- David Wunschel
+- Heather Engelmann
+- Kristin Victry
+- Brian Clowers
+- Christina Sorensen
+- Nancy Valentine
+- Christine Mahoney
+- Thomas Wietsma
+- Karen Wahl
+venue: Molecular and Cellular Probes
+volume: '28'
+page_range: 65-72
+doi: 10.1016/j.mcp.2013.12.001
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

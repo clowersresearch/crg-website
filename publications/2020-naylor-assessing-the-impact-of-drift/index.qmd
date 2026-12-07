@@ -1,0 +1,18 @@
+---
+title: Assessing the Impact of Drift Gas Polarizability in Polyatomic Ion Mobility Experiments
+date: '2020-03-17'
+year: 2020
+authors:
+- Cameron N. Naylor
+- Tobias Reinecke
+- Brian H. Clowers
+venue: Analytical Chemistry
+volume: '92'
+page_range: 4226-4234
+doi: 10.1021/acs.analchem.9b04468
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

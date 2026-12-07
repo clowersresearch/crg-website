@@ -1,0 +1,20 @@
+---
+title: Cannabidiol modulation of antinociceptive tolerance to Δ9-tetrahydrocannabinol
+date: '2018-11-01'
+year: 2018
+authors:
+- Nicholas Z. Greene
+- Jenny L. Wiley
+- Zhihao Yu
+- Brian H. Clowers
+- Rebecca M. Craft
+venue: Psychopharmacology
+volume: '235'
+page_range: 3289-3302
+doi: 10.1007/s00213-018-5036-z
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

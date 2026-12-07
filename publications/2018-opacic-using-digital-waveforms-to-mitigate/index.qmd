@@ -1,0 +1,20 @@
+---
+title: Using Digital Waveforms to Mitigate Solvent Clustering During Mass Filter Analysis of Proteins
+date: '2018-10-01'
+year: 2018
+authors:
+- Bojana Opačić
+- Nathan M. Hoffman
+- Zachary P. Gotlib
+- Brian H. Clowers
+- Peter T. A. Reilly
+venue: Journal of the American Society for Mass Spectrometry
+volume: '29'
+page_range: 2081-2085
+doi: 10.1007/s13361-018-2012-0
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

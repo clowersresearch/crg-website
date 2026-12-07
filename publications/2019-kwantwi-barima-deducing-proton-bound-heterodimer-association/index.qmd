@@ -1,0 +1,18 @@
+---
+title: Deducing Proton-Bound Heterodimer Association Energies from Shifts in Ion Mobility Arrival Time Distributions
+date: '2019-04-04'
+year: 2019
+authors:
+- Pearl Kwantwi-Barima
+- Christopher J. Hogan
+- Brian H. Clowers
+venue: The Journal of Physical Chemistry A
+volume: '123'
+page_range: 2957-2965
+doi: 10.1021/acs.jpca.8b11183
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

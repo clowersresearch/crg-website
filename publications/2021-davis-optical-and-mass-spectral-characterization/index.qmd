@@ -1,0 +1,19 @@
+---
+title: Optical and mass spectral characterization of the electrospray ionization/corona discharge ionization interface
+date: '2021-03-01'
+year: 2021
+authors:
+- Eric J. Davis
+- David Walker
+- Molly Gibney
+- Brian H. Clowers
+venue: Talanta
+volume: '224'
+page_range: '121870'
+doi: 10.1016/j.talanta.2020.121870
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

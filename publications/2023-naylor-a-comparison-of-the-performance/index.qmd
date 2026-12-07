@@ -1,0 +1,18 @@
+---
+title: A Comparison of the Performance of Modular Standalone Do-It-Yourself Ion Mobility Spectrometry Systems
+date: '2023-04-05'
+year: 2023
+authors:
+- Cameron N. Naylor
+- Elvin R. Cabrera
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '34'
+page_range: 586-594
+doi: 10.1021/jasms.2c00308
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

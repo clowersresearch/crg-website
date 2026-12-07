@@ -1,0 +1,23 @@
+---
+title: Ion mobility spectrometry—mass spectrometry performance using electrodynamic ion funnels and elevated drift gas pressures
+date: '2007-07-01'
+year: 2007
+authors:
+- Erin Shammel Baker
+- Brian H. Clowers
+- Fumin Li
+- Keqi Tang
+- Aleksey V. Tolmachev
+- David C. Prior
+- Mikhail E. Belov
+- Richard D. Smith
+venue: Journal of the American Society for Mass Spectrometry
+volume: '18'
+page_range: 1176-1187
+doi: 10.1016/j.jasms.2007.03.031
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

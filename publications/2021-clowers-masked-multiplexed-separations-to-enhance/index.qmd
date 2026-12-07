@@ -1,0 +1,22 @@
+---
+title: Masked Multiplexed Separations to Enhance Duty Cycle for Structures for Lossless Ion Manipulations
+date: '2021-04-13'
+year: 2021
+authors:
+- Brian H. Clowers
+- Elvin Cabrera
+- Gordon Anderson
+- Liulin Deng
+- Kelly Moser
+- Gregory Van Aken
+- John Daniel DeBord
+venue: Analytical Chemistry
+volume: '93'
+page_range: 5727-5734
+doi: 10.1021/acs.analchem.0c04799
+topics: []
+source: orcid
+toc_status: missing
+---
+
+
