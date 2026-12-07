@@ -1,0 +1,19 @@
+---
+title: Tuning Mobility Separation Factors of Chemical Warfare Agent Degradation Products via Selective Ion-Neutral Clustering
+date: '2017-11-21'
+year: 2017
+authors:
+- Pearl Kwantwi-Barima
+- Hui Ouyang
+- Christopher J. Hogan
+- Brian H. Clowers
+venue: Analytical Chemistry
+volume: '89'
+page_range: 12416-12424
+doi: 10.1021/acs.analchem.7b03518
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

@@ -1,0 +1,19 @@
+---
+title: Systematic characterization of high mass accuracy influence on false discovery and probability scoring in peptide mass fingerprinting
+date: '2008-01-01'
+year: 2008
+authors:
+- Eric D. Dodds
+- Brian H. Clowers
+- Paul J. Hagerman
+- Carlito B. Lebrilla
+venue: Analytical Biochemistry
+volume: '372'
+page_range: 156-166
+doi: 10.1016/j.ab.2007.10.009
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

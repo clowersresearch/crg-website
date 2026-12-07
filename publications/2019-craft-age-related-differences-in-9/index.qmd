@@ -1,0 +1,19 @@
+---
+title: Age-related differences in Δ⁹-tetrahydrocannabinol-induced antinociception in female and male rats.
+date: '2019-08-01'
+year: 2019
+authors:
+- Rebecca M. Craft
+- Stevie C. Britch
+- Nate W. Buzitis
+- Brian H. Clowers
+venue: Experimental and Clinical Psychopharmacology
+volume: '27'
+page_range: 338-347
+doi: 10.1037/pha0000257
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

@@ -1,0 +1,17 @@
+---
+title: Efficient Coupling of Structures for Lossless Ion Manipulations with Ion Trap Mass Analyzers Using Phase Modulation
+date: '2025-02-05'
+year: 2025
+authors:
+- Nathan W. Buzitis
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '36'
+page_range: 424-432
+doi: 10.1021/jasms.4c00490
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

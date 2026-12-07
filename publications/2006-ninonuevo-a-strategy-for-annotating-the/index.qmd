@@ -1,0 +1,26 @@
+---
+title: A Strategy for Annotating the Human Milk Glycome
+date: '2006-10-01'
+year: 2006
+authors:
+- Milady R. Ninonuevo
+- Youmie Park
+- Hongfeng Yin
+- Jinhua Zhang
+- Robert E. Ward
+- Brian H. Clowers
+- J. Bruce German
+- Samara L. Freeman
+- Kevin Killeen
+- Rudolf Grimm
+- Carlito B. Lebrilla
+venue: Journal of Agricultural and Food Chemistry
+volume: '54'
+page_range: 7471-7480
+doi: 10.1021/jf0615810
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

@@ -1,0 +1,21 @@
+---
+title: 'Fourier Transform-Ion Mobility-Orbitrap Mass Spectrometer: A Next-Generation Instrument for Native Mass Spectrometry'
+date: '2018-09-04'
+year: 2018
+authors:
+- Michael L. Poltash
+- Jacob W. McCabe
+- Mehdi Shirzadeh
+- Arthur Laganowsky
+- Brian H. Clowers
+- David H. Russell
+venue: Analytical Chemistry
+volume: '90'
+page_range: 10472-10478
+doi: 10.1021/acs.analchem.8b02463
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

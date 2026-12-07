@@ -1,0 +1,21 @@
+---
+title: Stepwise optimization of traveling wave profiles and inverse gating pattern in structure for lossless ion manipulation platform
+date: '2025-04-01'
+year: 2025
+authors:
+- Latif Mohsen
+- Xi Chen
+- Gandhi Viraj
+- Hua Leyan
+- Brian Clowers
+- Carlos Larriba-Andaluz
+venue: International Journal of Mass Spectrometry
+volume: '510'
+page_range: '117420'
+doi: 10.1016/j.ijms.2025.117420
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

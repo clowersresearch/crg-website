@@ -1,0 +1,17 @@
+---
+title: Differential Fragmentation of Mobility-Selected Glycans via Ultraviolet Photodissociation and Ion Mobility-Mass Spectrometry
+date: '2017-06-01'
+year: 2017
+authors:
+- Kelsey A. Morrison
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '28'
+page_range: 1236-1241
+doi: 10.1007/s13361-017-1621-3
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

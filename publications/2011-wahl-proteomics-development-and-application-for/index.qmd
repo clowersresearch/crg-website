@@ -1,0 +1,17 @@
+---
+title: Proteomics Development and Application for Bioforensics
+date: '2011-01-01'
+year: 2011
+authors:
+- Karen L. Wahl
+- David S. Wunschel
+- Brian H. Clowers
+venue: Microbial Forensics
+page_range: 449-460
+doi: 10.1016/b978-0-12-382006-8.00026-8
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

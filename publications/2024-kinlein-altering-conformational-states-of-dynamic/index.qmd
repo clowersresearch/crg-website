@@ -1,0 +1,17 @@
+---
+title: Altering Conformational States of Dynamic Ion Populations using Traveling Wave Structures for Lossless Ion Manipulations
+date: '2024-04-23'
+year: 2024
+authors:
+- Zackary Kinlein
+- Brian H. Clowers
+venue: Analytical Chemistry
+volume: '96'
+page_range: 6450-6458
+doi: 10.1021/acs.analchem.4c00692
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

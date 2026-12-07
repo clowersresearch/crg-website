@@ -1,0 +1,19 @@
+---
+title: Impact of injection potential on measured ion response for digitally driven mass filters
+date: '2018-11-01'
+year: 2018
+authors:
+- Bojana Opačić
+- Nathan M. Hoffman
+- Brian H. Clowers
+- Peter T.A. Reilly
+venue: International Journal of Mass Spectrometry
+volume: '434'
+page_range: 1-6
+doi: 10.1016/j.ijms.2018.08.009
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

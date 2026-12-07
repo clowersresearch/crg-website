@@ -1,0 +1,19 @@
+---
+title: Signature-Discovery Approach for Sample Matching of a Nerve-Agent Precursor Using Liquid Chromatography−Mass Spectrometry, XCMS, and Chemometrics
+date: '2010-05-15'
+year: 2010
+authors:
+- Carlos G. Fraga
+- Brian H. Clowers
+- Ronald J. Moore
+- Erika M. Zink
+venue: Analytical Chemistry
+volume: '82'
+page_range: 4165-4173
+doi: 10.1021/ac1003568
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

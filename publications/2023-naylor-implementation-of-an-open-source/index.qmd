@@ -1,0 +1,20 @@
+---
+title: Implementation of an Open-Source Multiplexing Ion Gate Control for High Kinetic Energy Ion Mobility Spectrometry (HiKE-IMS)
+date: '2023-07-05'
+year: 2023
+authors:
+- Cameron N. Naylor
+- Brian H. Clowers
+- Florian Schlottmann
+- Nic Solle
+- Stefan Zimmermann
+venue: Journal of the American Society for Mass Spectrometry
+volume: '34'
+page_range: 1283-1294
+doi: 10.1021/jasms.3c00013
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

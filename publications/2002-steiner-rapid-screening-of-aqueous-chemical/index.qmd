@@ -1,0 +1,20 @@
+---
+title: 'Rapid Screening of Aqueous Chemical Warfare Agent Degradation Products: Ambient Pressure Ion Mobility Mass Spectrometry'
+date: '2002-09-01'
+year: 2002
+authors:
+- Wes E. Steiner
+- Brian H. Clowers
+- Laura M. Matz
+- William F. Siems
+- Herbert H. Hill
+venue: Analytical Chemistry
+volume: '74'
+page_range: 4343-4352
+doi: 10.1021/ac025687f
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

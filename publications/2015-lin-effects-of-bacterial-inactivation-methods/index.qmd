@@ -1,0 +1,20 @@
+---
+title: Effects of bacterial inactivation methods on downstream proteomic analysis
+date: '2015-05-01'
+year: 2015
+authors:
+- Andy Lin
+- Eric D. Merkley
+- Brian H. Clowers
+- Janine R. Hutchison
+- Helen W. Kreuzer
+venue: Journal of Microbiological Methods
+volume: '112'
+page_range: 3-10
+doi: 10.1016/j.mimet.2015.01.015
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

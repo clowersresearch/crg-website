@@ -1,0 +1,17 @@
+---
+title: Development of a Modular, Open-Source, Reduced-Pressure, Drift Tube Ion Mobility Spectrometer
+date: '2024-04-03'
+year: 2024
+authors:
+- Nathan W. Buzitis
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '35'
+page_range: 804-813
+doi: 10.1021/jasms.4c00057
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

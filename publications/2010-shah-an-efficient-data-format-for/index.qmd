@@ -1,0 +1,26 @@
+---
+title: An efficient data format for mass spectrometry-based proteomics
+date: '2010-10-01'
+year: 2010
+authors:
+- Anuj R. Shah
+- Jennifer Davidson
+- Matthew E. Monroe
+- Anoop M. Mayampurath
+- William F. Danielson
+- Yan Shi
+- Aaron C. Robinson
+- Brian H. Clowers
+- Mikhail E. Belov
+- Gordon A. Anderson
+- Richard D. Smith
+venue: Journal of the American Society for Mass Spectrometry
+volume: '21'
+page_range: 1784-1788
+doi: 10.1016/j.jasms.2010.06.014
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

@@ -1,0 +1,23 @@
+---
+title: 'The Infrared Spectra of Bacillus Bacteria Part I: Vegetative Bacillus versus Sporulated Cells and the Contributions of Phospholipids to Vegetative Infrared Spectra'
+date: '2009-08-01'
+year: 2009
+authors:
+- Timothy J. Johnson
+- Yin-Fong Su
+- Nancy B. Valentine
+- Helen W. Kreuzer-Martin
+- Karen L. Wahl
+- Stephen D. Williams
+- Brian H. Clowers
+- David S. Wunschel
+venue: Applied Spectroscopy
+volume: '63'
+page_range: 899-907
+doi: 10.1366/000370209788964430
+topics: []
+source: orcid
+toc_status: missing
+---
+
+This paper highlights the distinctions between the infrared (IR) absorption spectra of vegetative versus sporulated Bacillus bacteria. It is observed that there are unique signatures clearly associated with either the sporulated or vegetative state and that vegetative cells (or cell debris) can contribute to the spore spectra. A distinct feature at ∼1739 cm −1 appears to be unique to vegetative cell spectra and can also be used as an indicator of vegetative cells or cell debris in the spore spectra. The data indicate that the band arises from a lipid-soluble species such as an ester or phospholipid carbonyl bond and are consistent with it being either phosphatidyl glycerol (PG) or phosphatidylethanolamine (PE), two major classes of phospholipids found in vegetative cells of Bacillus species. A companion work discusses bands associated with the sporulated state.

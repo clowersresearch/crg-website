@@ -1,0 +1,19 @@
+---
+title: Phase Modulation to Increase Ion Throughput for Ion Mobility-Time-of-Flight Experiments
+date: '2025-06-04'
+year: 2025
+authors:
+- Nathan W. Buzitis
+- Daniel Wu
+- Zackary Kinlein
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '36'
+page_range: 1308-1315
+doi: 10.1021/jasms.5c00044
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

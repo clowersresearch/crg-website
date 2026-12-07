@@ -1,0 +1,19 @@
+---
+title: Site Determination of Protein Glycosylation Based on Digestion with Immobilized Nonspecific Proteases and Fourier Transform Ion Cyclotron Resonance Mass Spectrometry
+date: '2007-10-01'
+year: 2007
+authors:
+- Brian H. Clowers
+- Eric D. Dodds
+- Richard R. Seipert
+- Carlito B. Lebrilla
+venue: Journal of Proteome Research
+volume: '6'
+page_range: 4032-4040
+doi: 10.1021/pr070317z
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]
