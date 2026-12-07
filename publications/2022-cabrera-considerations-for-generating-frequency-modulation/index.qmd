@@ -1,0 +1,17 @@
+---
+title: Considerations for Generating Frequency Modulation Waveforms for Fourier Transform-Ion Mobility Experiments
+date: '2022-10-05'
+year: 2022
+authors:
+- Elvin R. Cabrera
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '33'
+page_range: 1858-1864
+doi: 10.1021/jasms.2c00168
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

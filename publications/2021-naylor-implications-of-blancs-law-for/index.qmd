@@ -1,0 +1,20 @@
+---
+title: Implications of Blanc’s Law for Use in Trapped Ion Mobility Spectrometry
+date: '2021-08-04'
+year: 2021
+authors:
+- Cameron N. Naylor
+- Tobias Reinecke
+- Mark E. Ridgeway
+- Melvin A. Park
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '32'
+page_range: 2241-2250
+doi: 10.1021/jasms.1c00168
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

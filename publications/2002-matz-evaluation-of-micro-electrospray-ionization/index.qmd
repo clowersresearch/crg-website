@@ -1,0 +1,19 @@
+---
+title: Evaluation of micro-electrospray ionization with ion mobility spectrometry/mass spectrometry
+date: '2002-02-01'
+year: 2002
+authors:
+- Laura M. Matz
+- Wes E. Steiner
+- Brian H. Clowers
+- Herbert H. Hill
+venue: International Journal of Mass Spectrometry
+volume: '213'
+page_range: 191-202
+doi: 10.1016/s1387-3806(01)00534-6
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

@@ -1,0 +1,18 @@
+---
+title: Condensable Vapor Sorption by Low Charge State Protein Ions
+date: '2022-05-17'
+year: 2022
+authors:
+- Jihyeon Lee
+- Brian H. Clowers
+- Christopher J. Hogan
+venue: Analytical Chemistry
+volume: '94'
+page_range: 7050-7059
+doi: 10.1021/acs.analchem.2c00357
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

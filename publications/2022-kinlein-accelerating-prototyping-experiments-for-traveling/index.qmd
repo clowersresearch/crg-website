@@ -1,0 +1,18 @@
+---
+title: Accelerating prototyping experiments for traveling wave structures for lossless ion manipulations
+date: '2022-07-01'
+year: 2022
+authors:
+- Zackary R. Kinlein
+- Gordon A. Anderson
+- Brian H. Clowers
+venue: Talanta
+volume: '244'
+page_range: '123446'
+doi: 10.1016/j.talanta.2022.123446
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

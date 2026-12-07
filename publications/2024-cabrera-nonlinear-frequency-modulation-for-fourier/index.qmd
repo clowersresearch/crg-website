@@ -1,0 +1,21 @@
+---
+title: Nonlinear frequency modulation for Fourier transform ion mobility mass spectrometry improves experimental efficiency
+date: '2024-03-01'
+year: 2024
+authors:
+- Elvin R. Cabrera
+- Robert L. Schrader
+- Thomas E. Walker
+- Arthur Laganowsky
+- David H. Russell
+- Brian H. Clowers
+venue: International Journal of Mass Spectrometry
+volume: '497'
+page_range: '117197'
+doi: 10.1016/j.ijms.2024.117197
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

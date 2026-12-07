@@ -1,0 +1,19 @@
+---
+title: Evaluation of Trapped Ion Mobility Spectrometry Source Conditions Using Benzylammonium Thermometer Ions
+date: '2020-07-01'
+year: 2020
+authors:
+- Cameron N. Naylor
+- Mark E. Ridgeway
+- Melvin A. Park
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '31'
+page_range: 1593-1602
+doi: 10.1021/jasms.0c00151
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

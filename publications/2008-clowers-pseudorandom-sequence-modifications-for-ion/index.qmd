@@ -1,0 +1,21 @@
+---
+title: Pseudorandom Sequence Modifications for Ion Mobility Orthogonal Time-of-Flight Mass Spectrometry
+date: '2008-04-01'
+year: 2008
+authors:
+- Brian H. Clowers
+- Mikhail E. Belov
+- David C. Prior
+- William F. Danielson
+- Yehia Ibrahim
+- Richard D. Smith
+venue: Analytical Chemistry
+volume: '80'
+page_range: 2464-2473
+doi: 10.1021/ac7022712
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

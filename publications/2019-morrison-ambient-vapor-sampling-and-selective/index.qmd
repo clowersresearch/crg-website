@@ -1,0 +1,18 @@
+---
+title: Ambient vapor sampling and selective cluster formation for the trace detection of tributyl phosphate via atmospheric flow tube mass spectrometry
+date: '2019-04-01'
+year: 2019
+authors:
+- Kelsey A. Morrison
+- Robert G. Ewing
+- Brian H. Clowers
+venue: Talanta
+volume: '195'
+page_range: 683-690
+doi: 10.1016/j.talanta.2018.11.115
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

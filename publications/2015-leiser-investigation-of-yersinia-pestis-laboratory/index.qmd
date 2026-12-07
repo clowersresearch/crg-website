@@ -1,0 +1,26 @@
+---
+title: Investigation of Yersinia pestis Laboratory Adaptation through a Combined Genomics and Proteomics Approach
+date: '2015-11-24'
+year: 2015
+authors:
+- Owen P. Leiser
+- Eric D. Merkley
+- Brian H. Clowers
+- Brooke L. Deatherage Kaiser
+- Andy Lin
+- Janine R. Hutchison
+- Angela M. Melville
+- David M. Wagner
+- Paul S. Keim
+- Jeffrey T. Foster
+- Helen W. Kreuzer
+venue: PLOS ONE
+volume: '10'
+page_range: e0142997
+doi: 10.1371/journal.pone.0142997
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

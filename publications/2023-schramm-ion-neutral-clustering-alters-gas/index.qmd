@@ -1,0 +1,19 @@
+---
+title: Ion-neutral clustering alters gas-phase hydrogen–deuterium exchange rates
+date: '2023-01-01'
+year: 2023
+authors:
+- Haley M. Schramm
+- Tomoya Tamadate
+- Christopher J. Hogan
+- Brian H. Clowers
+venue: Physical Chemistry Chemical Physics
+volume: '25'
+page_range: 4959-4968
+doi: 10.1039/d2cp04388b
+topics: []
+source: orcid
+toc_status: missing
+---
+
+Simultaneous gas-phase hydrogen/deuterium exchange and ion-neutral clustering are monitored in an atmospheric pressure drift cell to quantify the effects of vapor association on observed rates of deuterium incorporation for select amino acids.

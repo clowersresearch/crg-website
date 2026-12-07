@@ -1,0 +1,17 @@
+---
+title: Contemporary glycomic approaches using ion mobility–mass spectrometry
+date: '2018-02-01'
+year: 2018
+authors:
+- Kelsey A Morrison
+- Brian H Clowers
+venue: Current Opinion in Chemical Biology
+volume: '42'
+page_range: 119-129
+doi: 10.1016/j.cbpa.2017.11.020
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

@@ -1,0 +1,20 @@
+---
+title: Analytical Performance of Immobilized Pronase for Glycopeptide Footprinting and Implications for Surpassing Reductionist Glycoproteomics
+date: '2009-02-06'
+year: 2009
+authors:
+- Eric D. Dodds
+- Richard R. Seipert
+- Brian H. Clowers
+- J. Bruce German
+- Carlito B. Lebrilla
+venue: Journal of Proteome Research
+volume: '8'
+page_range: 502-512
+doi: 10.1021/pr800708h
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

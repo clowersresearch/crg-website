@@ -1,0 +1,20 @@
+---
+title: Separation and Collision Cross Section Measurements of Protein Complexes Afforded by a Modular Drift Tube Coupled to an Orbitrap Mass Spectrometer
+date: '2022-07-05'
+year: 2022
+authors:
+- Sarah N. Sipe
+- James D. Sanders
+- Tobias Reinecke
+- Brian H. Clowers
+- Jennifer S. Brodbelt
+venue: Analytical Chemistry
+volume: '94'
+page_range: 9434-9441
+doi: 10.1021/acs.analchem.2c01653
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

@@ -1,0 +1,17 @@
+---
+title: Leveraging spectral sparsity to realize enhanced separation of gas-phase ion populations
+date: '2018-04-01'
+year: 2018
+authors:
+- Austen L. Davis
+- Brian H. Clowers
+venue: International Journal of Mass Spectrometry
+volume: '427'
+page_range: 141-150
+doi: 10.1016/j.ijms.2017.11.008
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

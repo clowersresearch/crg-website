@@ -1,0 +1,17 @@
+---
+title: Reevaluating the Role of Polarizability in Ion Mobility Spectrometry
+date: '2021-03-03'
+year: 2021
+authors:
+- Cameron N. Naylor
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '32'
+page_range: 618-627
+doi: 10.1021/jasms.0c00338
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

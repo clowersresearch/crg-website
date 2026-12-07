@@ -1,0 +1,25 @@
+---
+title: Ion Mobility Spectrometry Characterization of the Intermediate Hydrogen-Containing Gold Cluster Au 7 (PPh 3 ) 7 H 5 2+
+date: '2021-03-18'
+year: 2021
+authors:
+- Marshall R. Ligare
+- Kelsey A. Morrison
+- Michael A. Hewitt
+- J. Ulises Reveles
+- Niranjan Govind
+- Heriberto Hernandez
+- Erin S. Baker
+- Brian H. Clowers
+- Julia Laskin
+- Grant E. Johnson
+venue: The Journal of Physical Chemistry Letters
+volume: '12'
+page_range: 2502-2508
+doi: 10.1021/acs.jpclett.0c03664
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

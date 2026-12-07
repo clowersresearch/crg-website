@@ -1,0 +1,28 @@
+---
+title: Vaporized Cannabis Extracts Have Reinforcing Properties and Support Conditioned Drug-Seeking Behavior in Rats
+date: '2020-02-26'
+year: 2020
+authors:
+- Timothy G. Freels
+- Lydia N. Baxter-Potter
+- Janelle M. Lugo
+- Nicholas C. Glodosky
+- Hayden R. Wright
+- Samantha L. Baglot
+- Gavin N. Petrie
+- Zhihao Yu
+- Brian H. Clowers
+- Carrie Cuttler
+- Rita A. Fuchs
+- Matthew N. Hill
+- Ryan J. McLaughlin
+venue: The Journal of Neuroscience
+volume: '40'
+page_range: 1897-1908
+doi: 10.1523/jneurosci.2416-19.2020
+topics: []
+source: orcid
+toc_status: missing
+---
+
+Recent trends in cannabis legalization have increased the necessity to better understand the effects of cannabis use. Animal models involving traditional cannabinoid self-administration approaches have been notoriously difficult to establish and differences in the drug used and its route of administration have limited the translational value of preclinical studies. To address this challenge in the field, we have developed a novel method of cannabis self-administration using response-contingent delivery of vaporized Δ 9 -tetrahydrocannabinol-rich (CAN THC ) or cannabidiol-rich (CAN CBD ) whole-plant cannabis extracts. Male Sprague-Dawley rats were trained to nose-poke for discrete puffs of CAN THC , CAN CBD , or vehicle (VEH) in daily 1 h sessions. Cannabis vapor reinforcement resulted in strong discrimination between active and inactive operanda. CAN THC maintained higher response rates under fixed ratio schedules and higher break points under progressive ratio schedules compared with CAN CBD or VEH, and the number of vapor deliveries positively correlated with plasma THC concentrations. Moreover, metabolic phenotyping studies revealed alterations in locomotor activity, energy expenditure, and daily food intake that are consistent with effects in human cannabis users. Furthermore, both cannabis regimens produced ecologically relevant brain concentrations of THC and CBD and CAN THC administration decreased hippocampal CB1 receptor binding. Removal of CAN THC reinforcement (but not CAN CBD ) resulted in a robust extinction burst and an increase in cue-induced cannabis-seeking behavior relative to VEH. These data indicate that volitional exposure to THC-rich cannabis vapor has bona fide reinforcing properties and collectively support the utility of the vapor self-administration model for the preclinical assessment of volitional cannabis intake and cannabis-seeking behaviors. SIGNIFICANCE STATEMENT The evolving legal landscape concerning recreational cannabis use has increased urgency to better understand its effects on the brain and behavior. Animal models are advantageous in this respect; however, current approaches typically used forced injections of synthetic cannabinoids or isolated cannabis constituents that may not capture the complex effects of volitional cannabis consumption. We have developed a novel model of cannabis self-administration using response-contingent delivery of vaporized cannabis extracts containing high concentrations of Δ 9 tetrahydrocannabinol (THC) or cannabidiol. Our data indicate that THC-rich cannabis vapor has reinforcing properties that support stable rates of responding and conditioned drug-seeking behavior. This approach will be valuable for interrogating effects of cannabis and delineating neural mechanisms that give rise to aberrant cannabis-seeking behavior.

@@ -1,0 +1,17 @@
+---
+title: Fundamentals and applications of incorporating chromatographic separations with ion mobility-mass spectrometry
+date: '2019-10-01'
+year: 2019
+authors:
+- Kelsey A. Morrison
+- Brian H. Clowers
+venue: TrAC Trends in Analytical Chemistry
+volume: '119'
+page_range: '115625'
+doi: 10.1016/j.trac.2019.115625
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

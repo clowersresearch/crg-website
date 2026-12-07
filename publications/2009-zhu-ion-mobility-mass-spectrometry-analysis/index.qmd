@@ -1,0 +1,19 @@
+---
+title: Ion mobility-mass spectrometry analysis of isomeric carbohydrate precursor ions
+date: '2009-08-01'
+year: 2009
+authors:
+- Maolei Zhu
+- Brad Bendiak
+- Brian Clowers
+- Herbert H. Hill
+venue: Analytical and Bioanalytical Chemistry
+volume: '394'
+page_range: 1853-1867
+doi: 10.1007/s00216-009-2865-y
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

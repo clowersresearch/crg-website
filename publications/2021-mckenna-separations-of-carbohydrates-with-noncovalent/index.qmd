@@ -1,0 +1,20 @@
+---
+title: Separations of Carbohydrates with Noncovalent Shift Reagents by Frequency-Modulated Ion Mobility-Orbitrap Mass Spectrometry
+date: '2021-09-01'
+year: 2021
+authors:
+- Kristin R. McKenna
+- Brian H. Clowers
+- Ramanarayanan Krishnamurthy
+- Charles L. Liotta
+- Facundo M. Fernández
+venue: Journal of the American Society for Mass Spectrometry
+volume: '32'
+page_range: 2472-2480
+doi: 10.1021/jasms.1c00184
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

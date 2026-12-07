@@ -1,0 +1,21 @@
+---
+title: 'Advancing Protein Analysis: A Low-Pressure Drift Tube Orbitrap Mass Spectrometer for Ultraviolet Photodissociation-Based Structural Characterization'
+date: '2024-10-01'
+year: 2024
+authors:
+- Jamie P. Butalewicz
+- James D. Sanders
+- Kyle J. Juetten
+- Nathan W. Buzitis
+- Brian H. Clowers
+- Jennifer S. Brodbelt
+venue: Analytical Chemistry
+volume: '96'
+page_range: 15674-15681
+doi: 10.1021/acs.analchem.4c03119
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

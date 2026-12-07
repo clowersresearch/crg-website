@@ -1,0 +1,22 @@
+---
+title: Forensic proteomics of poxvirus production
+date: '2013-01-01'
+year: 2013
+authors:
+- David Wunschel
+- Edan Tulman
+- Heather Engelmann
+- Brian H. Clowers
+- Steven Geary
+- Aaron Robinson
+- Xiaofen Liao
+venue: The Analyst
+volume: '138'
+page_range: '6385'
+doi: 10.1039/c3an00711a
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

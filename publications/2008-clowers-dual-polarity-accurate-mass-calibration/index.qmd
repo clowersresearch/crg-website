@@ -1,0 +1,19 @@
+---
+title: Dual polarity accurate mass calibration for electrospray ionization and matrix-assisted laser desorption/ionization mass spectrometry using maltooligosaccharides
+date: '2008-10-01'
+year: 2008
+authors:
+- Brian H. Clowers
+- Eric D. Dodds
+- Richard R. Seipert
+- Carlito B. Lebrilla
+venue: Analytical Biochemistry
+volume: '381'
+page_range: 205-213
+doi: 10.1016/j.ab.2008.06.041
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

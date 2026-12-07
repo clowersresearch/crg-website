@@ -1,0 +1,19 @@
+---
+title: Digital mass filter analysis in stability zones A and B
+date: '2018-12-01'
+year: 2018
+authors:
+- Bojana Opačić
+- Adam P. Huntley
+- Brian H. Clowers
+- Peter T. A. Reilly
+venue: Journal of Mass Spectrometry
+volume: '53'
+page_range: 1155-1168
+doi: 10.1002/jms.4295
+topics: []
+source: orcid
+toc_status: missing
+---
+
+Digitally driven mass filter analysis is an advancing field. This work presents a tutorial of digital waveforms, stability diagrams, and pseudopotential well plots. Experimental results on digitally driven mass filter analysis in stability zones A and B are also shown. This work explains duty cycle manipulation of the waveforms to axially trap and eject ions from linear quadrupoles and how to change and distort the stability diagrams to create mass filters and their effects on the pseudopotential well depth. It discusses the sensitivity and resolution that can be obtained and what limits these benchmarks. It reveals the advantages of mass filter operation without any added direct current potential between the quadrupole electrodes ( a = 0).

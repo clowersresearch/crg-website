@@ -1,0 +1,22 @@
+---
+title: Non-contact vapor detection of illicit drugs via atmospheric flow tube-mass spectrometry
+date: '2020-01-01'
+year: 2020
+authors:
+- Kelsey A. Morrison
+- Blandina R. Valenzuela
+- Elizabeth H. Denis
+- Megan K. Nims
+- David A. Atkinson
+- Brian H. Clowers
+- Robert G. Ewing
+venue: The Analyst
+volume: '145'
+page_range: 6485-6492
+doi: 10.1039/d0an00691b
+topics: []
+source: orcid
+toc_status: missing
+---
+
+Atmospheric flow tube-mass spectrometry (AFT-MS) enables real-time, non-contact detection of fentanyl, heroin, and other illicit drugs at parts-per-quadrillion vapor levels or from femtograms of residue.

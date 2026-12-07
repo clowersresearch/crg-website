@@ -1,0 +1,18 @@
+---
+title: Augmenting Ion Trap Mass Spectrometers Using a Frequency Modulated Drift Tube Ion Mobility Spectrometer
+date: '2016-03-15'
+year: 2016
+authors:
+- Kelsey A. Morrison
+- William F. Siems
+- Brian H. Clowers
+venue: Analytical Chemistry
+volume: '88'
+page_range: 3121-3129
+doi: 10.1021/acs.analchem.5b04223
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

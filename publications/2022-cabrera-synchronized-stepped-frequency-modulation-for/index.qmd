@@ -1,0 +1,17 @@
+---
+title: Synchronized Stepped Frequency Modulation for Multiplexed Ion Mobility Measurements
+date: '2022-03-02'
+year: 2022
+authors:
+- Elvin R. Cabrera
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '33'
+page_range: 557-564
+doi: 10.1021/jasms.1c00365
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

@@ -1,0 +1,19 @@
+---
+title: Improving Ion Mobility Mass Spectrometry of Proteins through Tristate Gating and Optimization of Multiplexing Parameters
+date: '2023-01-04'
+year: 2023
+authors:
+- Jamie P. Butalewicz
+- James D. Sanders
+- Brian H. Clowers
+- Jennifer S. Brodbelt
+venue: Journal of the American Society for Mass Spectrometry
+volume: '34'
+page_range: 101-108
+doi: 10.1021/jasms.2c00274
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

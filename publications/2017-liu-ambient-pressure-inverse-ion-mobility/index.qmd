@@ -1,0 +1,21 @@
+---
+title: Ambient Pressure Inverse Ion Mobility Spectrometry Coupled to Mass Spectrometry
+date: '2017-03-07'
+year: 2017
+authors:
+- Wenjie Liu
+- Austen L. Davis
+- William F. Siems
+- Dulin Yin
+- Brian H. Clowers
+- Herbert H. Hill
+venue: Analytical Chemistry
+volume: '89'
+page_range: 2800-2806
+doi: 10.1021/acs.analchem.6b03727
+topics: []
+source: orcid
+toc_status: missing
+---
+
+

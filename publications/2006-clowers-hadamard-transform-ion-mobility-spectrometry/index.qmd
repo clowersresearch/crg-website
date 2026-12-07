@@ -1,0 +1,19 @@
+---
+title: Hadamard Transform Ion Mobility Spectrometry
+date: '2006-01-01'
+year: 2006
+authors:
+- Brian H. Clowers
+- William F. Siems
+- Herbert H. Hill
+- Steven M. Massick
+venue: Analytical Chemistry
+volume: '78'
+page_range: 44-51
+doi: 10.1021/ac050615k
+topics: []
+source: orcid
+toc_status: missing
+---
+
+
