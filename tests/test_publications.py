@@ -65,3 +65,9 @@ def test_queue_keeps_failed_lines(site, fake_crossref):
 def test_add_doi_refuses_duplicate(site, fake_crossref):
     with pytest.raises(CrgError, match="already on the site"):
         publications.add_doi(site, "10.1016/j.chroma.2023.464207", "manual", fake_crossref)
+
+
+def test_sync_refuses_empty_record(site, fake_crossref):
+    with pytest.raises(CrgError, match="lists no public works"):
+        publications.sync_orcid(site, "0000-0002-5809-9379",
+                                fetch_works=lambda _: {"group": []}, fetch=fake_crossref)

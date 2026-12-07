@@ -75,5 +75,5 @@ jobs:
       - name: Report a failed run
         if: failure()
         run: |
-          { echo "The publication check failed. Run log: $RUN_URL"; echo; cat queue.md orcid.md 2>/dev/null; } > body.md
+          { echo "The publication check failed. Run log: $RUN_URL"; echo; for f in queue.md orcid.md; do if [ -f "$f" ]; then cat "$f"; fi; done; } > body.md
           PYTHONPATH=scripts python -m crg ensure-issue --title "Publication check failed" --body-file body.md --label maintenance

@@ -141,4 +141,6 @@ def main(argv: list[str] | None = None) -> int:
         return a.func(a, root, cfg)
     except CrgError as exc:
         print(f"crg: {exc}", file=sys.stderr)
+        if getattr(a, "summary", None):
+            Path(a.summary).write_text(f"**Stopped:** {exc}\n", encoding="utf-8")
         return 1

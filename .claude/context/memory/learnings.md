@@ -30,3 +30,5 @@ Read before working on this repository.
 - Crossref titles and abstracts can contain JATS markup. Strip tags before writing headers.
 - ORCID public API: `https://pub.orcid.org/v3.0/<iD>/works` with `Accept: application/json`. Each `group` holds one work; DOIs are in `external-ids.external-id[]` with `external-id-type: doi`.
 - This development sandbox cannot reach Crossref, ORCID or the GitHub API. Network code is tested against fixtures here and for real only in GitHub Actions.
+- 2026-12-07 First live ORCID run returned zero works for a valid iD: the public API only sees works set to visibility 'Everyone'. sync-orcid now refuses an empty record instead of reporting 'Added: 0' and finishing green.
+- 2026-12-07 Under 'bash -e', a brace group ending in 'cat missing-file 2>/dev/null' returns non-zero and stops the step. The Publications failure report died this way before opening its issue. Check files with 'if [ -f ]' instead. crg now also writes a refusal message into the --summary file, so the file exists after a failure.
