@@ -1,3 +1,6 @@
+metadata-files:
+  - config/site.yml   # github_org and github_repo reach page templates from here
+
 project:
   type: website
   output-dir: _site
@@ -15,6 +18,7 @@ website:
   site-url: "https://clowersresearch.github.io/crg-website/"
   repo-url: "https://github.com/clowersresearch/crg-website"
   repo-actions: [edit, issue]
+  favicon: assets/wsu/favicon.png
   page-navigation: false
   search:
     location: navbar
@@ -22,16 +26,20 @@ website:
   navbar:
     background: "#A60F2D"
     foreground: "#FFFFFF"
-    title: "Clowers Research Group"
+    # The bar shows the CRG wordmark only. The full group name stays in
+    # website.title above, which browsers and search engines use.
+    logo: assets/wsu/crg-wordmark.png
+    logo-alt: "CRG, Clowers Research Group, home"
+    title: false
     left:
       - href: research/index.qmd
         text: Research
       - href: publications/index.qmd
         text: Publications
-      - href: software/index.qmd
-        text: Software
       - href: hardware/index.qmd
         text: Hardware
+      - href: software/index.qmd
+        text: Software
       - href: people/index.qmd
         text: People
       - href: news/index.qmd

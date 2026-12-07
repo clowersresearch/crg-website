@@ -13,7 +13,5 @@ page_range: 338-347
 doi: 10.1037/pha0000257
 topics: []
 source: orcid
-toc_status: missing
 ---
 
-[Abstract not provided by Crossref. Add a short summary or leave this line out.]

@@ -12,7 +12,6 @@ page_range: 6660-6670
 doi: 10.1039/c9an01585j
 topics: []
 source: orcid
-toc_status: missing
 ---
 
 For time dispersive ion mobility experiments detail control over the mechanism of ion beam modulation is necessary to establish optimum performance as this parameter greatly influences the temporal width of the ion beam arriving at the detector.

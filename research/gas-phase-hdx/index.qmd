@@ -7,6 +7,7 @@ listing:
   - id: papers
     contents: "../../publications/*/index.qmd"
     template: ../../_templates/pub-list.ejs
+    page-size: 1000
     include:
       topics: gas-phase-hdx
     sort: "date desc"

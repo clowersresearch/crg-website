@@ -85,3 +85,10 @@ def test_doi_less_duplicates_are_not_reported_as_missing():
                            "work-summary": [{"title": {"title": {"value": "FIXTURE PAPER"}}}]})
     assert orcid.without_doi(works) == ["Conference abstract without DOI"]
     assert orcid.duplicates(works) == 1
+
+
+def test_same_slug_different_doi_gets_suffix(site, fake_crossref):
+    first = publications.add_doi(site, "10.1016/j.chroma.2099.000001", "manual", fake_crossref)
+    twin = dict(load("crossref_article.json")["message"], DOI="10.1101/2099.12.31.999")
+    second = publications.add_doi(site, "10.1101/2099.12.31.999", "manual", lambda d: twin)
+    assert second.parent.name == first.parent.name + "-2099-12-31-999"

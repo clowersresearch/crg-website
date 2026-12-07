@@ -34,11 +34,13 @@ Steps 1 to 4 can only be done in the GitHub web interface.
 | News item, new member, departure, paper | **Issues › New issue**, pick the form, submit. A pull request appears within a minute. | Brian or a maintainer merges |
 | Fix text on any page | "Edit this page" link at the bottom of the page, then propose the change | Same |
 | Paper not yet on the site | Wait for the Monday ORCID check, or add its DOI to `publications/queue.txt`, or use the paper form | Same |
+| Graphical abstract for a paper | **Add TOC graphic** link on the paper's page, then paste a screenshot (Cmd+V) into the form | Same |
+| Highlight a paper | Add `featured: true` to its header ("Edit this page"); it appears as a card at the top of Publications | Same |
 | Something wrong, no time to fix | **Page correction** form | Whoever picks it up |
 
 Automated issues all carry the `maintenance` label and are assigned to the people in `config/site.yml`:
 
-- **New publications** (pull request, Mondays): papers found on ORCID. Add topics and the TOC graphic before or after merging.
+- **New publications** (pull request, Mondays): papers found on ORCID. Add topics before or after merging. A TOC graphic is optional.
 - **Publications that could not be added**: DOIs Crossref could not resolve. Retried weekly.
 - **Broken links** (Mondays): links that did not answer.
 - **Roster review** (10 January, 10 August): tick who is still in the group, file a departure form for anyone who left.
@@ -53,7 +55,7 @@ Only issues opened by members and collaborators of the repository are turned int
 config/site.yml          ORCID iD, organization, maintainers, topics: edit settings here
 index.qmd, join.qmd      home page and Join page (_join-section.qmd is shared by both)
 research/<topic>/        one page per research area; folder name = topic slug
-publications/<slug>/     one folder per paper: index.qmd + featured.png (TOC graphic)
+publications/<slug>/     one folder per paper: index.qmd, plus featured.png if it has a TOC graphic
 publications/queue.txt   DOIs waiting to be added
 software/<name>/         one page per repository
 hardware/<name>/         one page per instrument design

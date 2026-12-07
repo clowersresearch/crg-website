@@ -83,3 +83,34 @@ def test_publication_form_sets_topics(site, fake_crossref):
 def test_issue_needs_one_intake_label(site):
     with pytest.raises(CrgError):
         issueforms.run(site, {"labels": [{"name": "intake"}], "body": ""})
+
+
+TOC_DOI = "10.1016/j.chroma.2023.464207"
+TOC_DIR = "publications/2023-kinlein-dynamic-traveling-wave"
+
+
+def test_toc_graphic_pasted(site):
+    text = body(**{"DOI": f"https://doi.org/{TOC_DOI}", "TOC graphic": IMG})
+    res = issueforms.run(site, issue("intake:toc", text), get=lambda u, h: PNG)
+    assert res.problems == []
+    assert res.changed == [f"{TOC_DIR}/index.qmd", f"{TOC_DIR}/featured.png"]
+    meta, _ = frontmatter.read(site / TOC_DIR / "index.qmd")
+    assert meta["image"] == "featured.png"
+    assert (site / TOC_DIR / "featured.png").read_bytes() == PNG
+    assert validate.run(site, config.load(site)).errors == []
+
+
+def test_toc_graphic_replaces_and_says_so(site):
+    issueforms.run(site, issue("intake:toc", body(**{"DOI": TOC_DOI, "TOC graphic": IMG})), get=lambda u, h: PNG)
+    res = issueforms.run(site, issue("intake:toc", body(**{"DOI": TOC_DOI, "TOC graphic": IMG})), get=lambda u, h: PNG)
+    assert any("Replaced the earlier graphic" in p for p in res.problems)
+
+
+def test_toc_graphic_needs_an_image(site):
+    res = issueforms.run(site, issue("intake:toc", body(**{"DOI": TOC_DOI, "TOC graphic": "see attached"})))
+    assert res.changed == [] and "No image found" in res.problems[0]
+
+
+def test_toc_graphic_unknown_doi(site):
+    res = issueforms.run(site, issue("intake:toc", body(**{"DOI": "10.9999/none", "TOC graphic": IMG})), get=lambda u, h: PNG)
+    assert res.changed == [] and "No paper with DOI" in res.problems[0]

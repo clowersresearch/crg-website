@@ -100,11 +100,10 @@ def check_publication(root, page, rel, meta, topics, res, dois):
         res.errors.append(f"{rel}: 'authors' must be a list, one name per entry")
     elif any("," in str(a) for a in meta["authors"]):
         res.errors.append(f"{rel}: author names must not contain commas (write 'Brian H. Clowers')")
-    status = meta.get("toc_status", "missing")
-    if status not in ("missing", "added", "none"):
-        res.errors.append(f"{rel}: 'toc_status' must be missing, added or none")
-    if status == "missing" and not meta.get("image"):
-        res.warnings.append(f"{rel}: TOC graphic to add (save as featured.png and set image: featured.png)")
+    if "toc_status" in meta:
+        res.errors.append(f"{rel}: 'toc_status' is no longer used; delete the line (the image field alone says whether a graphic exists)")
+    if "featured" in meta and not isinstance(meta["featured"], bool):
+        res.errors.append(f"{rel}: 'featured' must be true or false")
     for key in ("preprint", "pdf", "si", "code", "data", "app"):
         if meta.get(key) and not URL_RE.match(str(meta[key])):
             res.errors.append(f"{rel}: '{key}' must be a full https:// link")

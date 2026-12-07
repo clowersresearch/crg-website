@@ -1,0 +1,6 @@
+# Applies to every page in publications/. Paper pages show the citation,
+# links and graphical abstract (or an "Add TOC graphic" link) under the title.
+format:
+  html:
+    template-partials:
+      - ../_partials/title-metadata.html

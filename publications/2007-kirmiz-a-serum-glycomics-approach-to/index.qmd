@@ -21,7 +21,5 @@ page_range: 43-55
 doi: 10.1074/mcp.m600171-mcp200
 topics: []
 source: orcid
-toc_status: missing
 ---
 
-[Abstract not provided by Crossref. Add a short summary or leave this line out.]

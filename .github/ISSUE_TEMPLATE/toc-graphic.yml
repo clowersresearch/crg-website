@@ -1,0 +1,24 @@
+name: Add TOC graphic
+description: Add or replace the graphical abstract for a paper already on the site.
+title: "TOC graphic"
+labels: ["intake", "intake:toc"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Take a screenshot of the graphical abstract, click in the box below and paste it (Cmd+V on a Mac, Ctrl+V on Windows). Dragging an image file in works too. Submitting opens a pull request for review.
+  - type: input
+    id: doi
+    attributes:
+      label: DOI
+      description: Filled in when you arrive from the paper's page.
+      placeholder: "10.1021/jasms.5c00044"
+    validations:
+      required: true
+  - type: textarea
+    id: graphic
+    attributes:
+      label: TOC graphic
+      description: Paste or drag one image here.
+    validations:
+      required: true

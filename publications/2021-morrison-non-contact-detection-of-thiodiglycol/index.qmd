@@ -11,7 +11,6 @@ page_range: 3263-3272
 doi: 10.1039/d0an01793k
 topics: []
 source: orcid
-toc_status: missing
 ---
 
 Thiodiglycol (TDG) is a synthetic precursor and an environmental degradation product of sulfur mustard (HD).

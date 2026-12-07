@@ -1,0 +1,17 @@
+<%
+// Featured papers: large cards with the graphical abstract. Only papers with
+// featured: true are passed in (listing include filter). A featured paper
+// without an image still gets a card, with the citation only.
+const asList = (v) => !v ? [] : (Array.isArray(v) ? v : String(v).split(/,\s*/));
+%>
+<% if (items.length > 0) { %>
+<div class="crg-featured-pubs list">
+<% for (const item of items) { %>
+<div class="crg-featured-pub" <%= metadataAttrs(item) %>>
+<% if (item.image) { %><a href="<%- item.path %>"><img src="<%- item.image %>" alt="Graphical abstract"></a><% } %>
+<p class="crg-pub-title"><a href="<%- item.path %>"><%- item.title %></a></p>
+<p class="crg-pub-cite"><%- asList(item.authors).join(", ") %>. <em><%- item.venue || "" %></em> <%- item.year || "" %>.</p>
+</div>
+<% } %>
+</div>
+<% } %>

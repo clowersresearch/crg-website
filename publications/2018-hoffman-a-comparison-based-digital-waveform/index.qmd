@@ -14,7 +14,6 @@ page_range: 084101
 doi: 10.1063/1.5004798
 topics: []
 source: orcid
-toc_status: missing
 ---
 
 A comparison-based digital waveform generator has been developed that directly enables purely duty cycle controlled digital mass filters. This waveform generator operates by the comparison of a periodic waveform and a DC level to produce a digital waveform. The improved duty cycle realized by this method of waveform generation is demonstrated by producing a mass spectrum of electrosprayed lysozyme by varying the duty cycle of a digital waveform applied to a quadrupole rod set. Operation and control of the waveform generator using an inexpensive open-source microcontroller is discussed.
