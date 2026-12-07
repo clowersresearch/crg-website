@@ -1,0 +1,96 @@
+---
+pagetitle: "Clowers Research Group"
+page-layout: full
+listing:
+  - id: featured
+    contents: "news/*/index.qmd"
+    template: _templates/featured.ejs
+    include:
+      featured: true
+    sort: "date desc"
+    max-items: 2
+  - id: areas
+    contents: "research/*/index.qmd"
+    template: _templates/research-cards.ejs
+    sort: "order"
+  - id: repos
+    contents: "software/*/index.qmd"
+    template: _templates/software-cards.ejs
+    sort: "order"
+    max-items: 4
+    template-params:
+      topics:
+        ion-mobility-slim: Ion mobility and SLIM
+        gas-phase-hdx: Gas-phase hydrogen/deuterium exchange
+        ims-ms-instrumentation: Ion mobility-mass spectrometry instrumentation
+        simulation-teaching: Simulation and teaching tools
+  - id: recent
+    contents: "publications/*/index.qmd"
+    template: _templates/pub-list.ejs
+    sort: "date desc"
+    max-items: 3
+    template-params:
+      tools: false
+      topics:
+        ion-mobility-slim: Ion mobility and SLIM
+        gas-phase-hdx: Gas-phase hydrogen/deuterium exchange
+        ims-ms-instrumentation: Ion mobility-mass spectrometry instrumentation
+        simulation-teaching: Simulation and teaching tools
+---
+
+::: {.crg-wide}
+
+::: {.crg-hero}
+::: {.crg-hero-text}
+[Clowers Research Group]{.crg-eyebrow}
+
+# Ion mobility spectrometry, mass spectrometry and gas-phase ion chemistry
+
+[TODO: one or two sentences on the group's research, written by Brian.]
+
+[Research](research/index.qmd){.crg-btn .crg-btn-primary} [Code on GitHub](software/index.qmd){.crg-btn .crg-btn-outline}
+:::
+
+::: {.crg-hero-image}
+::: {.crg-placeholder style="height: 280px"}
+Photo to add: a SLIM board, drift tube or the lab. Save it as `assets/home-hero.jpg` and replace this block with `![](assets/home-hero.jpg)`.
+:::
+:::
+:::
+
+::: {#featured}
+:::
+
+::: {.crg-section}
+::: {.crg-section-head}
+## Research areas
+[All research](research/index.qmd)
+:::
+
+::: {#areas}
+:::
+:::
+
+::: {.crg-section}
+::: {.crg-section-head}
+## Open software
+[All software](software/index.qmd)
+:::
+
+::: {#repos}
+:::
+:::
+
+::: {.crg-section}
+::: {.crg-section-head}
+## Recent publications
+[Full list](publications/index.qmd)
+:::
+
+::: {#recent}
+:::
+:::
+
+{{< include _join-section.qmd >}}
+
+:::

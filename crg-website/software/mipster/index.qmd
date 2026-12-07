@@ -1,0 +1,13 @@
+---
+title: "mipster"
+description: "Interactive control and automation for MIPS electronics, starting with ramp and pulse table generation."
+order: 4
+repo: bhclowers/mipster
+repo_confirmed: false
+topics: [ims-ms-instrumentation]
+stack: Python
+---
+
+mipster is a marimo app that writes command strings for MIPS control electronics from GAA Custom Electronics. Its first tab builds timing tables with voltage levels and ramps, notes where a time has to be rounded to a whole clock cycle, and reports the length of the sequence. More tabs for other MIPS control schemes are planned.
+
+[TODO: confirm the repository address.]

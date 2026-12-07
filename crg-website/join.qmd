@@ -1,0 +1,7 @@
+---
+title: "Join the group"
+---
+
+{{< include _join-section.qmd >}}
+
+Questions about the graduate program go to the department's graduate office at [chem.grad@wsu.edu](mailto:chem.grad@wsu.edu) or 509-335-5585. The [application page](https://chem.wsu.edu/graduate-studies/application-process/) lists the full requirements, including the personal statement, CV, three recommenders, transcripts and English proficiency scores for international applicants.

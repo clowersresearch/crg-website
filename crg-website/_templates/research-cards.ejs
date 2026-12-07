@@ -1,0 +1,21 @@
+<%
+// Research area cards. Header fields: title, description, image, example.
+%>
+<% if (items.length === 0) { %><p class="crg-muted">None listed yet.</p><% } %>
+<div class="crg-grid list">
+<% for (const item of items) { %>
+<div class="crg-card" <%= metadataAttrs(item) %>>
+<a class="crg-card-link" href="<%- item.path %>">
+<% if (item.image) { %>
+<img class="crg-card-img" src="<%- item.image %>" alt="">
+<% } else { %>
+<div class="crg-card-img crg-placeholder">Figure to add</div>
+<% } %>
+<div class="crg-card-body">
+<p class="crg-card-title"><%- item.title %><% if (item.example) { %><span class="crg-badge-example">example</span><% } %></p>
+<p class="crg-card-text"><%- item.description || "" %></p>
+</div>
+</a>
+</div>
+<% } %>
+</div>

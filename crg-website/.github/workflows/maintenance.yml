@@ -1,0 +1,77 @@
+# Scheduled reminders. Each opens one labelled issue, or comments on the open
+# one with the same title, so reminders never pile up as duplicates.
+name: Maintenance
+
+on:
+  schedule:
+    - cron: "29 16 * * 1"     # weekly link check, Mondays 16:29 UTC
+    - cron: "23 16 10 1,8 *"  # roster review, 10 January and 10 August
+    - cron: "41 16 15 1,7 *"  # stale pages, 15 January and 15 July
+  workflow_dispatch:
+    inputs:
+      task:
+        description: Which check to run
+        type: choice
+        options: [links, roster, stale]
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    if: github.event.schedule == '29 16 * * 1' || inputs.task == 'links'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Check links in page sources
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --exclude "^mailto:" "./**/*.qmd" "./config/*.yml"
+          output: links.md
+          fail: false
+      - name: Open or update the issue
+        if: steps.lychee.outputs.exit_code != '0'
+        run: |
+          { echo "The weekly link check found links that did not answer. Fix or remove each one, then close this issue."; echo; cat links.md; } > body.md
+          PYTHONPATH=scripts python -m crg ensure-issue --title "Broken links" --body-file body.md --label maintenance
+
+  roster:
+    if: github.event.schedule == '23 16 10 1,8 *' || inputs.task == 'roster'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: |
+          PYTHONPATH=scripts python -m crg roster-report --summary body.md
+          PYTHONPATH=scripts python -m crg ensure-issue --title "Roster review $(date +%Y-%m)" --body-file body.md --label maintenance
+
+  stale:
+    if: github.event.schedule == '41 16 15 1,7 *' || inputs.task == 'stale'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # full history, needed for last-edited dates
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - id: report
+        run: PYTHONPATH=scripts python -m crg stale-report --summary body.md
+      - if: steps.report.outputs.stale != '0'
+        run: PYTHONPATH=scripts python -m crg ensure-issue --title "Pages to review" --body-file body.md --label maintenance

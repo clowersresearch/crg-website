@@ -1,0 +1,9 @@
+_site/
+.quarto/
+__pycache__/
+*.pyc
+.pytest_cache/
+/.luarc.json
+
+/.quarto/
+**/*.quarto_ipynb

@@ -1,0 +1,59 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "**/*.qmd"
+    - "!**/_template/**"
+  resources:
+    - assets/wsu/
+
+website:
+  title: "Clowers Research Group"
+  description: "Ion mobility spectrometry, mass spectrometry and gas-phase ion chemistry at Washington State University."
+
+  site-url: "https://clowersresearch.github.io/crg-website/"
+  repo-url: "https://github.com/clowersresearch/crg-website"
+  repo-actions: [edit, issue]
+  page-navigation: false
+  search:
+    location: navbar
+    type: textbox
+  navbar:
+    background: "#A60F2D"
+    foreground: "#FFFFFF"
+    title: "Clowers Research Group"
+    left:
+      - href: research/index.qmd
+        text: Research
+      - href: publications/index.qmd
+        text: Publications
+      - href: software/index.qmd
+        text: Software
+      - href: hardware/index.qmd
+        text: Hardware
+      - href: people/index.qmd
+        text: People
+      - href: news/index.qmd
+        text: News
+      - href: join.qmd
+        text: Join
+  page-footer:
+    background: "#4D4D4D"
+    foreground: "#FFFFFF"
+    left: "Clowers Research Group · Department of Chemistry · Fulmer 549 · Washington State University"
+    right:
+      - text: "brian.clowers@wsu.edu"
+        href: "mailto:brian.clowers@wsu.edu"
+      - text: "ORCID"
+        href: "https://orcid.org/0000-0002-5809-9379"
+      - text: "GitHub"
+        href: "https://github.com/clowersresearch"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - assets/styles.scss
+    toc: false
+    include-after-body: assets/site-script.html

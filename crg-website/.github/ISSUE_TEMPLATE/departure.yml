@@ -1,0 +1,39 @@
+name: Member departure
+description: Move someone who has graduated or left to Former members.
+title: "Departure: "
+labels: ["intake", "intake:departure"]
+body:
+  - type: markdown
+    attributes:
+      value: The person's page is kept and moved to the Former members list. Nothing is deleted.
+  - type: input
+    attributes:
+      label: Member
+      description: Name exactly as shown on the People page.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: End year
+      placeholder: "2027"
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Degree earned
+      options:
+        - Ph.D.
+        - M.S.
+        - B.S.
+        - None
+  - type: input
+    attributes:
+      label: Thesis or dissertation title
+  - type: input
+    attributes:
+      label: Thesis link
+      description: DOI or repository link, if available.
+  - type: input
+    attributes:
+      label: Next position
+      description: For example "Scientist, Pacific Northwest National Laboratory".

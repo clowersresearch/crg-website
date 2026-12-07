@@ -1,0 +1,39 @@
+{
+ "status": "ok",
+ "message": {
+  "DOI": "10.26434/chemrxiv-2099-abcde",
+  "type": "posted-content",
+  "title": [
+   "Fixture preprint"
+  ],
+  "author": [
+   {
+    "given": "Bea",
+    "family": "Sample"
+   }
+  ],
+  "institution": [
+   {
+    "name": "ChemRxiv"
+   }
+  ],
+  "posted": {
+   "date-parts": [
+    [
+     2099,
+     1,
+     2
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2099,
+     1,
+     2
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,13 @@
+---
+title: "Research"
+listing:
+  id: areas
+  contents: "*/index.qmd"
+  template: ../_templates/research-cards.ejs
+  sort: "order"
+---
+
+[TODO: a short paragraph, written by Brian, on how the research areas below connect.]
+
+::: {#areas}
+:::

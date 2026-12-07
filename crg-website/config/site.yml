@@ -1,0 +1,33 @@
+# Site-wide settings. Every script and workflow reads these values from here.
+# Edit this file instead of hunting for values elsewhere.
+
+group_name: Clowers Research Group
+department: Department of Chemistry
+institution: Washington State University
+
+# Publications are synchronised from this ORCID record.
+orcid: 0000-0002-5809-9379
+
+# GitHub organization and repository that host this site.
+
+github_org: clowersresearch
+github_repo: crg-website
+
+# GitHub usernames assigned to maintenance issues.
+maintainers:
+  - bhclowers
+
+# Research area slugs. Every publication, software or hardware entry
+# must use only these values in its `topics` field.
+topics:
+  ion-mobility-slim: Ion mobility and SLIM
+  gas-phase-hdx: Gas-phase hydrogen/deuterium exchange
+  ims-ms-instrumentation: Ion mobility-mass spectrometry instrumentation
+  simulation-teaching: Simulation and teaching tools
+
+# Pages not edited for this many months are listed in the stale-page issue.
+stale_after_months: 18
+
+# Graduate admissions information shown on the Join page.
+grad_application_url: https://chem.wsu.edu/graduate-studies/application-process/
+contact_email: brian.clowers@wsu.edu

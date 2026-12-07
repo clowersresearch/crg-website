@@ -1,0 +1,13 @@
+---
+title: "tau"
+description: "Collision cross section calculation with the projection approximation, in Python."
+order: 5
+repo: bhclowers/tau
+repo_confirmed: true
+topics: [simulation-teaching]
+stack: Python
+---
+
+tau calculates collision cross sections from molecular structures using the projection approximation. Example structures are included as text xyz files.
+
+[Repository](https://github.com/bhclowers/tau)

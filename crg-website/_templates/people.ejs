@@ -1,0 +1,23 @@
+<%
+// Current members as cards. Header fields: title (name), role, start_year,
+// image, email, github, orcid, example.
+const roleOrder = ["Principal investigator", "Postdoctoral researcher", "Graduate student", "Undergraduate researcher", "Staff", "Visiting researcher"];
+const sorted = items.slice().sort((a, b) => {
+const ra = roleOrder.indexOf(a.role), rb = roleOrder.indexOf(b.role);
+return (ra === rb) ? String(a.title).localeCompare(String(b.title)) : ra - rb;
+});
+%>
+<% if (items.length === 0) { %><p class="crg-muted">None listed yet.</p><% } %>
+<div class="crg-grid list">
+<% for (const item of sorted) { %>
+<div class="crg-card crg-person" <%= metadataAttrs(item) %>>
+<a class="crg-card-link" href="<%- item.path %>">
+<% if (item.image) { %><img src="<%- item.image %>" alt="Photo of <%- item.title %>"><% } else { %><div class="crg-placeholder">Photo to add</div><% } %>
+<div class="crg-card-body">
+<p class="crg-card-title"><%- item.title %><% if (item.example) { %><span class="crg-badge-example">example</span><% } %></p>
+<p class="crg-card-text"><%- item.role || "" %><% if (item.start_year) { %>, since <%- item.start_year %><% } %></p>
+</div>
+</a>
+</div>
+<% } %>
+</div>

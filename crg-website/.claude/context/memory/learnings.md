@@ -1,0 +1,32 @@
+# Learnings
+
+Read before working on this repository.
+
+## Quarto
+
+- Quarto listing templates (EJS) use lodash template rules: `<%= x %>` writes raw HTML, `<%- x %>` escapes it. Use `<%- %>` for every value that comes from an entry header (titles, names, abstracts). Use `<%= %>` only for HTML the template itself builds.
+- A list field in a header (for example `authors` or `topics`) can reach a listing template as one comma-joined string instead of an array. Templates normalise with a helper that accepts both.
+- Listing `contents:` globs match template folders too. Exclude `_template` folders explicitly.
+- Some header field names are reserved by Quarto and change behaviour: `aliases` (redirects), `language` (expects a file), `journal` (expects an object: render fails). `pages` is avoided for the same reason. Use `venue` and `page_range` for papers, `name_variants` for people, `stack` for software. `crg validate` rejects the reserved names.
+- Listing template output goes through the Markdown reader. Any line indented four spaces or more becomes a code block and the HTML shows as text. Keep every line of an `.ejs` template flush left.
+- `title-block-style: none` at the top of a page header did not hide the title on the home page. The home page uses `pagetitle:` with no `title:` instead.
+- Custom listing templates receive `template-params` from the listing header as `templateParams`. Topic labels reach templates this way; `crg validate` keeps them equal to `config/site.yml`.
+- Listing `include:` with a list field (`topics: ion-mobility-slim`) matches entries whose list contains the value.
+- `quarto render` is the real test. A page can look fine in a diff and still fail to render.
+
+## Workflows
+
+- A plain YAML scalar containing ': ' (for example a `run:` line with "review: ${{ ... }}") breaks the workflow file. Use a `run: |` block and pass values through `env:`.
+- Pull requests opened with the default `GITHUB_TOKEN` do not trigger other workflows. The `BOT_TOKEN` secret avoids this; without it the PR body tells the reviewer to close and reopen.
+- `actionlint` (pip package `actionlint-py`) checks workflow files offline.
+
+## Python
+
+- Do not name a module `site.py`. It shadows the standard library module and breaks imports. The tool package is `scripts/crg`.
+
+## Crossref and ORCID
+
+- Crossref `type` separates `journal-article` from `posted-content` (preprints). Dates: try `published-print`, then `published-online`, then `published`, then `issued`.
+- Crossref titles and abstracts can contain JATS markup. Strip tags before writing headers.
+- ORCID public API: `https://pub.orcid.org/v3.0/<iD>/works` with `Accept: application/json`. Each `group` holds one work; DOIs are in `external-ids.external-id[]` with `external-id-type: doi`.
+- This development sandbox cannot reach Crossref, ORCID or the GitHub API. Network code is tested against fixtures here and for real only in GitHub Actions.

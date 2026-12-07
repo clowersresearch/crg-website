@@ -1,0 +1,21 @@
+::: {.crg-join #join}
+## Join the group
+
+::: {.crg-join-grid}
+::: {.crg-join-card}
+### Graduate students
+
+Admission is through the WSU Chemistry Ph.D. program. Applications received by December 12 get priority consideration for the following fall semester, and applicants with research experience receive priority. Name the Clowers group in the personal statement.
+
+[Application process](https://chem.wsu.edu/graduate-studies/application-process/){.crg-btn .crg-btn-primary}
+:::
+
+::: {.crg-join-card}
+### Undergraduates and postdocs
+
+[TODO: short note on undergraduate research and postdoctoral openings.] Send a CV and a few lines on research interests.
+
+[brian.clowers@wsu.edu](mailto:brian.clowers@wsu.edu)
+:::
+:::
+:::

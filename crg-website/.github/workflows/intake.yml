@@ -1,0 +1,67 @@
+# Turns an issue-form submission into a pull request.
+# Runs only for issues opened by repository owners, members or collaborators,
+# so outsiders cannot generate pull requests on a public repository.
+# Issue text is passed to the script through the event file, never through
+# the shell command line.
+name: Intake
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  intake:
+    if: >-
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association) &&
+      contains(join(github.event.issue.labels.*.name, ','), 'intake:')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+      HAS_BOT_TOKEN: ${{ secrets.BOT_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Build page files from the form
+        id: intake
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=scripts python -m crg from-issue --event "$GITHUB_EVENT_PATH" --summary pr-body.md
+
+      - name: Tell the submitter why nothing was created
+        if: failure() && hashFiles('pr-body.md') != ''
+        run: |
+          { echo "No pull request was opened. Fix the points below by editing this issue's text, then re-run the Intake workflow from the Actions tab."; echo; cat pr-body.md; } > reply.md
+          gh issue comment "$ISSUE" --body-file reply.md
+
+      - name: Note when build checks will not start on their own
+        if: env.HAS_BOT_TOKEN != 'true'
+        run: |
+          printf '\n> The repository has no BOT_TOKEN secret, so the build check does not start automatically on this pull request. Close and reopen it to run the check before merging.\n' >> pr-body.md
+
+      - name: Open the pull request
+        id: pr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.BOT_TOKEN || github.token }}
+          branch: intake/issue-${{ github.event.issue.number }}
+          title: ${{ steps.intake.outputs.title }}
+          body-path: pr-body.md
+          commit-message: ${{ steps.intake.outputs.title }} (from issue #${{ github.event.issue.number }})
+          labels: intake
+
+      - name: Link the pull request on the issue
+        if: steps.pr.outputs.pull-request-url != ''
+        env:
+          PR_URL: ${{ steps.pr.outputs.pull-request-url }}
+        run: |
+          gh issue comment "$ISSUE" --body "Pull request opened for review: $PR_URL"

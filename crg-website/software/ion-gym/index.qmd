@@ -1,0 +1,13 @@
+---
+title: "ion_gym"
+description: "Ion simulation framework: electric field solutions for electrode geometries and ion trajectories in 2-D and 3-D, with teaching notebooks."
+order: 1
+repo: bhclowers/ion_gym
+repo_confirmed: true
+topics: [simulation-teaching, ion-mobility-slim]
+stack: Python
+---
+
+ion_gym builds an electrode geometry, solves the electric field and flies ions through it. A planar 2-D route and a 3-D route share the same solver. Changing electrode voltages reweights cached field solutions instead of solving again. A statistical diffusion collision model covers buffer gas at moderate pressure. Teaching notebooks walk through an einzel lens, a quadrupole, an ion funnel, field export and trajectory files.
+
+[Repository](https://github.com/bhclowers/ion_gym)

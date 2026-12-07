@@ -1,0 +1,26 @@
+# Run once from the Actions tab after creating the repository. Issue forms
+# and workflows rely on these labels; GitHub does not create them on its own.
+name: Create labels
+
+on:
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  labels:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          gh label create intake --color A60F2D --description "Submitted through an issue form" --force
+          gh label create intake:news --color CCCCCC --description "News item form" --force
+          gh label create intake:member --color CCCCCC --description "New member form" --force
+          gh label create intake:departure --color CCCCCC --description "Member departure form" --force
+          gh label create intake:publication --color CCCCCC --description "Publication form" --force
+          gh label create correction --color 4D4D4D --description "Something on the site is wrong" --force
+          gh label create maintenance --color 4D4D4D --description "Opened by a scheduled check" --force
+          gh label create publications --color 4D4D4D --description "Weekly publication pull request" --force

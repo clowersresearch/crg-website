@@ -1,0 +1,49 @@
+name: New group member
+description: Add a person to the People page.
+title: "New member: "
+labels: ["intake", "intake:member"]
+body:
+  - type: markdown
+    attributes:
+      value: Submitting this form opens a pull request with the new page. Nothing is published until it is reviewed and merged.
+  - type: input
+    attributes:
+      label: Full name
+      description: As it should appear on the site.
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Role
+      options:
+        - Graduate student
+        - Postdoctoral researcher
+        - Undergraduate researcher
+        - Staff
+        - Visiting researcher
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Start year
+      placeholder: "2027"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Short bio
+      description: Two to four sentences. Research focus, previous degree.
+  - type: textarea
+    attributes:
+      label: Photo
+      description: Optional. Drag one portrait image into this box.
+  - type: input
+    attributes:
+      label: Email
+  - type: input
+    attributes:
+      label: GitHub username
+  - type: input
+    attributes:
+      label: ORCID iD
+      placeholder: "0000-0000-0000-0000"

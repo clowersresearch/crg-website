@@ -1,0 +1,16 @@
+<%
+// Former members as a list, newest first. Header fields: title, degree,
+// end_year, thesis, next_position.
+const sorted = items.slice().sort((a, b) => (Number(b.end_year) || 0) - (Number(a.end_year) || 0));
+%>
+<% if (items.length === 0) { %><p class="crg-muted">None listed yet.</p><% } %>
+<ul class="crg-alumni-list list">
+<% for (const item of sorted) { %>
+<li <%= metadataAttrs(item) %>>
+<a href="<%- item.path %>"><strong><%- item.title %></strong></a><% if (item.example) { %><span class="crg-badge-example">example</span><% } %>
+<span class="crg-muted"><%- [item.degree, item.end_year].filter(Boolean).join(", ") %></span><br>
+<% if (item.thesis) { %><em><%- item.thesis %></em><br><% } %>
+<% if (item.next_position) { %><span class="crg-muted">Now: <%- item.next_position %></span><% } %>
+</li>
+<% } %>
+</ul>

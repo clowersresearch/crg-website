@@ -1,0 +1,16 @@
+name: Page correction
+description: Report something on the site that is wrong or out of date.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    attributes:
+      label: Page
+      description: Link to the page.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What should change
+    validations:
+      required: true

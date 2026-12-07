@@ -1,0 +1,22 @@
+---
+title: "People"
+listing:
+  - id: current
+    contents: "*/index.qmd"
+    template: ../_templates/people.ejs
+    include:
+      status: current
+  - id: alumni
+    contents: "*/index.qmd"
+    template: ../_templates/alumni.ejs
+    include:
+      status: alumni
+---
+
+::: {#current}
+:::
+
+## Former members
+
+::: {#alumni}
+:::

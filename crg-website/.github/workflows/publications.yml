@@ -1,0 +1,79 @@
+# Weekly: adds papers from the ORCID record and the DOI queue as one pull
+# request (the same branch is updated while it is open, so there is never
+# more than one). Also runs when publications/queue.txt changes on main.
+name: Publications
+
+on:
+  schedule:
+    - cron: "17 15 * * 1"   # Mondays 15:17 UTC
+  push:
+    branches: [main]
+    paths: [publications/queue.txt]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: publications
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HAS_BOT_TOKEN: ${{ secrets.BOT_TOKEN != '' }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: DOI queue
+        id: queue
+        run: PYTHONPATH=scripts python -m crg process-queue --summary queue.md
+
+      - name: ORCID record
+        id: orcid
+        run: PYTHONPATH=scripts python -m crg sync-orcid --summary orcid.md
+
+      - name: Pull request text
+        run: |
+          {
+            echo "Papers found on the ORCID record or in the DOI queue."
+            echo
+            echo "Before merging: choose topics for each paper and add its TOC graphic (featured.png, then image: featured.png and toc_status: added). Papers can also be merged without them and finished later; the site check lists what is still missing."
+            echo
+            cat queue.md orcid.md
+          } > pr-body.md
+          if [ "$HAS_BOT_TOKEN" != "true" ]; then
+            printf '\n> No BOT_TOKEN secret: close and reopen this pull request to run the build check.\n' >> pr-body.md
+          fi
+
+      - name: Open or update the pull request
+        if: steps.queue.outputs.added != '0' || steps.orcid.outputs.added != '0'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.BOT_TOKEN || github.token }}
+          branch: publications/weekly
+          title: New publications
+          body-path: pr-body.md
+          commit-message: Add publications from ORCID and the DOI queue
+          labels: publications
+
+      - name: Report papers that could not be added
+        if: steps.queue.outputs.failed != '0' || steps.orcid.outputs.failed != '0'
+        run: |
+          { echo "Some DOIs could not be added this week. They are retried next week. If one keeps failing, add it by hand."; echo; cat queue.md orcid.md; } > body.md
+          PYTHONPATH=scripts python -m crg ensure-issue --title "Publications that could not be added" --body-file body.md --label maintenance
+
+      - name: Report a failed run
+        if: failure()
+        run: |
+          { echo "The publication check failed. Run log: $RUN_URL"; echo; cat queue.md orcid.md 2>/dev/null; } > body.md
+          PYTHONPATH=scripts python -m crg ensure-issue --title "Publication check failed" --body-file body.md --label maintenance

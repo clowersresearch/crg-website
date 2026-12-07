@@ -1,0 +1,56 @@
+<%
+// Publication list grouped by year. Header fields: title, year, authors,
+// venue, volume, page_range, doi, image, topics, preprint, pdf, si,
+// code, data, app, example.
+// templateParams.tools: true shows search and filters.
+// templateParams.topics maps topic slugs to labels. Without it no topic tags are shown
+// (research pages leave it out because every item there shares the page's topic).
+const asList = (v) => !v ? [] : (Array.isArray(v) ? v : String(v).split(/,\s*/));
+const params = templateParams || {};
+const labels = params.topics || {};
+const linkKeys = [["preprint", "Preprint"], ["pdf", "PDF"], ["si", "SI"], ["code", "Code"], ["data", "Data"], ["app", "App"]];
+let lastYear = null;
+%>
+<% if (params.tools) { %>
+<div class="crg-pub-tools">
+<input type="search" placeholder="Search title, author or journal" aria-label="Search publications">
+<label>Topic
+<select name="topic" aria-label="Filter by topic">
+<option value="">All topics</option>
+<% for (const slug of Object.keys(labels)) { %><option value="<%- slug %>"><%- labels[slug] %></option><% } %>
+</select>
+</label>
+<label>Year
+<select name="year" aria-label="Filter by year"><option value="">All years</option></select>
+</label>
+<span class="crg-pub-count"></span>
+</div>
+<% } %>
+<% if (items.length === 0) { %><p class="crg-muted">None listed yet.</p><% } %>
+<div class="list">
+<% for (const item of items) {
+const year = String(item.year || "");
+const authors = asList(item.authors).join(", ");
+const topics = asList(item.topics);
+const search = [item.title, authors, item.venue, item.doi].join(" ").toLowerCase();
+if (params.tools && year !== lastYear) { lastYear = year; %>
+<h2 class="crg-year" data-year="<%- year %>"><%- year %></h2>
+<%   } %>
+<div class="crg-pub" <%= metadataAttrs(item) %> data-year="<%- year %>" data-topics="<%- topics.join(" ") %>" data-search="<%- search %>">
+<% if (item.image) { %>
+<img class="crg-pub-toc" src="<%- item.image %>" alt="Graphical abstract">
+<% } else { %>
+<div class="crg-pub-toc crg-placeholder">TOC graphic to add</div>
+<% } %>
+<div class="crg-pub-body">
+<p class="crg-pub-title"><a href="<%- item.path %>"><%- item.title %></a><% if (item.example) { %><span class="crg-badge-example">example</span><% } %></p>
+<p class="crg-pub-cite"><%- authors %>. <em><%- item.venue || "" %></em> <%- year %><% if (item.volume) { %>, <%- item.volume %><% } %><% if (item.page_range) { %>, <%- item.page_range %><% } %>.</p>
+<div>
+<% for (const t of topics) { if (labels[t]) { %><span class="crg-tag"><%- labels[t] %></span><% } } %>
+<% if (item.doi) { %><a class="crg-chip" href="https://doi.org/<%- item.doi %>">DOI</a><% } %>
+<% for (const [key, label] of linkKeys) { if (item[key]) { %><a class="crg-chip" href="<%- item[key] %>"><%- label %></a><% } } %>
+</div>
+</div>
+</div>
+<% } %>
+</div>

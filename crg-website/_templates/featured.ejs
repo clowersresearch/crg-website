@@ -1,0 +1,13 @@
+<%
+// Featured news band on the home page. Only items with featured: true are
+// passed in (listing include filter). Items past feature_until are removed
+// in the browser by assets/site-script.html.
+%>
+<div class="crg-featured list">
+<% for (const item of items) { %>
+<div class="crg-featured-item" <%= metadataAttrs(item) %> data-feature-until="<%- item.feature_until || "" %>">
+<span class="crg-featured-label">FEATURED</span>
+<span><%- item.title %>. <a href="<%- item.path %>">Read more</a></span>
+</div>
+<% } %>
+</div>

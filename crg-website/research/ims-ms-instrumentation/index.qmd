@@ -1,0 +1,35 @@
+---
+title: "Ion mobility-mass spectrometry instrumentation"
+description: "Coupling ion mobility separations to Orbitrap and ion trap mass spectrometers, and the electronics and data tools that run them."
+order: 3
+topic: ims-ms-instrumentation
+listing:
+  - id: papers
+    contents: "../../publications/*/index.qmd"
+    template: ../../_templates/pub-list.ejs
+    include:
+      topics: ims-ms-instrumentation
+    sort: "date desc"
+    template-params:
+      tools: false
+  - id: code
+    contents: "../../software/*/index.qmd"
+    template: ../../_templates/software-cards.ejs
+    include:
+      topics: ims-ms-instrumentation
+    sort: "order"
+---
+
+Mobility separations are coupled to high resolution mass analyzers, including Thermo Orbitrap systems and planar ion traps. The work covers interface design, timing and control electronics, and software for reading and inspecting mzML data.
+
+[TODO: Brian to add current instruments, directions and a figure.]
+
+## Publications
+
+::: {#papers}
+:::
+
+## Software
+
+::: {#code}
+:::

@@ -1,0 +1,31 @@
+<%
+// Software cards. Header fields: title, description, repo ("owner/name"),
+// repo_confirmed, app, docs, topics, example.
+// templateParams.topics maps topic slugs to labels (checked against config/site.yml by `crg validate`).
+const asList = (v) => !v ? [] : (Array.isArray(v) ? v : String(v).split(/,\s*/));
+const labels = (templateParams && templateParams.topics) || {};
+%>
+<% if (items.length === 0) { %><p class="crg-muted">None listed yet.</p><% } %>
+<div class="crg-grid crg-grid-wide list">
+<% for (const item of items) { const confirmed = item.repo_confirmed !== false && item.repo_confirmed !== "false"; %>
+<div class="crg-card" <%= metadataAttrs(item) %> <% if (item.repo && confirmed) { %>data-repo="<%- item.repo %>"<% } %>>
+<div class="crg-card-body">
+<a class="crg-repo-name" href="<%- item.path %>"><%- item.title %></a><% if (item.example) { %><span class="crg-badge-example">example</span><% } %>
+<p class="crg-card-text"><%- item.description || "" %></p>
+<div>
+<% for (const t of asList(item.topics)) { if (labels[t]) { %><span class="crg-tag"><%- labels[t] %></span><% } } %>
+</div>
+<% if (item.repo && confirmed) { %>
+<div class="crg-repo-meta"><span>Loading GitHub data</span></div>
+<% } else { %>
+<div><span class="crg-badge-warn">Repository link to confirm</span></div>
+<% } %>
+<div class="crg-card-links">
+<% if (item.repo && confirmed) { %><a class="crg-chip" href="https://github.com/<%- item.repo %>">Repository</a><% } %>
+<% if (item.app) { %><a class="crg-chip" href="<%- item.app %>">Launch app</a><% } %>
+<% if (item.docs) { %><a class="crg-chip" href="<%- item.docs %>">Documentation</a><% } %>
+</div>
+</div>
+</div>
+<% } %>
+</div>

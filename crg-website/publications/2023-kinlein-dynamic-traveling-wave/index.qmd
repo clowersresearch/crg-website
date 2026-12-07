@@ -1,0 +1,18 @@
+---
+title: "Evaluating dynamic traveling wave profiles for the enhancement of separation and sensitivity in traveling wave structures for lossless ion manipulations"
+date: 2023-07-14
+year: 2023
+authors: [Zackary Kinlein, Brian H. Clowers]
+venue: "Journal of Chromatography A"
+volume: "1706"
+page_range: "464207"
+doi: 10.1016/j.chroma.2023.464207
+topics: [ion-mobility-slim]
+source: manual
+toc_status: missing
+pdf: https://pmc.ncbi.nlm.nih.gov/articles/PMC10528362/
+---
+
+Three traveling wave profiles were compared on a TW-SLIM platform built at Washington State University: a static waveform, a dual waveform that switches between two settings during one separation, and a ramp that changes traveling wave speed or amplitude at a fixed rate. The approach borrows from gradient elution in liquid chromatography.
+
+[Read the paper](https://doi.org/10.1016/j.chroma.2023.464207)

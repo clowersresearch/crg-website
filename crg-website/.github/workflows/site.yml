@@ -1,0 +1,78 @@
+# Builds the site on every pull request and deploys it from main.
+# A failed build on main opens (or comments on) a "Site build failed" issue.
+# The last good version stays live because nothing is deployed on failure.
+name: Site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Tests for the maintenance tools
+        run: python -m pytest -q
+      - name: Check every page
+        run: PYTHONPATH=scripts python -m crg validate --summary check.md
+      - name: Show the check in the run summary
+        if: always() && hashFiles('check.md') != ''
+        run: cat check.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.11.9
+      - name: Render
+        run: quarto render
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: _site
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  report-failure:
+    if: failure() && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Open or update the issue
+        run: |
+          printf 'The site build on main failed. The previous version is still live.\n\nRun log: %s\n\nOpen the log, find the first error, fix it in a pull request.\n' "$RUN_URL" > body.md
+          PYTHONPATH=scripts python -m crg ensure-issue --title "Site build failed" --body-file body.md --label maintenance

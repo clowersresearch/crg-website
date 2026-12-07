@@ -1,0 +1,19 @@
+---
+title: "Software"
+listing:
+  id: repos
+  contents: "*/index.qmd"
+  template: ../_templates/software-cards.ejs
+  sort: "order"
+  template-params:
+    topics:
+      ion-mobility-slim: Ion mobility and SLIM
+      gas-phase-hdx: Gas-phase hydrogen/deuterium exchange
+      ims-ms-instrumentation: Ion mobility-mass spectrometry instrumentation
+      simulation-teaching: Simulation and teaching tools
+---
+
+Open-source software written in the group. Each card links to its GitHub repository and, where one exists, to a version that runs in the browser. Language, stars and the date of the last commit are read live from GitHub.
+
+::: {#repos}
+:::

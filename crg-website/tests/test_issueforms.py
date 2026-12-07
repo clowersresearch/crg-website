@@ -1,0 +1,85 @@
+import pytest
+
+from crg import frontmatter, issueforms, validate, config
+from crg.errors import CrgError, NetworkError
+
+PNG = b"\x89PNG\r\n\x1a\n" + b"0" * 20
+IMG = "![photo](https://github.com/user-attachments/assets/1234-abcd)"
+
+
+def body(**fields):
+    return "\n\n".join(f"### {k}\n\n{v}" for k, v in fields.items())
+
+
+def issue(label, text, number=7):
+    return {"number": number, "labels": [{"name": "intake"}, {"name": label}], "body": text}
+
+
+def test_parse_body_and_checkboxes():
+    text = body(**{"Headline": "A", "Photo": "_No response_", "Feature on home page": "- [X] Feature this item\n- [ ] Other"})
+    f = issueforms.parse_body(text)
+    assert f == {"Headline": "A", "Photo": "", "Feature on home page": "- [X] Feature this item\n- [ ] Other"}
+    assert issueforms.checked(f["Feature on home page"]) == ["Feature this item"]
+
+
+def test_news_with_photo(site):
+    text = body(**{"Headline": "Ada Example defends Ph.D.", "Date": "2027-05-01", "Summary": "Defended today.",
+                   "Full text": "", "Photo": IMG, "Feature on home page": "- [x] Feature this item",
+                   "Feature until": "2027-06-01"})
+    res = issueforms.HANDLERS["news"](site, issueforms.parse_body(text), get=lambda url, h: PNG)
+    assert res.problems == []
+    meta, b = frontmatter.read(site / res.changed[-1])
+    assert meta["featured"] is True and meta["feature_until"] == "2027-06-01" and meta["image"] == "featured.png"
+    assert b.strip() == "Defended today."
+    assert validate.run(site, config.load(site)).errors == []
+
+
+def test_news_photo_failure_is_reported(site):
+    def boom(url, h):
+        raise NetworkError(f"{url}: server answered HTTP 404")
+    text = body(**{"Headline": "Talk", "Date": "2027-05-02", "Summary": "S.", "Photo": IMG})
+    res = issueforms.HANDLERS["news"](site, issueforms.parse_body(text), get=boom)
+    assert len(res.changed) == 1
+    assert "could not be downloaded" in res.problems[0] and "HTTP 404" in res.problems[0]
+
+
+def test_news_rejects_bad_date(site):
+    res = issueforms.HANDLERS["news"](site, issueforms.parse_body(body(Headline="X", Date="May 1", Summary="S.")))
+    assert res.changed == [] and "YYYY-MM-DD" in res.problems[0]
+
+
+def test_member_then_departure(site):
+    text = body(**{"Full name": "Ada Example", "Role": "Graduate student", "Start year": "2026",
+                   "Short bio": "Works on SLIM.", "GitHub username": "@adaex", "Photo": ""})
+    res = issueforms.run(site, issue("intake:member", text))
+    assert res.problems == [] and res.changed == ["people/ada-example/index.qmd"]
+    meta, _ = frontmatter.read(site / res.changed[0])
+    assert meta["github"] == "adaex" and meta["status"] == "current"
+
+    dep = body(**{"Member": "Ada Example", "End year": "2031", "Degree earned": "Ph.D.",
+                  "Thesis or dissertation title": "On SLIM", "Next position": "Scientist"})
+    res = issueforms.run(site, issue("intake:departure", dep))
+    assert res.problems == []
+    meta, _ = frontmatter.read(site / "people/ada-example/index.qmd")
+    assert (meta["status"], meta["end_year"], meta["degree"]) == ("alumni", 2031, "Ph.D.")
+    assert validate.run(site, config.load(site)).errors == []
+
+
+def test_departure_unknown_person(site):
+    res = issueforms.run(site, issue("intake:departure", body(Member="Nobody Here", **{"End year": "2030"})))
+    assert res.changed == [] and "No person page matches" in res.problems[0]
+
+
+def test_publication_form_sets_topics(site, fake_crossref):
+    text = body(**{"DOI": "10.1016/j.chroma.2099.000001",
+                   "Research topics": "- [x] Ion mobility and SLIM\n- [ ] Gas-phase hydrogen/deuterium exchange",
+                   "Code link": "https://github.com/x/y", "TOC graphic": ""})
+    res = issueforms.publication(site, issueforms.parse_body(text), fetch=fake_crossref)
+    assert res.problems == []
+    meta, _ = frontmatter.read(site / res.changed[0])
+    assert meta["topics"] == ["ion-mobility-slim"] and meta["code"] == "https://github.com/x/y"
+
+
+def test_issue_needs_one_intake_label(site):
+    with pytest.raises(CrgError):
+        issueforms.run(site, {"labels": [{"name": "intake"}], "body": ""})

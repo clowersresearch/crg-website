@@ -1,0 +1,14 @@
+---
+title: "News"
+listing:
+  id: news
+  contents: "*/index.qmd"
+  template: ../_templates/news-list.ejs
+  sort: "date desc"
+  date-format: iso
+---
+
+News items are added with the "News item" issue form on GitHub.
+
+::: {#news}
+:::

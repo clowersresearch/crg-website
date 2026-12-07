@@ -1,0 +1,44 @@
+name: News item
+description: Post a news item (award, defense, paper, talk, new grant).
+title: "News: "
+labels: ["intake", "intake:news"]
+body:
+  - type: markdown
+    attributes:
+      value: Submitting this form opens a pull request with the new page. Nothing is published until it is reviewed and merged.
+  - type: input
+    attributes:
+      label: Headline
+      description: One line, for example "Ada Example receives the department teaching award".
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Date
+      description: Written as YYYY-MM-DD.
+      placeholder: "2027-05-01"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Summary
+      description: One or two sentences. Shown in the news list.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Full text
+      description: Optional. Longer text for the news page. Leave empty to use the summary.
+  - type: textarea
+    attributes:
+      label: Photo
+      description: Optional. Drag one image (PNG or JPEG) into this box.
+  - type: checkboxes
+    attributes:
+      label: Feature on home page
+      options:
+        - label: Feature this item
+  - type: input
+    attributes:
+      label: Feature until
+      description: Last day to show it on the home page, YYYY-MM-DD. Defaults to 30 days after the date.

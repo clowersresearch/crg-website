@@ -1,0 +1,39 @@
+name: Add publication
+description: Post a paper now instead of waiting for the weekly ORCID check.
+title: "Publication: "
+labels: ["intake", "intake:publication"]
+body:
+  - type: markdown
+    attributes:
+      value: Title, authors, journal and date are read from Crossref using the DOI.
+  - type: input
+    attributes:
+      label: DOI
+      placeholder: "10.1016/j.chroma.2023.464207"
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Research topics
+      description: Keep these labels identical to the topics in config/site.yml.
+      options:
+        - label: Ion mobility and SLIM
+        - label: Gas-phase hydrogen/deuterium exchange
+        - label: Ion mobility-mass spectrometry instrumentation
+        - label: Simulation and teaching tools
+  - type: textarea
+    attributes:
+      label: TOC graphic
+      description: Drag the graphical abstract image into this box.
+  - type: input
+    attributes:
+      label: Preprint link
+  - type: input
+    attributes:
+      label: Code link
+  - type: input
+    attributes:
+      label: Data link
+  - type: input
+    attributes:
+      label: App link

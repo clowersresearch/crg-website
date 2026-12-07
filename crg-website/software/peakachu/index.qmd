@@ -1,0 +1,13 @@
+---
+title: "Peakachu"
+description: "Browser-based viewer for mzML data: total ion current, mass spectra and intensity within chosen m/z windows."
+order: 3
+repo: bhclowers/peakachu
+repo_confirmed: false
+topics: [ims-ms-instrumentation]
+stack: Python
+---
+
+Peakachu is a marimo notebook for opening mzML files and following intensity within m/z extraction windows. It streams several files in a batch, integrates each window and plots the total ion current next to the mass spectrum. It can be exported as a static app that runs in the browser.
+
+[TODO: confirm the repository address and add the browser app link.]

@@ -1,0 +1,67 @@
+import pytest
+
+from crg import crossref, frontmatter, orcid, publications, validate, config
+from crg.errors import CrgError
+from conftest import load
+
+
+def test_normalize_doi_forms():
+    assert crossref.normalize_doi("https://doi.org/10.1021/ABC.123") == "10.1021/abc.123"
+    assert crossref.normalize_doi("doi: 10.1016/j.chroma.2023.464207.") == "10.1016/j.chroma.2023.464207"
+    with pytest.raises(CrgError):
+        crossref.normalize_doi("not a doi")
+
+
+def test_article_to_page():
+    slug, meta, body = crossref.to_page(load("crossref_article.json")["message"], "orcid")
+    assert slug == "2099-example-fixture-paper-on-traveling-wave"
+    assert meta["title"] == "Fixture paper on traveling wave ion mobility"
+    assert meta["date"] == "2099-03-05" and meta["year"] == 2099
+    assert meta["authors"] == ["Ada Example", "Brian H. Clowers"]
+    assert meta["venue"] == "Journal of Chromatography A"
+    assert meta["page_range"] == "464999" and meta["topics"] == []
+    assert body == "A fixture abstract with & entity."
+
+
+def test_preprint_to_page():
+    _, meta, body = crossref.to_page(load("crossref_preprint.json")["message"], "queue")
+    assert meta["venue"] == "ChemRxiv" and meta["preprint_only"] is True
+    assert body.startswith("[Abstract not provided")
+
+
+def test_orcid_dois_and_missing():
+    works = load("orcid_works.json")
+    assert [d for d, _ in orcid.dois(works)] == [
+        "10.1016/j.chroma.2023.464207", "10.1016/j.chroma.2099.000001",
+        "10.26434/chemrxiv-2099-abcde", "10.9999/fails"]
+    assert orcid.without_doi(works) == ["Conference abstract without DOI"]
+
+
+def test_sync_reports_every_doi(site, fake_crossref):
+    rep = publications.sync_orcid(site, "0000-0002-5809-9379",
+                                  fetch_works=lambda _: load("orcid_works.json"), fetch=fake_crossref)
+    assert rep.present == ["10.1016/j.chroma.2023.464207"]
+    assert [d for d, _ in rep.added] == ["10.1016/j.chroma.2099.000001", "10.26434/chemrxiv-2099-abcde"]
+    assert [d for d, _ in rep.failed] == ["10.9999/fails"]
+    assert "HTTP 404" in rep.failed[0][1]
+    assert rep.no_doi == ["Conference abstract without DOI"]
+    # Second run adds nothing.
+    again = publications.sync_orcid(site, "x", fetch_works=lambda _: load("orcid_works.json"), fetch=fake_crossref)
+    assert again.added == [] and len(again.present) == 3
+    # New pages pass validation (topics missing is a warning, not an error).
+    res = validate.run(site, config.load(site))
+    assert res.errors == []
+    assert any("choose at least one topic" in w for w in res.warnings)
+
+
+def test_queue_keeps_failed_lines(site, fake_crossref):
+    q = site / "publications" / "queue.txt"
+    q.write_text("# comment\nhttps://doi.org/10.1016/j.chroma.2099.000001\n10.9999/fails\nnonsense\n")
+    rep = publications.process_queue(site, fetch=fake_crossref)
+    assert len(rep.added) == 1 and len(rep.failed) == 2
+    assert q.read_text() == "# comment\n10.9999/fails\nnonsense\n"
+
+
+def test_add_doi_refuses_duplicate(site, fake_crossref):
+    with pytest.raises(CrgError, match="already on the site"):
+        publications.add_doi(site, "10.1016/j.chroma.2023.464207", "manual", fake_crossref)

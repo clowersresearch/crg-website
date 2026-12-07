@@ -1,0 +1,13 @@
+---
+title: "ion_playground"
+description: "Teaching package for ion motion and mass spectrometry, built around an orthogonal-acceleration time-of-flight example."
+order: 6
+repo: bhclowers/ion_playground
+repo_confirmed: false
+topics: [simulation-teaching]
+stack: Python
+---
+
+ion_playground models ion motion in a MALDI orthogonal-acceleration time-of-flight instrument based on a published 20 kV design, including a two-stage reflectron and its tuning. An ESI configuration at 4 kV is included.
+
+[TODO: confirm the repository address.]

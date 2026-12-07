@@ -1,0 +1,99 @@
+{
+ "last-modified-date": null,
+ "group": [
+  {
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1016/j.chroma.2023.464207",
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "title": {
+      "title": {
+       "value": "Already on the site"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "https://doi.org/10.1016/J.CHROMA.2099.000001",
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "title": {
+      "title": {
+       "value": "Fixture paper"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.26434/chemrxiv-2099-abcde",
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "title": {
+      "title": {
+       "value": "Fixture preprint"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "external-ids": {
+    "external-id": []
+   },
+   "work-summary": [
+    {
+     "title": {
+      "title": {
+       "value": "Conference abstract without DOI"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.9999/fails",
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "title": {
+      "title": {
+       "value": "Crossref will fail for this one"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

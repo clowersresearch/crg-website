@@ -1,0 +1,72 @@
+<script>
+(function () {
+  "use strict";
+
+  // 1. GitHub repository data on software cards.
+  // Cards carry data-repo="owner/name". The public GitHub API allows 60
+  // requests per hour per visitor. Failures are shown on the card, never hidden.
+  function fillRepo(card) {
+    var repo = card.getAttribute("data-repo");
+    var out = card.querySelector(".crg-repo-meta");
+    if (!repo || !out) { return; }
+    fetch("https://api.github.com/repos/" + repo, { headers: { "Accept": "application/vnd.github+json" } })
+      .then(function (r) {
+        if (!r.ok) { throw new Error("GitHub API answered " + r.status); }
+        return r.json();
+      })
+      .then(function (d) {
+        var pushed = d.pushed_at ? new Date(d.pushed_at).toISOString().slice(0, 10) : "unknown";
+        out.textContent = "";
+        [d.language || "Language not set", "★ " + d.stargazers_count, "Last commit " + pushed]
+          .forEach(function (t) { var s = document.createElement("span"); s.textContent = t; out.appendChild(s); });
+      })
+      .catch(function (err) {
+        out.textContent = "GitHub data unavailable (" + err.message + ")";
+      });
+  }
+  document.querySelectorAll("[data-repo]").forEach(fillRepo);
+
+  // 2. Featured news expires on its feature_until date (visitor's clock).
+  var today = new Date().toISOString().slice(0, 10);
+  document.querySelectorAll("[data-feature-until]").forEach(function (el) {
+    var until = el.getAttribute("data-feature-until");
+    if (until && until < today) { el.remove(); }
+  });
+  document.querySelectorAll(".crg-featured").forEach(function (band) {
+    if (!band.querySelector(".crg-featured-item")) { band.remove(); }
+  });
+
+  // 3. Publication search and filters.
+  var tools = document.querySelector(".crg-pub-tools");
+  if (tools) {
+    var q = tools.querySelector("input[type=search]");
+    var topic = tools.querySelector("select[name=topic]");
+    var year = tools.querySelector("select[name=year]");
+    var count = tools.querySelector(".crg-pub-count");
+    var pubs = Array.prototype.slice.call(document.querySelectorAll(".crg-pub"));
+    var years = {};
+    pubs.forEach(function (p) { years[p.getAttribute("data-year")] = true; });
+    Object.keys(years).sort().reverse().forEach(function (y) {
+      var o = document.createElement("option"); o.value = y; o.textContent = y; year.appendChild(o);
+    });
+    function apply() {
+      var text = q.value.trim().toLowerCase();
+      var shown = 0;
+      pubs.forEach(function (p) {
+        var ok = (!text || p.getAttribute("data-search").indexOf(text) !== -1) &&
+                 (!topic.value || (" " + p.getAttribute("data-topics") + " ").indexOf(" " + topic.value + " ") !== -1) &&
+                 (!year.value || p.getAttribute("data-year") === year.value);
+        p.hidden = !ok;
+        if (ok) { shown += 1; }
+      });
+      document.querySelectorAll(".crg-year").forEach(function (h) {
+        var y = h.getAttribute("data-year");
+        h.hidden = !pubs.some(function (p) { return !p.hidden && p.getAttribute("data-year") === y; });
+      });
+      count.textContent = shown + " of " + pubs.length + " papers shown";
+    }
+    [q, topic, year].forEach(function (el) { el.addEventListener("input", apply); });
+    apply();
+  }
+})();
+</script>

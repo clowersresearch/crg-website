@@ -1,0 +1,28 @@
+<%
+// Hardware cards. Header fields: title, description, image, design_files,
+// docs, firmware, license, status, example.
+%>
+<% if (items.length === 0) { %><p class="crg-muted">None listed yet.</p><% } %>
+<div class="crg-grid crg-grid-wide list">
+<% for (const item of items) { %>
+<div class="crg-card" <%= metadataAttrs(item) %>>
+<a class="crg-card-link" href="<%- item.path %>">
+<% if (item.image) { %>
+<img class="crg-card-img" src="<%- item.image %>" alt="">
+<% } else { %>
+<div class="crg-card-img crg-placeholder">Photo to add</div>
+<% } %>
+</a>
+<div class="crg-card-body">
+<a class="crg-card-link" href="<%- item.path %>"><p class="crg-card-title"><%- item.title %><% if (item.example) { %><span class="crg-badge-example">example</span><% } %></p></a>
+<p class="crg-card-text"><%- item.description || "" %></p>
+<% if (item.license) { %><p class="crg-card-text">License: <%- item.license %></p><% } %>
+<div class="crg-card-links">
+<% if (item.design_files) { %><a class="crg-chip" href="<%- item.design_files %>">Design files</a><% } %>
+<% if (item.docs) { %><a class="crg-chip" href="<%- item.docs %>">Documentation</a><% } %>
+<% if (item.firmware) { %><a class="crg-chip" href="<%- item.firmware %>">Firmware</a><% } %>
+</div>
+</div>
+</div>
+<% } %>
+</div>

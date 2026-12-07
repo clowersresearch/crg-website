@@ -1,0 +1,15 @@
+---
+title: "Cullen Greer"
+role: "Graduate student"
+status: alumni
+degree: "Ph.D."
+end_year: 2025
+thesis: "Development of Alternative Structures for Lossless Ion Manipulation"
+thesis_doi: 10.7273/000007375
+next_position: ""
+verify: true
+---
+
+Ph.D., Washington State University, 2025. Dissertation: [Development of Alternative Structures for Lossless Ion Manipulation](https://doi.org/10.7273/000007375).
+
+[TODO: add current position.]

@@ -1,0 +1,46 @@
+{
+ "status": "ok",
+ "message": {
+  "DOI": "10.1016/j.chroma.2099.000001",
+  "type": "journal-article",
+  "title": [
+   "Fixture paper on <i>traveling wave</i> ion mobility"
+  ],
+  "author": [
+   {
+    "given": "Ada",
+    "family": "Example",
+    "sequence": "first"
+   },
+   {
+    "given": "Brian H.",
+    "family": "Clowers",
+    "ORCID": "http://orcid.org/0000-0002-5809-9379",
+    "sequence": "additional"
+   }
+  ],
+  "container-title": [
+   "Journal of Chromatography A"
+  ],
+  "volume": "1999",
+  "page": "464999",
+  "published-online": {
+   "date-parts": [
+    [
+     2099,
+     3,
+     5
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2099,
+     4
+    ]
+   ]
+  },
+  "abstract": "<jats:title>Abstract</jats:title><jats:p>A fixture abstract with &amp; entity.</jats:p>"
+ }
+}

@@ -1,0 +1,7 @@
+# Add one DOI or DOI link per line to post a paper without waiting for the
+# weekly ORCID check. Lines starting with # are ignored.
+# The publications workflow turns each line into a paper folder, opens a
+# pull request for review and removes the line.
+#
+# Example:
+# 10.1016/j.chroma.2023.464207

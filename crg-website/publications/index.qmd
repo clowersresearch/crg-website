@@ -1,0 +1,20 @@
+---
+title: "Publications"
+listing:
+  id: pubs
+  contents: "*/index.qmd"
+  template: ../_templates/pub-list.ejs
+  sort: "date desc"
+  template-params:
+    tools: true
+    topics:
+      ion-mobility-slim: Ion mobility and SLIM
+      gas-phase-hdx: Gas-phase hydrogen/deuterium exchange
+      ims-ms-instrumentation: Ion mobility-mass spectrometry instrumentation
+      simulation-teaching: Simulation and teaching tools
+---
+
+New papers are added from the [ORCID record](https://orcid.org/0000-0002-5809-9379) each week and reviewed before they appear here. The full record is also on [Google Scholar](https://scholar.google.com/citations?hl=en&user=AugbEVsAAAAJ&view_op=list_works&sortby=pubdate).
+
+::: {#pubs}
+:::

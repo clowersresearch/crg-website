@@ -1,0 +1,15 @@
+<%
+// News items, newest first. Header fields: title, date, description, example.
+%>
+<% if (items.length === 0) { %><p class="crg-muted">None listed yet.</p><% } %>
+<div class="list">
+<% for (const item of items) { %>
+<div class="crg-news-item" <%= metadataAttrs(item) %>>
+<div class="crg-news-date"><%- item.date || "" %></div>
+<div>
+<a href="<%- item.path %>"><strong><%- item.title %></strong></a><% if (item.example) { %><span class="crg-badge-example">example</span><% } %>
+<div class="crg-muted"><%- item.description || "" %></div>
+</div>
+</div>
+<% } %>
+</div>

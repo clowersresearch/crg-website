@@ -1,0 +1,26 @@
+---
+title: "Brian H. Clowers"
+role: "Principal investigator"
+status: current
+position: "Professor of Chemistry"
+email: brian.clowers@wsu.edu
+office: "Fulmer 549"
+orcid: 0000-0002-5809-9379
+github: bhclowers
+scholar: https://scholar.google.com/citations?hl=en&user=AugbEVsAAAAJ
+---
+
+Professor, Department of Chemistry, Washington State University.
+
+[TODO: Brian to write a short bio.]
+
+**Previous positions**
+
+- Scientist, Pacific Northwest National Laboratory, 2008 to 2012
+- Postdoctoral fellow, 2006 to 2008 [TODO: add institution]
+
+**Education**
+
+- Ph.D., Washington State University [TODO: confirm year]
+
+[Email](mailto:brian.clowers@wsu.edu) · [ORCID](https://orcid.org/0000-0002-5809-9379) · [GitHub](https://github.com/bhclowers) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=AugbEVsAAAAJ)

@@ -1,0 +1,35 @@
+---
+title: "Ion mobility and SLIM"
+description: "Traveling wave ion mobility in structures for lossless ion manipulations (SLIM): waveform design, board design and multiplexed acquisition."
+order: 1
+topic: ion-mobility-slim
+listing:
+  - id: papers
+    contents: "../../publications/*/index.qmd"
+    template: ../../_templates/pub-list.ejs
+    include:
+      topics: ion-mobility-slim
+    sort: "date desc"
+    template-params:
+      tools: false
+  - id: code
+    contents: "../../software/*/index.qmd"
+    template: ../../_templates/software-cards.ejs
+    include:
+      topics: ion-mobility-slim
+    sort: "order"
+---
+
+The group builds and characterizes printed circuit board SLIM devices for traveling wave ion mobility separations. Published work includes dynamic traveling wave profiles that change speed and amplitude during a separation, practical tools and strategies for developing planar ion guides, and ion cameras that record the spatial profile of an ion swarm while its mobility is measured.
+
+[TODO: Brian to add current directions and a figure.]
+
+## Publications
+
+::: {#papers}
+:::
+
+## Software
+
+::: {#code}
+:::

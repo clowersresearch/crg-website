@@ -1,0 +1,9 @@
+---
+title: "Example Student"
+role: "Graduate student"
+status: current
+start_year: 2025
+example: true
+---
+
+This entry shows the fields a member page uses. New members are added with the "New group member" issue form. Delete this folder once real entries exist.

@@ -1,0 +1,10 @@
+---
+title: "Example news item"
+date: 2026-12-06
+description: "Shows how a featured news item appears on the home page."
+featured: true
+feature_until: 2027-01-31
+example: true
+---
+
+News items are added with the "News item" issue form. A featured item appears in the band on the home page until its `feature_until` date. Delete this folder once a real news item exists.

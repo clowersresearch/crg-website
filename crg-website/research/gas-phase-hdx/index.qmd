@@ -1,0 +1,35 @@
+---
+title: "Gas-phase hydrogen/deuterium exchange"
+description: "Hydrogen/deuterium exchange of ions in the gas phase and kinetic models for interpreting exchange data."
+order: 2
+topic: gas-phase-hdx
+listing:
+  - id: papers
+    contents: "../../publications/*/index.qmd"
+    template: ../../_templates/pub-list.ejs
+    include:
+      topics: gas-phase-hdx
+    sort: "date desc"
+    template-params:
+      tools: false
+  - id: code
+    contents: "../../software/*/index.qmd"
+    template: ../../_templates/software-cards.ejs
+    include:
+      topics: gas-phase-hdx
+    sort: "order"
+---
+
+Ions are exposed to a deuterated reagent in the gas phase and the extent of exchange is followed by mass spectrometry. Kinetic models relate the measured deuterium uptake to reagent exposure and exchange rates.
+
+[TODO: Brian to add the systems studied, current directions and a figure.]
+
+## Publications
+
+::: {#papers}
+:::
+
+## Software
+
+::: {#code}
+:::

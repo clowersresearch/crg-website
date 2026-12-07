@@ -1,0 +1,13 @@
+---
+title: "Hardware"
+listing:
+  id: hardware
+  contents: "*/index.qmd"
+  template: ../_templates/hardware-cards.ejs
+  sort: "order"
+---
+
+Instrument designs built in the group and shared with design files, documentation and firmware where available.
+
+::: {#hardware}
+:::

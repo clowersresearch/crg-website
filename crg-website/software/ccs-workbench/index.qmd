@@ -1,0 +1,13 @@
+---
+title: "CCS Workbench"
+description: "Collision cross section calculator and ion mobility tutorial in a single marimo notebook that also runs in the browser."
+order: 2
+repo: bhclowers/ccs-workbench
+repo_confirmed: false
+topics: [simulation-teaching, ion-mobility-slim]
+stack: Python
+---
+
+CCS Workbench converts drift times and reduced mobilities to collision cross sections and back, and simulates peak widths from diffusion and gate pulse width. Further tabs show Lennard-Jones and hard-sphere scattering, the projection approximation, and accelerated structural methods that need a local Python installation.
+
+[TODO: confirm the repository address and add the browser app link.]
