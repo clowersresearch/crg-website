@@ -1,0 +1,20 @@
+---
+title: Gonadal hormone modulation of ∆9-tetrahydrocannabinol-induced antinociception and metabolism in female versus male rats
+date: '2017-01-01'
+year: 2017
+authors:
+- R.M. Craft
+- A.E. Haas
+- J.L. Wiley
+- Z. Yu
+- B.H. Clowers
+venue: Pharmacology Biochemistry and Behavior
+volume: '152'
+page_range: 36-43
+doi: 10.1016/j.pbb.2016.09.006
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

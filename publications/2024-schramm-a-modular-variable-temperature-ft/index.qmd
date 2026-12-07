@@ -1,0 +1,19 @@
+---
+title: A Modular Variable Temperature FT-IMS Instrument Optimized for Gas-Phase Ion Chemistry Applications
+date: '2024-08-07'
+year: 2024
+authors:
+- Haley M. Schramm
+- Elvin R. Cabrera
+- Cullen Greer
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '35'
+page_range: 1883-1890
+doi: 10.1021/jasms.4c00183
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

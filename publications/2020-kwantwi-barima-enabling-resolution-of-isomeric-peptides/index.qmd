@@ -1,0 +1,18 @@
+---
+title: Enabling resolution of isomeric peptides using tri-state ion gating and Fourier-transform ion mobility spectrometry
+date: '2020-10-01'
+year: 2020
+authors:
+- Pearl Kwantwi-Barima
+- Tobias Reinecke
+- Brian H. Clowers
+venue: International Journal for Ion Mobility Spectrometry
+volume: '23'
+page_range: 133-142
+doi: 10.1007/s12127-020-00261-4
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

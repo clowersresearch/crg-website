@@ -1,0 +1,18 @@
+---
+title: Interrogating Proton Affinities of Organophosphonate Species Via Atmospheric Flow Tube Mass Spectrometry and Computational Methods
+date: '2019-07-01'
+year: 2019
+authors:
+- Kelsey A. Morrison
+- Benjamin J. Bythell
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '30'
+page_range: 1308-1320
+doi: 10.1007/s13361-019-02202-w
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

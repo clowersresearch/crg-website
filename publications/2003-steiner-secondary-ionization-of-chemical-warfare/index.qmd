@@ -1,0 +1,19 @@
+---
+title: 'Secondary Ionization of Chemical Warfare Agent Simulants: Atmospheric Pressure Ion Mobility Time-of-Flight Mass Spectrometry'
+date: '2003-11-01'
+year: 2003
+authors:
+- Wes E. Steiner
+- Brian H. Clowers
+- Paul E. Haigh
+- Herbert H. Hill
+venue: Analytical Chemistry
+volume: '75'
+page_range: 6068-6076
+doi: 10.1021/ac034349r
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

@@ -1,0 +1,20 @@
+---
+title: Cannabidiol-Δ 9 -tetrahydrocannabinol interactions on acute pain and locomotor activity
+date: '2017-06-01'
+year: 2017
+authors:
+- Stevie C. Britch
+- Jenny L. Wiley
+- Zhihao Yu
+- Brian H. Clowers
+- Rebecca M. Craft
+venue: Drug and Alcohol Dependence
+volume: '175'
+page_range: 187-197
+doi: 10.1016/j.drugalcdep.2017.01.046
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

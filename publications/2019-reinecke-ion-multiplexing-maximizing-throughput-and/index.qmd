@@ -1,0 +1,18 @@
+---
+title: 'Ion multiplexing: Maximizing throughput and signal to noise ratio for ion mobility spectrometry'
+date: '2019-07-01'
+year: 2019
+authors:
+- Tobias Reinecke
+- Cameron N. Naylor
+- Brian H. Clowers
+venue: TrAC Trends in Analytical Chemistry
+volume: '116'
+page_range: 340-345
+doi: 10.1016/j.trac.2019.03.014
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

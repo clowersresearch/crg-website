@@ -1,0 +1,19 @@
+---
+title: Development of Untargeted Metabolomics Methods for the Rapid Detection of Pathogenic Naegleria fowleri
+date: '2017-04-18'
+year: 2017
+authors:
+- Zhihao Yu
+- Haylea C. Miller
+- Geoffrey J. Puzon
+- Brian H. Clowers
+venue: Environmental Science & Technology
+volume: '51'
+page_range: 4210-4219
+doi: 10.1021/acs.est.6b05969
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

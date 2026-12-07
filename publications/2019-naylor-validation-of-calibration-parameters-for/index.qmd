@@ -1,0 +1,20 @@
+---
+title: Validation of Calibration Parameters for Trapped Ion Mobility Spectrometry
+date: '2019-10-01'
+year: 2019
+authors:
+- Cameron N. Naylor
+- Tobias Reinecke
+- Mark E. Ridgeway
+- Melvin A. Park
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '30'
+page_range: 2152-2162
+doi: 10.1007/s13361-019-02289-1
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

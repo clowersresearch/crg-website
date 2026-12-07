@@ -1,0 +1,19 @@
+---
+title: Absorption Mode Fourier Transform Ion Mobility Mass Spectrometry Multiplexing Combined with Half-Window Apodization Windows Improves Resolution and Shortens Acquisition Times
+date: '2021-07-13'
+year: 2021
+authors:
+- James D. Sanders
+- Jamie P. Butalewicz
+- Brian H. Clowers
+- Jennifer S. Brodbelt
+venue: Analytical Chemistry
+volume: '93'
+page_range: 9513-9520
+doi: 10.1021/acs.analchem.1c01427
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

@@ -1,0 +1,23 @@
+---
+title: Nano-LC–MS/MS of Glycopeptides Produced by Nonspecific Proteolysis Enables Rapid and Extensive Site-Specific Glycosylation Determination
+date: '2011-07-15'
+year: 2011
+authors:
+- John W. Froehlich
+- Mariana Barboza
+- Caroline Chu
+- Larry A. Lerno
+- Brian H. Clowers
+- Angela M. Zivkovic
+- J. Bruce German
+- Carlito B. Lebrilla
+venue: Analytical Chemistry
+volume: '83'
+page_range: 5541-5547
+doi: 10.1021/ac2003888
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

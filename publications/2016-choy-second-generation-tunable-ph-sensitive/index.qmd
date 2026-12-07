@@ -1,0 +1,22 @@
+---
+title: Second-Generation Tunable pH-Sensitive Phosphoramidate-Based Linkers for Controlled Release
+date: '2016-09-21'
+year: 2016
+authors:
+- Cindy J. Choy
+- Corinne R. Ley
+- Austen L. Davis
+- Brian S. Backer
+- Jonathan J. Geruntho
+- Brian H. Clowers
+- Clifford E. Berkman
+venue: Bioconjugate Chemistry
+volume: '27'
+page_range: 2206-2213
+doi: 10.1021/acs.bioconjchem.6b00422
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

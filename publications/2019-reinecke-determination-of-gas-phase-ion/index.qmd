@@ -1,0 +1,18 @@
+---
+title: Determination of Gas-Phase Ion Mobility Coefficients Using Voltage Sweep Multiplexing
+date: '2019-06-01'
+year: 2019
+authors:
+- Tobias Reinecke
+- Austen L. Davis
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '30'
+page_range: 977-986
+doi: 10.1007/s13361-019-02182-x
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

@@ -1,0 +1,17 @@
+---
+title: Non-contact detection of thiodiglycol vapors and associated degradation products using atmospheric flow tube mass spectrometry
+date: '2021-01-01'
+year: 2021
+authors:
+- Kelsey A. Morrison
+- Brian H. Clowers
+venue: The Analyst
+volume: '146'
+page_range: 3263-3272
+doi: 10.1039/d0an01793k
+topics: []
+source: orcid
+toc_status: missing
+---
+
+Thiodiglycol (TDG) is a synthetic precursor and an environmental degradation product of sulfur mustard (HD).

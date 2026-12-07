@@ -1,0 +1,27 @@
+---
+title: A Serum Glycomics Approach to Breast Cancer Biomarkers
+date: '2007-01-01'
+year: 2007
+authors:
+- Crystal Kirmiz
+- Bensheng Li
+- Hyun Joo An
+- Brian H. Clowers
+- Helen K. Chew
+- Kit S. Lam
+- Anthony Ferrige
+- Robert Alecio
+- Alexander D. Borowsky
+- Shola Sulaimon
+- Carlito B. Lebrilla
+- Suzanne Miyamoto
+venue: Molecular & Cellular Proteomics
+volume: '6'
+page_range: 43-55
+doi: 10.1074/mcp.m600171-mcp200
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

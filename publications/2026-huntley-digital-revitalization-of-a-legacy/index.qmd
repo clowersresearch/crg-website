@@ -1,0 +1,20 @@
+---
+title: Digital Revitalization of a Legacy Linear Ion Trap System
+date: '2026-07-21'
+year: 2026
+authors:
+- Adam P. Huntley
+- Peter T. A. Reilly
+- Gordon A. Anderson
+- Christopher G. Anderson
+- Brian H. Clowers
+venue: Analytical Chemistry
+volume: '98'
+page_range: 20945-20954
+doi: 10.1021/acs.analchem.6c01829
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

@@ -1,0 +1,20 @@
+---
+title: Acceleration of metal–ligand complexation kinetics by electrospray ionization
+date: '2017-01-01'
+year: 2017
+authors:
+- Morgan P. Kelley
+- Austen Davis
+- Brian Clowers
+- Aurora E. Clark
+- Sue B. Clark
+venue: The Analyst
+volume: '142'
+page_range: 4468-4475
+doi: 10.1039/c7an01142c
+topics: []
+source: orcid
+toc_status: missing
+---
+
+Electrospray ionization mass spectrometry (ESI-MS) is demonstrated to significantly accelerate the kinetics of metal–ligand complexation, with the formation rate constant increasing by more than an order of magnitude over previously determined solution-phase values.

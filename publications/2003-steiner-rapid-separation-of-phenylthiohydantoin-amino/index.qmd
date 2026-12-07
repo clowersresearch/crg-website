@@ -1,0 +1,18 @@
+---
+title: 'Rapid separation of phenylthiohydantoin amino acids: ambient pressure ion-mobility mass spectrometry (IMMS)'
+date: '2003-01-01'
+year: 2003
+authors:
+- Wes E. Steiner
+- Brian H. Clowers
+- Herbert H. Hill
+venue: Analytical and Bioanalytical Chemistry
+volume: '375'
+page_range: 99-102
+doi: 10.1007/s00216-002-1622-2
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

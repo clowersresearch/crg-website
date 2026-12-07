@@ -1,0 +1,18 @@
+---
+title: 'Comparative metabolite profiling of a metastatic and primary melanoma cell line using untargeted metabolomics: A case study'
+date: '2018-12-01'
+year: 2018
+authors:
+- Zhihao Yu
+- Ming Huang
+- Brian H. Clowers
+venue: Clinical Mass Spectrometry
+volume: '10'
+page_range: 16-24
+doi: 10.1016/j.clinms.2018.08.001
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

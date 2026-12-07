@@ -1,0 +1,18 @@
+---
+title: 'FTflow: An Open-Source Python GUI for FT-IM-MS Experiments'
+date: '2023-04-05'
+year: 2023
+authors:
+- Elvin R. Cabrera
+- Arthur Laganowsky
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '34'
+page_range: 790-793
+doi: 10.1021/jasms.2c00352
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

@@ -1,0 +1,21 @@
+---
+title: Gas-Phase Chiral Separations by Ion Mobility Spectrometry
+date: '2006-12-01'
+year: 2006
+authors:
+- Prabha Dwivedi
+- Ching Wu
+- Laura M. Matz
+- Brian H. Clowers
+- William F. Siems
+- Herbert H. Hill
+venue: Analytical Chemistry
+volume: '78'
+page_range: 8200-8206
+doi: 10.1021/ac0608772
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

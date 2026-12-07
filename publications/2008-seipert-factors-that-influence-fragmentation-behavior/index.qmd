@@ -1,0 +1,21 @@
+---
+title: Factors That Influence Fragmentation Behavior of N-Linked Glycopeptide Ions
+date: '2008-05-01'
+year: 2008
+authors:
+- Richard R. Seipert
+- Eric D. Dodds
+- Brian H. Clowers
+- Sean M. Beecroft
+- J. Bruce German
+- Carlito B. Lebrilla
+venue: Analytical Chemistry
+volume: '80'
+page_range: 3684-3692
+doi: 10.1021/ac800067y
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]

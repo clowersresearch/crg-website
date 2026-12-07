@@ -1,0 +1,20 @@
+---
+title: Accessing Higher Order Mathieu Space Stability Zones to Narrow Isolation Widths Using Digital Quadrupole Time-of-Flight Mass Spectrometry
+date: '2026-01-07'
+year: 2026
+authors:
+- Elizabeth Groetsema
+- Adam P. Huntley
+- Shane Tichy
+- Peter T. A. Reilly
+- Brian H. Clowers
+venue: Journal of the American Society for Mass Spectrometry
+volume: '37'
+page_range: 238-247
+doi: 10.1021/jasms.5c00312
+topics: []
+source: orcid
+toc_status: missing
+---
+
+[Abstract not provided by Crossref. Add a short summary or leave this line out.]
