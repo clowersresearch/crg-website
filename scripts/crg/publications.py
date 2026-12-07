@@ -83,6 +83,11 @@ def sync_orcid(root: Path, orcid_id: str,
                fetch: Callable[[str], dict] = crossref.fetch) -> Report:
     """Add a page for every DOI on the ORCID record that the site lacks."""
     works = fetch_works(orcid_id)
+    if not works.get("group"):
+        raise CrgError(
+            f"The ORCID record {orcid_id} lists no public works, so nothing could be checked. "
+            f"Open https://orcid.org/{orcid_id} while signed out: works must be visible to 'Everyone' "
+            "for the public API to see them.")
     report = Report(no_doi=orcid.without_doi(works))
     _add_many(root, [d for d, _ in orcid.dois(works)], "orcid", fetch, report)
     return report
