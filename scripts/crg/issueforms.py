@@ -29,7 +29,13 @@ _EXT = {b"\x89PNG": ".png", b"\xff\xd8\xff": ".jpg", b"RIFF": ".webp", b"GIF8": 
 
 LABEL_KINDS = {"intake:news": "news", "intake:member": "member",
                "intake:departure": "departure", "intake:publication": "publication",
-               "intake:toc": "toc"}
+               "intake:toc": "toc", "intake:remove": "remove"}
+
+# Sections whose entries the Remove form may delete. Research areas, section
+# pages and the home and Join pages are part of the site's structure and are
+# refused.
+REMOVABLE = ("news", "publications", "software", "hardware", "people")
+PERSON_FULL_REMOVAL = "Remove this person completely instead of listing them as a former member"
 
 
 @dataclass
@@ -37,6 +43,7 @@ class Intake:
     kind: str
     changed: list[str] = field(default_factory=list)   # repo-relative paths written
     problems: list[str] = field(default_factory=list)  # each needs a person's attention
+    notes: list[str] = field(default_factory=list)     # for information only
     title: str = ""                                    # pull request title
 
 
@@ -262,10 +269,73 @@ def toc(root: Path, fields: dict, token=None, get=net.get_bytes) -> Intake:
         (page.parent / str(old)).unlink()
         out.changed.append((page.parent / str(old)).relative_to(root).as_posix())
     if old:
-        out.problems.append(f"Replaced the earlier graphic ({old}). Check the new one before merging.")
+        out.notes.append(f"Replaces the earlier graphic ({old}).")
     frontmatter.write(page, meta, body)
     out.changed.insert(0, page.relative_to(root).as_posix())
     out.title = f"TOC graphic: {str(meta.get('title', doi))[:80]}"
+    return out
+
+
+def page_folder(root: Path, link: str) -> Path:
+    """Turn a page link or path into the entry folder it belongs to.
+
+    Accepts a full site address, a path, or 'section/folder'. Refuses
+    anything that is not one entry in a removable section.
+    """
+    text = link.strip().split("?")[0].split("#")[0]
+    parts = [p for p in re.split(r"[/\\]+", text) if p and p not in ("index.html", "index.qmd")]
+    hit = next((i for i, p in enumerate(parts) if p in REMOVABLE + ("research",)), None)
+    if hit is None:
+        raise CrgError(f"'{link.strip()}' is not a page in {', '.join(REMOVABLE)}. "
+                       "Copy the address from the browser while viewing the page.")
+    section = parts[hit]
+    if section == "research":
+        raise CrgError("Research area pages are part of the site's structure and cannot be removed with this form. "
+                       "Edit config/site.yml and the research folder in a pull request instead.")
+    if hit + 1 >= len(parts):
+        raise CrgError(f"'{link.strip()}' is the {section} section page itself, which cannot be removed. "
+                       "Open the single item you want removed and copy its address.")
+    folder = Path(root) / section / parts[hit + 1]
+    if not (folder / "index.qmd").is_file():
+        raise CrgError(f"No page found at {section}/{parts[hit + 1]}. It may have been removed already.")
+    return folder
+
+
+def remove(root: Path, fields: dict, token=None, get=net.get_bytes) -> Intake:
+    """Delete one entry folder. Papers are also added to the excluded list."""
+    out = Intake("remove")
+    link = _require(fields, "Page link", out.problems)
+    reason = _require(fields, "Reason", out.problems)
+    if out.problems:
+        return out
+    try:
+        folder = page_folder(root, link)
+    except CrgError as exc:
+        out.problems.append(str(exc))
+        return out
+    meta, _ = frontmatter.read(folder / "index.qmd")
+    section = folder.parent.name
+    if section == "people" and PERSON_FULL_REMOVAL not in checked(fields.get("People only", "")):
+        out.problems.append(
+            f"{meta.get('title', folder.name)} is a person. To list them as a former member, use the "
+            "Member departure form. To remove them completely, tick the box under 'People only'.")
+        return out
+    if section == "people" and meta.get("role") == "Principal investigator":
+        out.problems.append("The principal investigator's page cannot be removed with this form.")
+        return out
+    files = sorted(p for p in folder.rglob("*") if p.is_file())
+    for f in files:
+        out.changed.append(f.relative_to(root).as_posix())
+        f.unlink()
+    for d in sorted((p for p in folder.rglob("*") if p.is_dir()), reverse=True):
+        d.rmdir()
+    folder.rmdir()
+    if section == "publications" and meta.get("doi"):
+        publications.exclude_doi(root, str(meta["doi"]), reason)
+        out.changed.append(publications.EXCLUDED.as_posix())
+        out.notes.append(f"DOI {meta['doi']} was added to publications/excluded.txt so the weekly ORCID "
+                         "check does not add the paper again. Delete that line later to allow it back.")
+    out.title = f"Remove: {str(meta.get('title', folder.name))[:80]}"
     return out
 
 
@@ -274,7 +344,8 @@ def _topic_labels(root: Path) -> dict:
     return config.load(root)["topics"]
 
 
-HANDLERS = {"news": news, "member": member, "departure": departure, "publication": publication, "toc": toc}
+HANDLERS = {"news": news, "member": member, "departure": departure, "publication": publication, "toc": toc,
+            "remove": remove}
 
 
 def kind_from_labels(labels: list[str]) -> str:

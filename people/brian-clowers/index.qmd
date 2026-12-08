@@ -4,7 +4,6 @@ role: "Principal investigator"
 status: current
 position: "Professor of Chemistry"
 email: brian.clowers@wsu.edu
-office: "Fulmer 549"
 orcid: 0000-0002-5809-9379
 github: bhclowers
 scholar: https://scholar.google.com/citations?hl=en&user=AugbEVsAAAAJ

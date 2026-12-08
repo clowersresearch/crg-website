@@ -77,7 +77,7 @@ jobs:
           branch: intake/issue-${{ env.ISSUE }}
           title: ${{ steps.intake.outputs.title }}
           body-path: pr-body.md
-          commit-message: ${{ steps.intake.outputs.title }} (from issue #${{ env.ISSUE }})
+          commit-message: "${{ steps.intake.outputs.title }} (from issue #${{ env.ISSUE }})"
           labels: intake
 
       - name: Link the pull request on the issue

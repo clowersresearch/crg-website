@@ -103,7 +103,7 @@ def test_toc_graphic_pasted(site):
 def test_toc_graphic_replaces_and_says_so(site):
     issueforms.run(site, issue("intake:toc", body(**{"DOI": TOC_DOI, "TOC graphic": IMG})), get=lambda u, h: PNG)
     res = issueforms.run(site, issue("intake:toc", body(**{"DOI": TOC_DOI, "TOC graphic": IMG})), get=lambda u, h: PNG)
-    assert any("Replaced the earlier graphic" in p for p in res.problems)
+    assert any("Replaces the earlier graphic" in n for n in res.notes)
 
 
 def test_toc_graphic_needs_an_image(site):
@@ -114,3 +114,51 @@ def test_toc_graphic_needs_an_image(site):
 def test_toc_graphic_unknown_doi(site):
     res = issueforms.run(site, issue("intake:toc", body(**{"DOI": "10.9999/none", "TOC graphic": IMG})), get=lambda u, h: PNG)
     assert res.changed == [] and "No paper with DOI" in res.problems[0]
+
+
+SITE = "https://clowersresearch.github.io/crg-website"
+
+
+def remove_issue(link, reason="test", person_box=False):
+    fields = {"Page link": link, "Reason": reason}
+    if person_box:
+        fields["People only"] = f"- [x] {issueforms.PERSON_FULL_REMOVAL}"
+    return issue("intake:remove", body(**fields))
+
+
+def test_remove_news_by_site_address(site):
+    res = issueforms.run(site, remove_issue(f"{SITE}/news/2026-12-06-example-news/"))
+    assert res.problems == [] and res.changed == ["news/2026-12-06-example-news/index.qmd"]
+    assert not (site / "news/2026-12-06-example-news").exists()
+    assert validate.run(site, config.load(site)).errors == []
+
+
+def test_remove_paper_excludes_its_doi(site, fake_crossref):
+    from crg import publications
+    res = issueforms.run(site, remove_issue(f"{SITE}/{TOC_DIR}/index.html", reason="duplicate entry"))
+    assert res.problems == [] and "publications/excluded.txt" in res.changed
+    assert TOC_DOI in publications.excluded_dois(site)
+    assert "duplicate entry" in (site / "publications/excluded.txt").read_text()
+    with pytest.raises(CrgError, match="excluded.txt"):
+        publications.add_doi(site, TOC_DOI, "manual", fake_crossref)
+
+
+def test_remove_refuses_structure_and_unknown_pages(site):
+    for link, msg in [(f"{SITE}/research/gas-phase-hdx/", "Research area"),
+                      (f"{SITE}/news/", "section page itself"),
+                      (f"{SITE}/join.html", "is not a page in"),
+                      (f"{SITE}/news/does-not-exist/", "No page found")]:
+        res = issueforms.run(site, remove_issue(link))
+        assert res.changed == [] and msg in res.problems[0], (link, res.problems)
+
+
+def test_remove_person_needs_the_box(site):
+    res = issueforms.run(site, remove_issue("people/cullen-greer"))
+    assert res.changed == [] and "Member departure" in res.problems[0]
+    res = issueforms.run(site, remove_issue("people/cullen-greer", person_box=True))
+    assert res.problems == [] and not (site / "people/cullen-greer").exists()
+
+
+def test_remove_refuses_pi(site):
+    res = issueforms.run(site, remove_issue("people/brian-clowers", person_box=True))
+    assert res.changed == [] and "principal investigator" in res.problems[0]

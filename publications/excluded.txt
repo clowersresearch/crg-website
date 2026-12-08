@@ -1,0 +1,4 @@
+# DOIs that must never be added to the site, one per line.
+# The "Remove an item" form adds a paper's DOI here when the paper is removed,
+# so the weekly ORCID check does not bring it back. Delete a line to allow the
+# paper again. Lines starting with # are ignored.

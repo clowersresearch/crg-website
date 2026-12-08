@@ -92,3 +92,18 @@ def test_same_slug_different_doi_gets_suffix(site, fake_crossref):
     twin = dict(load("crossref_article.json")["message"], DOI="10.1101/2099.12.31.999")
     second = publications.add_doi(site, "10.1101/2099.12.31.999", "manual", lambda d: twin)
     assert second.parent.name == first.parent.name + "-2099-12-31-999"
+
+
+def test_sync_skips_excluded(site, fake_crossref):
+    publications.exclude_doi(site, "https://doi.org/10.26434/chemrxiv-2099-abcde", "not ours")
+    rep = publications.sync_orcid(site, "0000-0002-5809-9379",
+                                  fetch_works=lambda _: load("orcid_works.json"), fetch=fake_crossref)
+    assert rep.excluded == ["10.26434/chemrxiv-2099-abcde"]
+    assert "10.26434/chemrxiv-2099-abcde" not in [d for d, _ in rep.added]
+    assert "Skipped, listed in publications/excluded.txt: 1" in rep.markdown("x")
+
+
+def test_bad_line_in_excluded_is_refused(site):
+    (site / "publications/excluded.txt").write_text("not a doi\n")
+    with pytest.raises(CrgError, match="excluded.txt line 1"):
+        publications.excluded_dois(site)
