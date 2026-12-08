@@ -36,3 +36,8 @@ Read before working on this repository.
 - 2026-12-07 ORCID can hold a DOI-less copy of a paper next to the DOI version (from a second import source). Such copies are counted as duplicates, not listed as missing.
 - 2026-12-07 Crossref has no abstract for many papers. The page body is then left empty; a placeholder sentence would have been published on the site.
 - 2026-12-07 peter-evans/create-pull-request commits every changed or new file in the working tree, including report files written by earlier steps (orcid.md, queue.md, pr-body.md reached main this way). Report file names are now in .gitignore.
+- 2026-12-07 Quarto rewrites an `authors` header into its own author structure before page templates see it: `$for(authors)$` prints "true" for each name. In page partials use `$for(by-author)$$it.name.literal$$sep$, $endfor$`. Listing templates still receive `item.authors` as written.
+- 2026-12-07 In listing templates, an inline element such as `<a>` used as a card gets wrapped in `<p>` by the Markdown reader and split around blank output lines. Use a block element (`<div>`) as the card and put links inside it.
+- 2026-12-07 Listings paginate at 50 items by default. Publication listings set `page-size: 1000` so search, filters and year headings cover every paper.
+- 2026-12-07 `config/site.yml` is loaded as Quarto `metadata-files`, so page partials can use `$github_org$` and `$github_repo$` without repeating them.
+- 2026-12-07 GitHub issue forms take prefilled values from the URL by field `id` (`?template=toc-graphic.yml&doi=...`). A screenshot pasted with Cmd+V into a form textarea becomes an attachment link, the same as a dragged file.

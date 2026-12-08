@@ -21,6 +21,7 @@ jobs:
           gh label create intake:member --color CCCCCC --description "New member form" --force
           gh label create intake:departure --color CCCCCC --description "Member departure form" --force
           gh label create intake:publication --color CCCCCC --description "Publication form" --force
+          gh label create intake:toc --color CCCCCC --description "Add TOC graphic form" --force
           gh label create correction --color 4D4D4D --description "Something on the site is wrong" --force
           gh label create maintenance --color 4D4D4D --description "Opened by a scheduled check" --force
           gh label create publications --color 4D4D4D --description "Weekly publication pull request" --force

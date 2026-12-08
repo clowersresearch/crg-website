@@ -47,7 +47,7 @@ jobs:
           {
             echo "Papers found on the ORCID record or in the DOI queue."
             echo
-            echo "Before merging: choose topics for each paper and add its TOC graphic (featured.png, then image: featured.png and toc_status: added). Papers can also be merged without them and finished later; the site check lists what is still missing."
+            echo "Before or after merging: choose topics for each paper. A TOC graphic is optional; add one later with the Add TOC graphic link on the paper's page."
             echo
             cat queue.md orcid.md
           } > pr-body.md

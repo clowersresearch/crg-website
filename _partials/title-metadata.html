@@ -1,0 +1,19 @@
+$if(doi)$
+<div class="crg-paper-meta">
+  <p class="crg-pub-cite">$for(by-author)$$it.name.literal$$sep$, $endfor$. <em>$venue$</em> $year$$if(volume)$, $volume$$endif$$if(page_range)$, $page_range$$endif$.</p>
+  <p>
+    $if(doi)$<a class="crg-chip" href="https://doi.org/$doi$">DOI</a>$endif$
+    $if(preprint)$<a class="crg-chip" href="$preprint$">Preprint</a>$endif$
+    $if(pdf)$<a class="crg-chip" href="$pdf$">PDF</a>$endif$
+    $if(si)$<a class="crg-chip" href="$si$">SI</a>$endif$
+    $if(code)$<a class="crg-chip" href="$code$">Code</a>$endif$
+    $if(data)$<a class="crg-chip" href="$data$">Data</a>$endif$
+    $if(app)$<a class="crg-chip" href="$app$">App</a>$endif$
+  </p>
+  $if(image)$
+  <img class="crg-paper-toc" src="$image$" alt="Graphical abstract">
+  $else$
+  <p class="crg-add-toc"><a href="https://github.com/$github_org$/$github_repo$/issues/new?template=toc-graphic.yml&amp;doi=$doi$">Add TOC graphic</a> <span class="crg-muted">(group members: paste a screenshot into the form)</span></p>
+  $endif$
+</div>
+$endif$

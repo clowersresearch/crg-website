@@ -14,7 +14,6 @@ page_range: 4468-4475
 doi: 10.1039/c7an01142c
 topics: []
 source: orcid
-toc_status: missing
 ---
 
 Electrospray ionization mass spectrometry (ESI-MS) is demonstrated to significantly accelerate the kinetics of metal–ligand complexation, with the formation rate constant increasing by more than an order of magnitude over previously determined solution-phase values.

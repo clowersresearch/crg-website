@@ -16,7 +16,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Callable
 
-from crg import frontmatter, net, publications
+from crg import crossref, frontmatter, net, publications
 from crg.errors import CrgError, NetworkError
 from crg.validate import ROLES
 
@@ -28,7 +28,8 @@ _IMG_HOSTS = ("https://github.com/user-attachments/", "https://user-images.githu
 _EXT = {b"\x89PNG": ".png", b"\xff\xd8\xff": ".jpg", b"RIFF": ".webp", b"GIF8": ".gif"}
 
 LABEL_KINDS = {"intake:news": "news", "intake:member": "member",
-               "intake:departure": "departure", "intake:publication": "publication"}
+               "intake:departure": "departure", "intake:publication": "publication",
+               "intake:toc": "toc"}
 
 
 @dataclass
@@ -227,11 +228,44 @@ def publication(root: Path, fields: dict, token=None, get=net.get_bytes, fetch=N
         if fields.get(label, "").strip():
             meta[key] = fields[label].strip()
     _photo(root, page.parent, fields.get("TOC graphic", ""), token, get, out, meta)
-    if meta.get("image"):
-        meta["toc_status"] = "added"
     frontmatter.write(page, meta, body)
     out.changed.insert(0, page.relative_to(root).as_posix())
     out.title = f"Publication: {meta['title'][:80]}"
+    return out
+
+
+def toc(root: Path, fields: dict, token=None, get=net.get_bytes) -> Intake:
+    """Attach a pasted or dragged graphical abstract to an existing paper."""
+    out = Intake("toc")
+    raw = _require(fields, "DOI", out.problems)
+    answer = fields.get("TOC graphic", "")
+    if not image_urls(answer):
+        out.problems.append("No image found in 'TOC graphic'. Paste a screenshot (Cmd+V) or drag an image into the box.")
+    if out.problems:
+        return out
+    try:
+        doi = crossref.normalize_doi(raw)
+    except CrgError as exc:
+        out.problems.append(str(exc))
+        return out
+    page = publications.existing_dois(root).get(doi)
+    if page is None:
+        out.problems.append(f"No paper with DOI {doi} is on the site. Add the paper first with the Add publication form.")
+        return out
+    meta, body = frontmatter.read(page)
+    old = meta.get("image")
+    before = len(out.changed)
+    _photo(root, page.parent, answer, token, get, out, meta)
+    if len(out.changed) == before:
+        return out  # download failed; _photo recorded why
+    if old and old != meta["image"] and (page.parent / str(old)).is_file():
+        (page.parent / str(old)).unlink()
+        out.changed.append((page.parent / str(old)).relative_to(root).as_posix())
+    if old:
+        out.problems.append(f"Replaced the earlier graphic ({old}). Check the new one before merging.")
+    frontmatter.write(page, meta, body)
+    out.changed.insert(0, page.relative_to(root).as_posix())
+    out.title = f"TOC graphic: {str(meta.get('title', doi))[:80]}"
     return out
 
 
@@ -240,7 +274,7 @@ def _topic_labels(root: Path) -> dict:
     return config.load(root)["topics"]
 
 
-HANDLERS = {"news": news, "member": member, "departure": departure, "publication": publication}
+HANDLERS = {"news": news, "member": member, "departure": departure, "publication": publication, "toc": toc}
 
 
 def kind_from_labels(labels: list[str]) -> str:
@@ -250,8 +284,8 @@ def kind_from_labels(labels: list[str]) -> str:
     return kinds.pop()
 
 
-def run(root: Path, issue: dict, token: str | None = None) -> Intake:
+def run(root: Path, issue: dict, token: str | None = None, get=net.get_bytes) -> Intake:
     """Process an issue (the ``issue`` object of a GitHub event)."""
     labels = [l["name"] if isinstance(l, dict) else str(l) for l in issue.get("labels", [])]
     kind = kind_from_labels(labels)
-    return HANDLERS[kind](Path(root), parse_body(issue.get("body", "")), token)
+    return HANDLERS[kind](Path(root), parse_body(issue.get("body", "")), token, get)

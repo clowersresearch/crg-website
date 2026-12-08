@@ -27,6 +27,7 @@ listing:
   - id: recent
     contents: "publications/*/index.qmd"
     template: _templates/pub-list.ejs
+    page-size: 1000
     sort: "date desc"
     max-items: 3
     template-params:

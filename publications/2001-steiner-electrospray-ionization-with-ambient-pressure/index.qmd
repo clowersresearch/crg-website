@@ -17,7 +17,6 @@ page_range: 2221-2226
 doi: 10.1002/rcm.495
 topics: []
 source: orcid
-toc_status: missing
 ---
 
 Rapid screening and identification of drug and other mixtures are possible using a novel ambient pressure high‐resolution ion mobility (APIMS) orthogonal reflector time‐of‐flight mass spectrometer (TOFMS). Departing ions from the APIMS drift tube traversed a pressure interface between the APIMS and TOFMS where they were subjected to numerous gas collisions that could produce selective fragmentation. By increasing the accelerating field in the pressure interface region, the ions generated using water‐cooled electrospray ionization (ESI) underwent collision‐induced dissociation (CID). Mixtures of ESI ions were separated by APIMS based on their respective size‐to‐charge ( s/z ) ratios while CID and analysis of mass‐to‐charge ( m/z ) ratios occurred in the pressure interface and TOFMS. Product ions that were formed in this pressure interface region could be readily assigned to precursor ions by matching the mobility drift times. This process was demonstrated by the examination of a mixture of amphetamines and the resulting fragmentation patterns of the mobility‐separated precursor ion species [M + H] + . Copyright © 2001 John Wiley & Sons, Ltd.

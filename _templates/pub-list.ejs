@@ -1,6 +1,6 @@
 <%
 // Publication list grouped by year. Header fields: title, year, authors,
-// venue, volume, page_range, doi, image, topics, preprint, pdf, si,
+// venue, volume, page_range, doi, image (optional), topics, preprint, pdf, si,
 // code, data, app, example.
 // templateParams.tools: true shows search and filters.
 // templateParams.topics maps topic slugs to labels. Without it no topic tags are shown
@@ -39,8 +39,6 @@ if (params.tools && year !== lastYear) { lastYear = year; %>
 <div class="crg-pub" <%= metadataAttrs(item) %> data-year="<%- year %>" data-topics="<%- topics.join(" ") %>" data-search="<%- search %>">
 <% if (item.image) { %>
 <img class="crg-pub-toc" src="<%- item.image %>" alt="Graphical abstract">
-<% } else { %>
-<div class="crg-pub-toc crg-placeholder">TOC graphic to add</div>
 <% } %>
 <div class="crg-pub-body">
 <p class="crg-pub-title"><a href="<%- item.path %>"><%- item.title %></a><% if (item.example) { %><span class="crg-badge-example">example</span><% } %></p>

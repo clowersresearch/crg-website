@@ -13,7 +13,6 @@ page_range: 292-301
 doi: 10.1039/c6an02249a
 topics: []
 source: orcid
-toc_status: missing
 ---
 
 Using a linearly swept chirp function to modulate a Bradbury–Nielsen (BN) ion gate and application of a common signal processing technique (cross-correlation), we outline a method for obtaining high resolution IMS–MS spectra with ion gate duty cycles approaching 50%.

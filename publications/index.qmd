@@ -1,9 +1,16 @@
 ---
 title: "Publications"
 listing:
-  id: pubs
+- id: featured-pubs
+  contents: "*/index.qmd"
+  template: ../_templates/pub-featured.ejs
+  include:
+    featured: true
+  sort: "date desc"
+- id: pubs
   contents: "*/index.qmd"
   template: ../_templates/pub-list.ejs
+  page-size: 1000
   sort: "date desc"
   template-params:
     tools: true
@@ -15,6 +22,9 @@ listing:
 ---
 
 New papers are added from the [ORCID record](https://orcid.org/0000-0002-5809-9379) each week and reviewed before they appear here. The full record is also on [Google Scholar](https://scholar.google.com/citations?hl=en&user=AugbEVsAAAAJ&view_op=list_works&sortby=pubdate).
+
+::: {#featured-pubs}
+:::
 
 ::: {#pubs}
 :::

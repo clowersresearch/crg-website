@@ -97,7 +97,7 @@ def to_page(msg: dict, source: str) -> tuple[str, dict, str]:
     pages = msg.get("page") or msg.get("article-number")
     if pages:
         meta["page_range"] = str(pages)
-    meta.update({"doi": doi, "topics": [], "source": source, "toc_status": "missing"})
+    meta.update({"doi": doi, "topics": [], "source": source})
     if is_preprint:
         meta["preprint_only"] = True
     abstract = strip_markup(msg.get("abstract", ""))
