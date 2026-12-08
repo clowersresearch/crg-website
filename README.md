@@ -49,6 +49,10 @@ Automated issues all carry the `maintenance` label and are assigned to the peopl
 
 Only issues opened by members and collaborators of the repository are turned into pull requests.
 
+All five automated forms (News item, New group member, Member departure, Add publication, Add TOC graphic) are handled by one workflow, **Intake**. It starts by itself when a form is submitted. To run it again for an issue, for example after fixing the issue's text, go to Actions › Intake › Run workflow and enter the issue number. The **Page correction** form has no automation: it stays an issue until someone fixes the page.
+
+The forms only work once their labels exist. After adding a new form, run Actions › Create labels.
+
 ## Where things live
 
 ```
