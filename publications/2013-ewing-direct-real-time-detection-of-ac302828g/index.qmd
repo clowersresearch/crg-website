@@ -1,0 +1,17 @@
+---
+title: Direct Real-Time Detection of RDX Vapors Under Ambient Conditions
+date: '2013-01-02'
+year: 2013
+authors:
+- Robert G. Ewing
+- David A. Atkinson
+- Brian H. Clowers
+venue: Analytical Chemistry
+volume: '85'
+page_range: 389-397
+doi: 10.1021/ac302828g
+topics: []
+source: orcid
+---
+
+
