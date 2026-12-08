@@ -2,7 +2,7 @@
 
 Source for the group website. Built with [Quarto](https://quarto.org) and published with GitHub Pages. Every page is a text file with a short header, every change goes through a pull request, and scheduled checks open issues when something needs attention.
 
-Read `ENGINEERING.md` before changing code or workflows.
+Group members keeping the site up to date: read `MAINTAINING.md`, a step-by-step guide to every form. Read `ENGINEERING.md` before changing code or workflows.
 
 ## One-time setup
 
@@ -36,6 +36,7 @@ Steps 1 to 4 can only be done in the GitHub web interface.
 | Paper not yet on the site | Wait for the Monday ORCID check, or add its DOI to `publications/queue.txt`, or use the paper form | Same |
 | Graphical abstract for a paper | **Add TOC graphic** link on the paper's page, then paste a screenshot (Cmd+V) into the form | Same |
 | Highlight a paper | Add `featured: true` to its header ("Edit this page"); it appears as a card at the top of Publications | Same |
+| Take something off the site | **Remove an item** form with the page's address. A removed paper's DOI goes into `publications/excluded.txt` so ORCID does not re-add it | Same |
 | Something wrong, no time to fix | **Page correction** form | Whoever picks it up |
 
 Automated issues all carry the `maintenance` label and are assigned to the people in `config/site.yml`:
@@ -49,7 +50,7 @@ Automated issues all carry the `maintenance` label and are assigned to the peopl
 
 Only issues opened by members and collaborators of the repository are turned into pull requests.
 
-All five automated forms (News item, New group member, Member departure, Add publication, Add TOC graphic) are handled by one workflow, **Intake**. It starts by itself when a form is submitted. To run it again for an issue, for example after fixing the issue's text, go to Actions › Intake › Run workflow and enter the issue number. The **Page correction** form has no automation: it stays an issue until someone fixes the page.
+All six automated forms (News item, New group member, Member departure, Add publication, Add TOC graphic, Remove an item) are handled by one workflow, **Intake**. It starts by itself when a form is submitted. To run it again for an issue, for example after fixing the issue's text, go to Actions › Intake › Run workflow and enter the issue number. The **Page correction** form has no automation: it stays an issue until someone fixes the page.
 
 The forms only work once their labels exist. After adding a new form, run Actions › Create labels.
 

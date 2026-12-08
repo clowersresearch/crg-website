@@ -5,7 +5,16 @@ labels: ["intake", "intake:departure"]
 body:
   - type: markdown
     attributes:
-      value: The person's page is kept and moved to the Former members list. Nothing is deleted.
+      value: |
+        **For:** Someone who has graduated or left. Their page is kept and moved to Former members.
+
+        **How this works**
+        1. Fill in the form and click **Create**. Required fields are marked with a red star.
+        2. Within about two minutes, a comment on this issue links a pull request with the change to their page. If something was missing, the comment says what to fix instead: edit this issue, then run **Actions › Intake › Run workflow** with this issue's number.
+        3. A maintainer opens the pull request, checks it and merges it. The steps are listed in the pull request itself.
+        4. About two minutes after merging, the site updates. They move from current members to Former members, with degree, thesis and next position. This issue closes by itself.
+
+        Nothing changes on the public site until step 3. Full guide: [MAINTAINING.md](https://github.com/clowersresearch/crg-website/blob/main/MAINTAINING.md)
   - type: input
     attributes:
       label: Member

@@ -6,7 +6,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        Take a screenshot of the graphical abstract, click in the box below and paste it (Cmd+V on a Mac, Ctrl+V on Windows). Dragging an image file in works too. Submitting opens a pull request for review.
+        **For:** A graphical abstract for a paper that is already on the site. Easiest start: open the paper on the site and click *Add TOC graphic*, which fills in the DOI.
+
+        **How this works**
+        1. Fill in the form and click **Create**. Required fields are marked with a red star.
+        2. Within about two minutes, a comment on this issue links a pull request with the image added to the paper's folder. If something was missing, the comment says what to fix instead: edit this issue, then run **Actions › Intake › Run workflow** with this issue's number.
+        3. A maintainer opens the pull request, checks it and merges it. The steps are listed in the pull request itself.
+        4. About two minutes after merging, the site updates. The graphic shows next to the paper on the Publications page and on the paper's own page. This issue closes by itself.
+
+        Nothing changes on the public site until step 3. Full guide: [MAINTAINING.md](https://github.com/clowersresearch/crg-website/blob/main/MAINTAINING.md)
   - type: input
     id: doi
     attributes:
@@ -19,6 +27,6 @@ body:
     id: graphic
     attributes:
       label: TOC graphic
-      description: Paste or drag one image here.
+      description: Click in this box and paste a screenshot (Cmd+V on a Mac, Ctrl+V on Windows), or drag an image file in.
     validations:
       required: true

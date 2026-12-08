@@ -11,6 +11,7 @@ from crg import crossref, frontmatter, orcid
 from crg.errors import CrgError, NetworkError
 
 QUEUE = Path("publications") / "queue.txt"
+EXCLUDED = Path("publications") / "excluded.txt"
 
 
 @dataclass
@@ -21,6 +22,7 @@ class Report:
     present: list[str] = field(default_factory=list)                # DOIs already on the site
     failed: list[tuple[str, str]] = field(default_factory=list)     # (doi or line, reason)
     no_doi: list[str] = field(default_factory=list)                 # ORCID works without a DOI
+    excluded: list[str] = field(default_factory=list)               # DOIs listed in publications/excluded.txt
     orcid_duplicates: int = 0                                       # DOI-less copies of works that have a DOI
 
     def markdown(self, heading: str) -> str:
@@ -28,6 +30,8 @@ class Report:
         lines.append(f"- Added: {len(self.added)}")
         lines.append(f"- Already on the site: {len(self.present)}")
         lines.append(f"- Could not be added: {len(self.failed)}")
+        if self.excluded:
+            lines.append(f"- Skipped, listed in publications/excluded.txt: {len(self.excluded)}")
         if self.no_doi:
             lines.append(f"- On ORCID without a DOI (add by hand if wanted): {len(self.no_doi)}")
         if self.orcid_duplicates:
@@ -42,6 +46,37 @@ class Report:
             lines += ["", "### On ORCID without a DOI", ""]
             lines += [f"- {t}" for t in self.no_doi]
         return "\n".join(lines) + "\n"
+
+
+def excluded_dois(root: Path) -> set[str]:
+    """DOIs in publications/excluded.txt. Refuses a line that is not a DOI."""
+    path = Path(root) / EXCLUDED
+    if not path.exists():
+        return set()
+    out = set()
+    for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        text = line.strip()
+        if text and not text.startswith("#"):
+            try:
+                out.add(crossref.normalize_doi(text))
+            except CrgError as exc:
+                raise CrgError(f"{EXCLUDED} line {n}: {exc}") from exc
+    return out
+
+
+def exclude_doi(root: Path, doi: str, reason: str) -> None:
+    """Add a DOI to publications/excluded.txt with a dated comment."""
+    import datetime as dt
+    path = Path(root) / EXCLUDED
+    doi = crossref.normalize_doi(doi)
+    if doi in excluded_dois(root):
+        return
+    text = path.read_text(encoding="utf-8") if path.exists() else ""
+    if text and not text.endswith("\n"):
+        text += "\n"
+    note = " ".join(reason.split())[:120] or "no reason given"
+    text += f"# removed {dt.date.today().isoformat()}: {note}\n{doi}\n"
+    path.write_text(text, encoding="utf-8")
 
 
 def existing_dois(root: Path) -> dict[str, Path]:
@@ -59,6 +94,8 @@ def add_doi(root: Path, doi: str, source: str, fetch: Callable[[str], dict] = cr
     doi = crossref.normalize_doi(doi)
     if doi in existing_dois(root):
         raise CrgError(f"{doi} is already on the site")
+    if doi in excluded_dois(root):
+        raise CrgError(f"{doi} is listed in {EXCLUDED} (it was removed from the site); delete that line to allow it")
     slug, meta, body = crossref.to_page(fetch(doi), source)
     page = Path(root) / "publications" / slug / "index.qmd"
     if page.exists():
@@ -74,9 +111,13 @@ def add_doi(root: Path, doi: str, source: str, fetch: Callable[[str], dict] = cr
 
 def _add_many(root: Path, dois: list[str], source: str, fetch, report: Report) -> None:
     have = existing_dois(root)
+    skip = excluded_dois(root)
     for doi in dois:
         if doi in have:
             report.present.append(doi)
+            continue
+        if doi in skip:
+            report.excluded.append(doi)
             continue
         try:
             page = add_doi(root, doi, source, fetch)

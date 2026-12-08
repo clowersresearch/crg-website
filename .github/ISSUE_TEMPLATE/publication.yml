@@ -5,7 +5,16 @@ labels: ["intake", "intake:publication"]
 body:
   - type: markdown
     attributes:
-      value: Title, authors, journal and date are read from Crossref using the DOI.
+      value: |
+        **For:** A paper you want on the site now, without waiting for the weekly ORCID check.
+
+        **How this works**
+        1. Fill in the form and click **Create**. Required fields are marked with a red star.
+        2. Within about two minutes, a comment on this issue links a pull request with the new paper page, with title, authors and journal read from Crossref. If something was missing, the comment says what to fix instead: edit this issue, then run **Actions › Intake › Run workflow** with this issue's number.
+        3. A maintainer opens the pull request, checks it and merges it. The steps are listed in the pull request itself.
+        4. About two minutes after merging, the site updates. The paper appears on the Publications page under its year. This issue closes by itself.
+
+        Nothing changes on the public site until step 3. Full guide: [MAINTAINING.md](https://github.com/clowersresearch/crg-website/blob/main/MAINTAINING.md)
   - type: input
     attributes:
       label: DOI
@@ -24,7 +33,7 @@ body:
   - type: textarea
     attributes:
       label: TOC graphic
-      description: Drag the graphical abstract image into this box.
+      description: Optional. Paste a screenshot of the graphical abstract (Cmd+V) or drag the image into this box.
   - type: input
     attributes:
       label: Preprint link

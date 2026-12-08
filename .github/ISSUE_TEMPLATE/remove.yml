@@ -1,0 +1,43 @@
+name: Remove an item
+description: Take a news item, paper, software or hardware entry, or a person off the site.
+title: "Remove: "
+labels: ["intake", "intake:remove"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **For:** removing one news item, paper, software entry, hardware entry or person. Research areas and section pages cannot be removed this way.
+
+        **How this works**
+        1. Open the page you want removed on the site, copy its address from the browser, and paste it below. Add a short reason and click **Create**.
+        2. Within about two minutes, a comment on this issue links a pull request that deletes that page's folder, including any images.
+        3. A maintainer checks the list of files in the pull request and merges it.
+        4. About two minutes after merging, the page is gone from the site. This issue closes by itself.
+
+        Nothing is removed until step 3, and a merged removal can be undone from the pull request page (**Revert**).
+
+        **Papers:** a removed paper's DOI is added to `publications/excluded.txt` so the weekly ORCID check does not bring it back.
+
+        **People:** someone who graduated or left should normally stay on the site as a former member. Use the **Member departure** form for that. Use this form only to remove a person completely.
+
+        Full guide: [MAINTAINING.md](https://github.com/clowersresearch/crg-website/blob/main/MAINTAINING.md)
+  - type: input
+    id: link
+    attributes:
+      label: Page link
+      description: Address of the page to remove, for example https://clowersresearch.github.io/crg-website/news/2026-12-07-new-hc3/
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: One line. It is recorded in the pull request, and for papers in publications/excluded.txt.
+    validations:
+      required: true
+  - type: checkboxes
+    id: people
+    attributes:
+      label: People only
+      options:
+        - label: Remove this person completely instead of listing them as a former member

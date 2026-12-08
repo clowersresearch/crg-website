@@ -5,7 +5,16 @@ labels: ["intake", "intake:member"]
 body:
   - type: markdown
     attributes:
-      value: Submitting this form opens a pull request with the new page. Nothing is published until it is reviewed and merged.
+      value: |
+        **For:** A new person on the People page.
+
+        **How this works**
+        1. Fill in the form and click **Create**. Required fields are marked with a red star.
+        2. Within about two minutes, a comment on this issue links a pull request with the new person page. If something was missing, the comment says what to fix instead: edit this issue, then run **Actions › Intake › Run workflow** with this issue's number.
+        3. A maintainer opens the pull request, checks it and merges it. The steps are listed in the pull request itself.
+        4. About two minutes after merging, the site updates. The person appears under the current members on the People page. This issue closes by itself.
+
+        Nothing changes on the public site until step 3. Full guide: [MAINTAINING.md](https://github.com/clowersresearch/crg-website/blob/main/MAINTAINING.md)
   - type: input
     attributes:
       label: Full name
@@ -36,7 +45,7 @@ body:
   - type: textarea
     attributes:
       label: Photo
-      description: Optional. Drag one portrait image into this box.
+      description: Optional. Paste (Cmd+V) or drag one portrait image into this box.
   - type: input
     attributes:
       label: Email

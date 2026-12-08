@@ -60,20 +60,44 @@ def cmd_process_queue(a, root, cfg):
     return 0
 
 
+CHECK = {
+    "news": "Read the headline, date and summary. A featured item shows on the home page until its feature_until date.",
+    "member": "Check the name, role, start year and bio, and the photo if one was attached.",
+    "departure": "Check the end year, degree, thesis title and next position. The person moves to Former members.",
+    "publication": "Compare the title, authors, journal and year with the paper, and check the topics.",
+    "toc": "Click the image file under Files changed to check it is the right graphic and is readable.",
+    "remove": "Check that the files listed above are the ones you meant to remove.",
+}
+
+
 def cmd_from_issue(a, root, cfg):
     event = json.loads(Path(a.event).read_text(encoding="utf-8"))
     issue = event["issue"]
+    n = issue["number"]
     result = issueforms.run(root, issue, os.environ.get("GITHUB_TOKEN"))
-    lines = [f"Submitted with issue #{issue['number']}.", ""]
-    if result.changed:
-        lines += ["Files:", ""] + [f"- `{p}`" for p in result.changed] + [""]
+    lines = [f"Made from issue #{n}.", ""]
     if result.problems:
-        lines += ["**Needs attention before merging:**", ""] + [f"- {p}" for p in result.problems] + [""]
-    lines.append(f"Closes #{issue['number']}")
+        lines += ["### Needs attention before merging", ""] + [f"- {p}" for p in result.problems] + [""]
+    if result.notes:
+        lines += ["### Notes", ""] + [f"- {p}" for p in result.notes] + [""]
+    if result.changed:
+        lines += ["### Files", ""] + [f"- `{p}`" for p in result.changed] + [""]
+        lines += [
+            "### To publish", "",
+            "1. Wait for the **build** check below to pass. If it says *Expected, waiting for status* and never "
+            "starts, close this pull request and reopen it.",
+            f"2. Open **Files changed**. {CHECK.get(result.kind, '')}",
+            "3. Merge. For your own submission, tick *Merge without waiting for requirements to be met*.",
+            "4. The site updates about two minutes after merging, and the issue closes by itself.", "",
+            "### To discard", "",
+            f"Close this pull request without merging. Nothing changes on the site. Then close issue #{n}.", "",
+            "Step-by-step help for every form: MAINTAINING.md in this repository.", "",
+            f"Closes #{n}",
+        ]
     _emit("\n".join(lines), a.summary)
     _set_output("changed", "true" if result.changed else "false")
     _set_output("problems", "true" if result.problems else "false")
-    _set_output("title", result.title or f"Submission from issue #{issue['number']}")
+    _set_output("title", result.title or f"Submission from issue #{n}")
     return 0 if result.changed else 1
 
 

@@ -3,6 +3,12 @@ description: Report something on the site that is wrong or out of date.
 title: "Correction: "
 labels: ["correction"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        **For:** anything on the site that is wrong or out of date, when you are not fixing it yourself.
+
+        This form has no automation. It stays open as a to-do until someone fixes the page, either with the **Edit this page** link at the bottom of that page or with one of the other forms, and then closes it. Full guide: [MAINTAINING.md](https://github.com/clowersresearch/crg-website/blob/main/MAINTAINING.md)
   - type: input
     attributes:
       label: Page
