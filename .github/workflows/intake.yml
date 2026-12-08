@@ -1,13 +1,23 @@
 # Turns an issue-form submission into a pull request.
 # Runs only for issues opened by repository owners, members or collaborators,
 # so outsiders cannot generate pull requests on a public repository.
-# Issue text is passed to the script through the event file, never through
-# the shell command line.
+# Issue text is passed to the script through a file, never through the
+# shell command line.
+#
+# It runs by itself when a form is submitted. To run it again for an issue
+# (after fixing the issue's text, or after a failed run), use Actions ›
+# Intake › Run workflow and enter the issue number.
 name: Intake
 
 on:
   issues:
     types: [opened]
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: Issue number to process
+        required: true
+        type: number
 
 permissions:
   contents: write
@@ -16,13 +26,16 @@ permissions:
 
 jobs:
   intake:
+    # A manual run is started by someone with write access, so it skips the
+    # author check. The issue's labels are still checked by the crg tool.
     if: >-
-      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association) &&
-      contains(join(github.event.issue.labels.*.name, ','), 'intake:')
+      github.event_name == 'workflow_dispatch' ||
+      (contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association) &&
+       contains(join(github.event.issue.labels.*.name, ','), 'intake:'))
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
-      ISSUE: ${{ github.event.issue.number }}
+      ISSUE: ${{ github.event.issue.number || inputs.issue }}
       HAS_BOT_TOKEN: ${{ secrets.BOT_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v4
@@ -31,16 +44,24 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
 
+      - name: Read the issue
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE" --jq '{issue: .}' > "$RUNNER_TEMP/issue-event.json"
+          else
+            cp "$GITHUB_EVENT_PATH" "$RUNNER_TEMP/issue-event.json"
+          fi
+
       - name: Build page files from the form
         id: intake
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: PYTHONPATH=scripts python -m crg from-issue --event "$GITHUB_EVENT_PATH" --summary pr-body.md
+        run: PYTHONPATH=scripts python -m crg from-issue --event "$RUNNER_TEMP/issue-event.json" --summary pr-body.md
 
       - name: Tell the submitter why nothing was created
         if: failure() && hashFiles('pr-body.md') != ''
         run: |
-          { echo "No pull request was opened. Fix the points below by editing this issue's text, then re-run the Intake workflow from the Actions tab."; echo; cat pr-body.md; } > reply.md
+          { echo "No pull request was opened. Fix the points below by editing this issue's text, then go to Actions › Intake › Run workflow and enter issue number $ISSUE."; echo; cat pr-body.md; } > reply.md
           gh issue comment "$ISSUE" --body-file reply.md
 
       - name: Note when build checks will not start on their own
@@ -53,10 +74,10 @@ jobs:
         uses: peter-evans/create-pull-request@v7
         with:
           token: ${{ secrets.BOT_TOKEN || github.token }}
-          branch: intake/issue-${{ github.event.issue.number }}
+          branch: intake/issue-${{ env.ISSUE }}
           title: ${{ steps.intake.outputs.title }}
           body-path: pr-body.md
-          commit-message: ${{ steps.intake.outputs.title }} (from issue #${{ github.event.issue.number }})
+          commit-message: ${{ steps.intake.outputs.title }} (from issue #${{ env.ISSUE }})
           labels: intake
 
       - name: Link the pull request on the issue
