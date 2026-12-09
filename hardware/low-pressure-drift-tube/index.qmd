@@ -1,0 +1,13 @@
+---
+title: Low-pressure, variable temperature drift tube
+description: Stacked-ring drift tube with an ion funnel trap and rear ion funnel, in a variable pressure housing.
+order: 4
+image: featured.png
+topics: [ims-ms-instrumentation]
+---
+
+![](featured.png){fig-alt="Schematic of the low-pressure drift tube with ion funnels"}
+
+A stacked-ring drift tube with an ion funnel trap at the entrance and a rear ion funnel for ion transport to the mass spectrometer. The variable pressure housing widens the range of E/N that can be explored. The group's research instruments cover both atmospheric pressure (760 Torr) and low pressure (about 4 Torr) operation over a range of temperatures.
+
+![Assembly](assembly.gif)

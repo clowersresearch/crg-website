@@ -1,0 +1,17 @@
+---
+title: Traveling wave SLIM boards
+description: Printed circuit board structures for lossless ion manipulations, designed in the group, in several sizes and layouts.
+order: 1
+image: featured.jpg
+topics: [ion-mobility-slim]
+---
+
+![](featured.jpg){fig-alt="Several traveling wave SLIM boards of different sizes"}
+
+The group's traveling wave SLIM (TW-SLIM) research uses boards of varying size and complexity, each designed by group members. One of the larger boards has been coupled to an Ionicon ioniTOF4000 time-of-flight mass spectrometer.
+
+::: {layout-ncol=2}
+![A large SLIM board](large-board.jpg)
+
+![SLIM board coupled to a time-of-flight mass spectrometer](slim-tof.jpg)
+:::

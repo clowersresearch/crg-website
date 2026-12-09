@@ -1,0 +1,11 @@
+---
+title: Variable temperature drift tube IMS
+description: Heated FlexTube drift tube mounted on an LTQ ion trap, used for ion-neutral clustering and gas-phase HDX at controlled temperature.
+order: 3
+image: featured.jpg
+topics: [gas-phase-hdx, ims-ms-instrumentation]
+---
+
+![](featured.jpg){fig-alt="Heated FlexTube drift tube on an LTQ mass spectrometer"}
+
+A heated FlexTube drift tube mounted on an LTQ ion trap mass spectrometer, built for experiments that need variable temperature, such as ion-neutral clustering and gas-phase hydrogen/deuterium exchange. A machined case lined with heaters (not shown) surrounds the tube. Combining site-specific clustering with simultaneous HDX gives information on the three-dimensional structure of ions as they move through the drift tube.

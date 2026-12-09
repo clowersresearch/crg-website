@@ -53,9 +53,7 @@ listing:
 :::
 
 ::: {.crg-hero-image}
-::: {.crg-placeholder style="height: 280px"}
-Photo to add: a SLIM board, drift tube or the lab. Save it as `assets/home-hero.jpg` and replace this block with `![](assets/home-hero.jpg)`.
-:::
+![](assets/home-hero.jpg){fig-alt="A large traveling wave SLIM board built in the group"}
 :::
 :::
 

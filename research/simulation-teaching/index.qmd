@@ -1,25 +1,28 @@
 ---
-title: "Simulation and teaching tools"
-description: "Open-source tools for ion trajectory simulation, collision cross section calculation and teaching ion physics."
+title: Simulation and teaching tools
+description: Open-source tools for ion trajectory simulation, collision cross section calculation and teaching ion physics.
 order: 4
 topic: simulation-teaching
 listing:
-  - id: papers
-    contents: "../../publications/*/index.qmd"
-    template: ../../_templates/pub-list.ejs
-    page-size: 1000
-    include:
-      topics: simulation-teaching
-    sort: "date desc"
-    template-params:
-      tools: false
-  - id: code
-    contents: "../../software/*/index.qmd"
-    template: ../../_templates/software-cards.ejs
-    include:
-      topics: simulation-teaching
-    sort: "order"
+- id: papers
+  contents: ../../publications/*/index.qmd
+  template: ../../_templates/pub-list.ejs
+  page-size: 1000
+  include:
+    topics: simulation-teaching
+  sort: date desc
+  template-params:
+    tools: false
+- id: code
+  contents: ../../software/*/index.qmd
+  template: ../../_templates/software-cards.ejs
+  include:
+    topics: simulation-teaching
+  sort: order
+image: featured.gif
 ---
+
+![Simulated effect of drift cell length on resolving power](featured.gif)
 
 The group writes and maintains open-source software for solving electric fields in electrode geometries, flying ions through them, calculating collision cross sections and teaching the physics of ion motion. Several tools run directly in a web browser.
 
