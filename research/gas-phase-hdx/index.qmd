@@ -1,25 +1,28 @@
 ---
-title: "Gas-phase hydrogen/deuterium exchange"
-description: "Hydrogen/deuterium exchange of ions in the gas phase and kinetic models for interpreting exchange data."
+title: Gas-phase hydrogen/deuterium exchange
+description: Hydrogen/deuterium exchange of ions in the gas phase and kinetic models for interpreting exchange data.
 order: 2
 topic: gas-phase-hdx
 listing:
-  - id: papers
-    contents: "../../publications/*/index.qmd"
-    template: ../../_templates/pub-list.ejs
-    page-size: 1000
-    include:
-      topics: gas-phase-hdx
-    sort: "date desc"
-    template-params:
-      tools: false
-  - id: code
-    contents: "../../software/*/index.qmd"
-    template: ../../_templates/software-cards.ejs
-    include:
-      topics: gas-phase-hdx
-    sort: "order"
+- id: papers
+  contents: ../../publications/*/index.qmd
+  template: ../../_templates/pub-list.ejs
+  page-size: 1000
+  include:
+    topics: gas-phase-hdx
+  sort: date desc
+  template-params:
+    tools: false
+- id: code
+  contents: ../../software/*/index.qmd
+  template: ../../_templates/software-cards.ejs
+  include:
+    topics: gas-phase-hdx
+  sort: order
+image: featured.jpg
 ---
+
+![Heated drift tube on an LTQ ion trap, used for variable temperature HDX and clustering experiments](featured.jpg)
 
 Ions are exposed to a deuterated reagent in the gas phase and the extent of exchange is followed by mass spectrometry. Kinetic models relate the measured deuterium uptake to reagent exposure and exchange rates.
 

@@ -1,0 +1,39 @@
+---
+title: Open-source printed circuit board IMS
+description: Modular, low-cost drift tube ion mobility spectrometer built from printed circuit boards, with a three-grid ion shutter.
+order: 2
+image: featured.jpg
+design_files: https://github.com/bhclowers/OS-IMS
+license: "[TODO: license of the OS-IMS repository]"
+topics: [ion-mobility-slim]
+---
+
+![](featured.jpg){fig-alt="Printed circuit board ion mobility spectrometer"}
+
+A modular drift tube IMS built from printed circuit boards, intended to make ion mobility measurements accessible to groups that would benefit from an added mobility dimension. The design is described in [HardwareX (2018)](https://doi.org/10.1016/j.ohx.2018.e00030). A three-grid ion shutter replaces the Bradbury-Nielsen gate, keeping the field around the gate smooth while giving ion pulses shorter than 20 μs. The FR-4 boards are limited to about 120 °C, and the design can be adapted to Rogers material for use above 200 °C. Teflon spacers between electrodes, cut with a Cricut cutter, make the assembled tube gas-tight.
+
+Schematics, the FETPulser design and data processing code are on [GitHub](https://github.com/bhclowers/OS-IMS).
+
+## Assembly
+
+![Parts list](parts-list.png)
+
+::: {layout-ncol=2}
+![Step 1](step1.jpg)
+
+![Step 2](step2.jpg)
+
+![Step 3](step3.jpg)
+
+![Step 4](step4.jpg)
+:::
+
+### Three-grid ion gate
+
+::: {layout-ncol=3}
+![](gate1.jpg)
+
+![](gate2.jpg)
+
+![](gate3.jpg)
+:::

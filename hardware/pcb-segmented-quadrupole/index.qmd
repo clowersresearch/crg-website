@@ -1,0 +1,13 @@
+---
+title: Segmented quadrupole, printed circuit board version
+description: Segmented RF quadrupole for transmitting ions quickly from a drift tube to a quadrupole mass analyzer.
+order: 5
+image: featured.jpg
+topics: [ims-ms-instrumentation]
+---
+
+![](featured.jpg){fig-alt="Segmented quadrupole built from printed circuit boards"}
+
+A segmented quadrupole built for an instrument that uses a quadrupole mass spectrometer as the detector for drift tube IMS. A quadrupole can follow the arrival time distribution of a selected ion without the duty cycle limit of time-of-flight sampling. The segmented section is designed for ion transmission rather than mass resolution, moving ion packets to the detector quickly so that diffusion adds as little as possible to peak widths. The segments and their RF coupling board were built following ideas from the Rowland Institute.
+
+![Model of the build](model.png)

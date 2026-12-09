@@ -1,12 +1,13 @@
 ---
-title: "Brian H. Clowers"
-role: "Principal investigator"
+title: Brian H. Clowers
+role: Principal investigator
 status: current
-position: "Professor of Chemistry"
+position: Professor of Chemistry
 email: brian.clowers@wsu.edu
 orcid: 0000-0002-5809-9379
 github: bhclowers
 scholar: https://scholar.google.com/citations?hl=en&user=AugbEVsAAAAJ
+image: featured.jpg
 ---
 
 Professor, Department of Chemistry, Washington State University.

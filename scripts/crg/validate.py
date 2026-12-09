@@ -221,6 +221,7 @@ def run(root: Path, cfg: dict) -> Result:
                 if meta.get("topic") != page.parent.name:
                     res.errors.append(f"{rel}: 'topic' must equal the folder name '{page.parent.name}'")
                 research_topics.add(page.parent.name)
+                _image(root, page, rel, meta, res)
             else:
                 check(page, rel, meta)
     for slug in topics:

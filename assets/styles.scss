@@ -36,7 +36,7 @@ h1, h2, h3 { color: $wsu-black80; }
 .crg-hero-text h1 { font-size: 2.4rem; line-height: 1.15; margin: .5rem 0 1rem; }
 .crg-hero-text p { font-size: 1.15rem; color: $wsu-gray; }
 .crg-hero-image { flex: 1 1 360px; min-width: 0; }
-.crg-hero-image img { width: 100%; border-radius: $border-radius; }
+.crg-hero-image img { width: 100%; max-height: 380px; object-fit: cover; border-radius: $border-radius; }
 .crg-placeholder { background: $wsu-black30; border: 1px dashed $wsu-black40; border-radius: $border-radius; color: $wsu-gray; display: flex; align-items: center; justify-content: center; text-align: center; padding: 1rem; font-size: .9rem; }
 
 // Buttons and chips

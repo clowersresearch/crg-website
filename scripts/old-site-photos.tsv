@@ -1,0 +1,26 @@
+# Photos taken from the old WordPress site (clowersresearch.com/main).
+# Columns: source path under wp-content/uploads/  <TAB>  destination in this repository
+# Run scripts/fetch-old-site-photos.sh on a computer that can reach the old site.
+2023/03/Big_board-1-scaled.jpg	assets/home-hero.jpg
+2023/03/sample_SLIM_boards-1.jpg	research/ion-mobility-slim/featured.jpg
+2023/03/IMG_8145.jpg	research/gas-phase-hdx/featured.jpg
+2023/03/SLIM_ToF-1-scaled.jpg	research/ims-ms-instrumentation/featured.jpg
+2016/12/Gif_Length_MobilityCell.gif	research/simulation-teaching/featured.gif
+2023/03/sample_SLIM_boards-1.jpg	hardware/tw-slim-boards/featured.jpg
+2023/03/Big_board-1-scaled.jpg	hardware/tw-slim-boards/large-board.jpg
+2023/03/SLIM_ToF-1-scaled.jpg	hardware/tw-slim-boards/slim-tof.jpg
+2018/05/TOC_PCB_IMS.jpg	hardware/pcb-ims/featured.jpg
+2019/11/PartsList.png	hardware/pcb-ims/parts-list.png
+2019/11/Step1.jpg	hardware/pcb-ims/step1.jpg
+2019/11/Step2.jpg	hardware/pcb-ims/step2.jpg
+2019/11/Step3.jpg	hardware/pcb-ims/step3.jpg
+2019/11/Step4.jpg	hardware/pcb-ims/step4.jpg
+2019/11/Gate1.jpg	hardware/pcb-ims/gate1.jpg
+2019/12/Gate2.jpg	hardware/pcb-ims/gate2.jpg
+2019/12/Gate3.jpg	hardware/pcb-ims/gate3.jpg
+2023/03/IMG_8145.jpg	hardware/vt-drift-tube-ims/featured.jpg
+2013/11/skitch.png	hardware/low-pressure-drift-tube/featured.png
+2013/08/APIMS_Assembly.gif	hardware/low-pressure-drift-tube/assembly.gif
+2019/02/PCB_Quad_v3.jpg	hardware/pcb-segmented-quadrupole/featured.jpg
+2019/02/CubeQuad_SLDASM.png	hardware/pcb-segmented-quadrupole/model.png
+2013/08/Brian-Clowers_1139.jpg	people/brian-clowers/featured.jpg
