@@ -21,12 +21,14 @@ listing:
   exclude:
     group: hardware
   sort: order
-image: featured.gif
+image: featured.png
 ---
 
-![Simulated effect of drift cell length on resolving power](featured.gif)
+![Ion paths around the central electrode of an Orbitrap, simulated and drawn with ion_gym. The outer electrode is cut away.](featured.png){width=60%}
 
 The group writes and maintains open-source software for solving electric fields in electrode geometries, flying ions through them, calculating collision cross sections and teaching the physics of ion motion. Several tools run directly in a web browser.
+
+![Simulated effect of drift cell length on resolving power](featured.gif)
 
 [TODO: Brian to add how these tools are used in courses and research.]
 

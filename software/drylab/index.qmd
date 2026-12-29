@@ -1,0 +1,13 @@
+---
+title: "drylab"
+description: "Separation science simulator for teaching chromatography and electrophoresis, built to run in the browser."
+order: 25
+repo: bhclowers/drylab
+repo_confirmed: true
+topics: [simulation-teaching]
+stack: Python
+---
+
+drylab was built to accompany a graduate separation science course. Students predict what a control will do, change it and compare the result with their prediction. It covers liquid chromatography, gas chromatography, capillary electrophoresis, band broadening and the Craig apparatus. Preset scenarios put every student in the same starting conditions, and an exercise set is developed alongside it.
+
+[Repository](https://github.com/bhclowers/drylab)
