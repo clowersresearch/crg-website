@@ -36,6 +36,10 @@ def test_unknown_topic(site):
 
 
 def test_roster_lists_current_non_pi(site):
+    page = site / "people/example-student/index.qmd"
+    page.parent.mkdir(parents=True)
+    frontmatter.write(page, {"title": "Example Student", "role": "Graduate student",
+                             "status": "current", "start_year": 2025}, "Sample.\n")
     text = reports.roster(site, dt.date(2027, 1, 10))
     assert "Example Student (Graduate student, since 2025, 2 years)" in text
     assert "Clowers" not in text and "Greer" not in text
