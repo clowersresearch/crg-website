@@ -1,5 +1,5 @@
 ---
-title: Gas-phase hydrogen/deuterium exchange
+title: Gas-Phase Hydrogen/Deuterium Exchange
 description: Hydrogen/deuterium exchange of ions in the gas phase and kinetic models for interpreting exchange data.
 order: 2
 topic: gas-phase-hdx

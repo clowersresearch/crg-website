@@ -20,10 +20,10 @@ maintainers:
 # Research area slugs. Every publication, software or hardware entry
 # must use only these values in its `topics` field.
 topics:
-  ion-mobility-slim: Ion mobility and SLIM
-  gas-phase-hdx: Gas-phase hydrogen/deuterium exchange
-  ims-ms-instrumentation: Ion mobility-mass spectrometry instrumentation
-  simulation-teaching: Simulation and teaching tools
+  ion-mobility-slim: Gas-Phase Ion Mobility and SLIM
+  gas-phase-hdx: Gas-Phase Hydrogen/Deuterium Exchange
+  ims-ms-instrumentation: Ion Mobility-Mass Spectrometry Instrumentation
+  simulation-teaching: Simulation and Instructional Tools
 
 # Pages not edited for this many months are listed in the stale-page issue.
 stale_after_months: 18

@@ -1,5 +1,5 @@
 ---
-title: Simulation and teaching tools
+title: Simulation and Instructional Tools
 description: Open-source tools for ion trajectory simulation, collision cross section calculation and teaching ion physics.
 order: 4
 topic: simulation-teaching

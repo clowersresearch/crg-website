@@ -20,10 +20,10 @@ listing:
     max-items: 4
     template-params:
       topics:
-        ion-mobility-slim: Ion mobility and SLIM
-        gas-phase-hdx: Gas-phase hydrogen/deuterium exchange
-        ims-ms-instrumentation: Ion mobility-mass spectrometry instrumentation
-        simulation-teaching: Simulation and teaching tools
+        ion-mobility-slim: Gas-Phase Ion Mobility and SLIM
+        gas-phase-hdx: Gas-Phase Hydrogen/Deuterium Exchange
+        ims-ms-instrumentation: Ion Mobility-Mass Spectrometry Instrumentation
+        simulation-teaching: Simulation and Instructional Tools
   - id: recent
     contents: "publications/*/index.qmd"
     template: _templates/pub-list.ejs
@@ -33,10 +33,10 @@ listing:
     template-params:
       tools: false
       topics:
-        ion-mobility-slim: Ion mobility and SLIM
-        gas-phase-hdx: Gas-phase hydrogen/deuterium exchange
-        ims-ms-instrumentation: Ion mobility-mass spectrometry instrumentation
-        simulation-teaching: Simulation and teaching tools
+        ion-mobility-slim: Gas-Phase Ion Mobility and SLIM
+        gas-phase-hdx: Gas-Phase Hydrogen/Deuterium Exchange
+        ims-ms-instrumentation: Ion Mobility-Mass Spectrometry Instrumentation
+        simulation-teaching: Simulation and Instructional Tools
 ---
 
 ::: {.crg-wide}
@@ -45,7 +45,7 @@ listing:
 ::: {.crg-hero-text}
 [Clowers Research Group]{.crg-eyebrow}
 
-# Ion mobility spectrometry, mass spectrometry and gas-phase ion chemistry
+# Ion Mobility Spectrometry, Mass Spectrometry, and Gas-Phase Ion Chemistry
 
 [TODO: one or two sentences on the group's research, written by Brian.]
 
@@ -53,7 +53,7 @@ listing:
 :::
 
 ::: {.crg-hero-image}
-![](assets/home-hero.jpg){fig-alt="A large traveling wave SLIM board built in the group"}
+![](assets/home-hero.jpg){fig-alt="Example SLIM board built at WSU"}
 :::
 :::
 

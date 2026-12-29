@@ -72,7 +72,7 @@ def test_departure_unknown_person(site):
 
 def test_publication_form_sets_topics(site, fake_crossref):
     text = body(**{"DOI": "10.1016/j.chroma.2099.000001",
-                   "Research topics": "- [x] Ion mobility and SLIM\n- [ ] Gas-phase hydrogen/deuterium exchange",
+                   "Research topics": "- [x] Gas-Phase Ion Mobility and SLIM\n- [ ] Gas-Phase Hydrogen/Deuterium Exchange",
                    "Code link": "https://github.com/x/y", "TOC graphic": ""})
     res = issueforms.publication(site, issueforms.parse_body(text), fetch=fake_crossref)
     assert res.problems == []
