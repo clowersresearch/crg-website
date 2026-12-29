@@ -51,6 +51,7 @@
     function show(n) {
       clearTimeout(tidy);
       var top = layers[n - 1];
+      layers.forEach(function (l) { l.classList.toggle("crg-shown", l === top); });
       if (!top) { layers.forEach(function (l) { l.style.opacity = 0; }); return; }
       layers.forEach(function (l) { l.style.zIndex = l === top ? 2 : 1; });
       top.style.opacity = 1;
@@ -61,7 +62,9 @@
     function step() {
       now = (now + 1) % (layers.length + 1);
       show(now);
-      timer = setTimeout(step, HOLD);
+      // A photo that eases back gets longer on screen.
+      var zooms = now > 0 && layers[now - 1].classList.contains("crg-photo-zoom");
+      timer = setTimeout(step, zooms ? HOLD + 1800 : HOLD);
     }
     function play() {
       if (playing || calm.matches || !layers.length) { return; }

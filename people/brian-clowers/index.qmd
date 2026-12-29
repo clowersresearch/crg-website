@@ -7,8 +7,11 @@ email: brian.clowers@wsu.edu
 orcid: 0000-0002-5809-9379
 github: bhclowers
 scholar: https://scholar.google.com/citations?hl=en&user=AugbEVsAAAAJ
-image: portrait-3.jpg
-photos: [portrait-3.jpg, portrait-2.jpg, portrait-1.jpg]
+image: portrait-1.jpg
+photos: [portrait-1.jpg, portrait-3.jpg, portrait-2.jpg]
+photo_zoom:   # starts close on the face, then eases back to show the seagull
+  file: portrait-3.jpg
+  start: "translate(-25.88%, -14.93%) scale(1.2778)"
 ---
 
 Professor, Department of Chemistry, Washington State University.

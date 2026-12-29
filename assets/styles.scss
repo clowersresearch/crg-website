@@ -99,8 +99,10 @@ h1, h2, h3 { color: $wsu-black80; }
 .crg-person { text-align: left; }
 .crg-person img, .crg-person .crg-placeholder { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; }
 .crg-person img { display: block; }
-.crg-photo-fade { position: relative; }
+.crg-photo-fade { position: relative; overflow: hidden; }
 .crg-photo-fade img + img { position: absolute; inset: 0; height: 100%; opacity: 0; transition: opacity 1s ease-in-out; }
+.crg-photo-fade img.crg-photo-zoom { transform: var(--start); transform-origin: 0 0; transition: opacity 1s ease-in-out, transform 1.6s ease-in-out; }
+.crg-photo-fade img.crg-photo-zoom.crg-shown { transform: none; }
 .crg-alumni-list { columns: 2 320px; }
 .crg-alumni-list li { break-inside: avoid; margin-bottom: .5rem; }
 
