@@ -47,7 +47,7 @@ listing:
 
 # Ion Mobility Spectrometry, Mass Spectrometry, and Gas-Phase Ion Chemistry
 
-[TODO: one or two sentences on the group's research, written by Brian.]
+We build the instruments needed to probe new questions about ions in the gas phase. Students in the CRG advance the hardware, write the software, and run the experiments. Students leave knowing how to build and execute advanced ion mobility and mass spectrometry experiments.
 
 [Research](research/index.qmd){.crg-btn .crg-btn-primary} [`<i class="bi bi-github" aria-hidden="true"></i>`{=html}](https://github.com/bhclowers){.crg-btn-icon aria-label="Our code on GitHub" title="Our code on GitHub"}
 :::
