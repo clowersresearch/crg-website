@@ -5,6 +5,7 @@ order: 11
 repo: bhclowers/LP-IMS
 repo_confirmed: true
 group: hardware
+home: true
 topics: [ion-mobility-slim, ims-ms-instrumentation]
 ---
 

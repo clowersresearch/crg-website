@@ -19,7 +19,7 @@ listing:
     include:
       home: true
     sort: "order"
-    max-items: 4
+    max-items: 6
     template-params:
       topics:
         ion-mobility-slim: Gas-Phase Ion Mobility and SLIM
