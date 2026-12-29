@@ -1,7 +1,7 @@
 ---
 title: "tau"
 description: "Collision cross section calculation with the projection approximation, in Python."
-order: 5
+order: 31
 repo: bhclowers/tau
 repo_confirmed: true
 topics: [simulation-teaching]

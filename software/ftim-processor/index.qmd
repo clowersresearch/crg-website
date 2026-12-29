@@ -1,0 +1,13 @@
+---
+title: "FTIM-Processor"
+description: "Browser-based interface for processing mzML files from Fourier transform ion mobility-mass spectrometry experiments."
+order: 22
+repo: bhclowers/FTIM-Processor
+repo_confirmed: true
+group: software
+topics: [ion-mobility-slim, ims-ms-instrumentation]
+---
+
+FTIM-Processor is a Python program that opens in a web browser and processes mzML files from Fourier transform ion mobility-mass spectrometry experiments. Related multiplexing scripts are in [DAMS](../dams/index.qmd).
+
+[Repository](https://github.com/bhclowers/FTIM-Processor)

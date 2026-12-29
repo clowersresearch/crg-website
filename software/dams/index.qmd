@@ -1,0 +1,13 @@
+---
+title: "DAMS"
+description: "Data Analysis and Modeling Scripts: ion mobility calculators, multiplexing sequences, FT-IMS processing and quadrupole simulation."
+order: 21
+repo: bhclowers/DAMS
+repo_confirmed: true
+group: software
+topics: [ion-mobility-slim, ims-ms-instrumentation]
+---
+
+DAMS collects scripts used often in the group. It covers ion mobility calculation and simulation, Hadamard sequence generation and deconvolution, frequency encoding and phase correction for Fourier transform ion mobility, and quadrupole ion simulation.
+
+[Repository](https://github.com/bhclowers/DAMS)

@@ -1,7 +1,7 @@
 ---
 title: "CCS Workbench"
 description: "Collision cross section calculator and ion mobility tutorial in a single marimo notebook that also runs in the browser."
-order: 2
+order: 30
 repo: bhclowers/ccs-workbench
 repo_confirmed: false
 topics: [simulation-teaching, ion-mobility-slim]

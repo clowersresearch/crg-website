@@ -17,7 +17,8 @@
       .then(function (d) {
         var pushed = d.pushed_at ? new Date(d.pushed_at).toISOString().slice(0, 10) : "unknown";
         out.textContent = "";
-        [d.language || "Language not set", "★ " + d.stargazers_count, "Last commit " + pushed]
+        [d.language, "★ " + d.stargazers_count, "Last commit " + pushed]
+          .filter(Boolean)
           .forEach(function (t) { var s = document.createElement("span"); s.textContent = t; out.appendChild(s); });
       })
       .catch(function (err) {
@@ -34,6 +35,55 @@
   });
   document.querySelectorAll(".crg-featured").forEach(function (band) {
     if (!band.querySelector(".crg-featured-item")) { band.remove(); }
+  });
+
+  // 2b. Extra member photos. The card shows its first photo. Pointing at the
+  // card, or reaching it with the keyboard, fades through the others; leaving
+  // fades back. On a touch screen the first tap on the photo plays them and the
+  // next tap opens the page. Nothing moves if the visitor's device asks for
+  // reduced motion. The first photo stays opaque underneath the others.
+  var calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+  document.querySelectorAll(".crg-photo-fade").forEach(function (box) {
+    var card = box.closest(".crg-card") || box;
+    var layers = Array.prototype.slice.call(box.querySelectorAll("img + img"));
+    var FADE = 1000, HOLD = 2200;
+    var now = 0, timer = null, tidy = null, playing = false;
+    function show(n) {
+      clearTimeout(tidy);
+      var top = layers[n - 1];
+      layers.forEach(function (l) { l.classList.toggle("crg-shown", l === top); });
+      if (!top) { layers.forEach(function (l) { l.style.opacity = 0; }); return; }
+      layers.forEach(function (l) { l.style.zIndex = l === top ? 2 : 1; });
+      top.style.opacity = 1;
+      tidy = setTimeout(function () {
+        layers.forEach(function (l) { if (l !== top) { l.style.opacity = 0; } });
+      }, FADE);
+    }
+    function step() {
+      now = (now + 1) % (layers.length + 1);
+      show(now);
+      // A photo that eases back gets longer on screen.
+      var zooms = now > 0 && layers[now - 1].classList.contains("crg-photo-zoom");
+      timer = setTimeout(step, zooms ? HOLD + 1800 : HOLD);
+    }
+    function play() {
+      if (playing || calm.matches || !layers.length) { return; }
+      playing = true;
+      timer = setTimeout(step, 150);
+    }
+    function rest() { clearTimeout(timer); playing = false; now = 0; show(0); }
+    card.addEventListener("pointerenter", function (e) { if (e.pointerType !== "touch") { play(); } });
+    card.addEventListener("pointerleave", function (e) { if (e.pointerType !== "touch") { rest(); } });
+    card.addEventListener("focusin", function (e) { if (e.target.matches(":focus-visible")) { play(); } });
+    card.addEventListener("focusout", rest);
+    var touch = false;
+    box.addEventListener("pointerdown", function (e) { touch = e.pointerType === "touch"; });
+    box.addEventListener("click", function (e) {
+      if (touch && !playing && !calm.matches) { e.preventDefault(); play(); }
+    });
+    document.addEventListener("pointerdown", function (e) {
+      if (e.pointerType === "touch" && playing && !card.contains(e.target)) { rest(); }
+    });
   });
 
   // 3. Publication search and filters.

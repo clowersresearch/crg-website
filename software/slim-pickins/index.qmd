@@ -1,0 +1,16 @@
+---
+title: "SLIM-Pickins"
+description: "Interactive layout tools for planar ion guides such as SLIM, with a KiCad plugin and part libraries."
+order: 20
+repo: bhclowers/SLIM-Pickins
+repo_confirmed: true
+group: software
+home: true
+topics: [ion-mobility-slim]
+---
+
+SLIM-Pickins lets users draw the track layout for a planar ion guide in a notebook and export the exact position of every SLIM monomer. The included KiCad plugin and libraries turn that layout into a circuit board. Tutorial videos are linked from the repository.
+
+Developed with support from NIGMS, award R01GM140129.
+
+[Repository](https://github.com/bhclowers/SLIM-Pickins)

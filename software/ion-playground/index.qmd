@@ -1,7 +1,7 @@
 ---
 title: "ion_playground"
 description: "Teaching package for ion motion and mass spectrometry, built around an orthogonal-acceleration time-of-flight example."
-order: 6
+order: 32
 repo: bhclowers/ion_playground
 repo_confirmed: false
 topics: [simulation-teaching]

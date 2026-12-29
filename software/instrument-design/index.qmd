@@ -1,0 +1,13 @@
+---
+title: "Instrument-Design"
+description: "A collection of smaller instrument designs, including a segmented quadrupole, vacuum feedthroughs and KiCad layout scripts."
+order: 13
+repo: bhclowers/Instrument-Design
+repo_confirmed: true
+group: hardware
+topics: [ims-ms-instrumentation]
+---
+
+Instrument-Design collects individual parts and boards as they are developed. Some are in use in the lab and others are concepts. It includes boards for a segmented quadrupole, a 19-pin feedthrough, a KF40 to SMA feedthrough and KiCad scripts for laying out stacked-ring ion guides.
+
+[Repository](https://github.com/bhclowers/Instrument-Design)
