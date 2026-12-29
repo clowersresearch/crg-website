@@ -1,5 +1,5 @@
 ---
-title: Ion mobility-mass spectrometry instrumentation
+title: Ion Mobility-Mass Spectrometry Instrumentation
 description: Coupling ion mobility separations to Orbitrap and ion trap mass spectrometers, and the electronics and data tools that run them.
 order: 3
 topic: ims-ms-instrumentation

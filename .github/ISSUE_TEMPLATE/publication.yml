@@ -26,10 +26,10 @@ body:
       label: Research topics
       description: Keep these labels identical to the topics in config/site.yml.
       options:
-        - label: Ion mobility and SLIM
-        - label: Gas-phase hydrogen/deuterium exchange
-        - label: Ion mobility-mass spectrometry instrumentation
-        - label: Simulation and teaching tools
+        - label: Gas-Phase Ion Mobility and SLIM
+        - label: Gas-Phase Hydrogen/Deuterium Exchange
+        - label: Ion Mobility-Mass Spectrometry Instrumentation
+        - label: Simulation and Instructional Tools
   - type: textarea
     attributes:
       label: TOC graphic

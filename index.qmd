@@ -33,7 +33,7 @@ listing:
     template-params:
       tools: false
       topics:
-        ion-mobility-slim: Ion mobility and SLIM
+        ion-mobility-slim: Gas-Phase Ion Mobility and SLIM
         gas-phase-hdx: Gas-Phase Hydrogen/Deuterium Exchange
         ims-ms-instrumentation: Ion Mobility-Mass Spectrometry Instrumentation
         simulation-teaching: Simulation and Instructional Tools

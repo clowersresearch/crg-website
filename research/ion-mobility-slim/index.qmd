@@ -1,5 +1,5 @@
 ---
-title: Ion mobility and SLIM
+title: Gas-Phase Ion Mobility and SLIM
 description: 'Traveling wave ion mobility in structures for lossless ion manipulations (SLIM): waveform design, board design and multiplexed acquisition.'
 order: 1
 topic: ion-mobility-slim
