@@ -71,6 +71,9 @@ def _image(root: Path, page: Path, rel: str, meta: dict, res: Result) -> None:
     img = meta.get("image")
     if img and not (page.parent / str(img)).is_file():
         res.errors.append(f"{rel}: image '{img}' not found next to the page")
+    for photo in _as_list(meta.get("photos")):
+        if not (page.parent / str(photo)).is_file():
+            res.errors.append(f"{rel}: photo '{photo}' not found next to the page")
 
 
 def _topics(rel: str, meta: dict, topics: dict, res: Result, required: bool) -> None:

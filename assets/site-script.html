@@ -37,6 +37,32 @@
     if (!band.querySelector(".crg-featured-item")) { band.remove(); }
   });
 
+  // 2b. Member photos that fade from one to the next. The next photo fades in
+  // on top of the current one, so the background never shows through. Pauses
+  // under the pointer; stays on the first photo if the visitor asks their
+  // device for reduced motion.
+  var calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+  document.querySelectorAll(".crg-photo-fade").forEach(function (box) {
+    var imgs = box.querySelectorAll("img");
+    var now = 0;
+    if (imgs.length < 2) { return; }
+    setInterval(function () {
+      if (calm.matches || box.matches(":hover") || document.hidden) { return; }
+      var from = imgs[now];
+      now = (now + 1) % imgs.length;
+      var to = imgs[now];
+      if (!to.complete || !to.naturalWidth) { now = (now + imgs.length - 1) % imgs.length; return; }
+      from.style.zIndex = 1;
+      to.style.position = now === 0 ? "relative" : "";
+      to.style.zIndex = 2;
+      to.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 1800, easing: "ease-in-out" }).onfinish = function () {
+        from.style.opacity = 0;
+        from.style.zIndex = 0;
+      };
+      to.style.opacity = 1;
+    }, 5000);
+  });
+
   // 3. Publication search and filters.
   var tools = document.querySelector(".crg-pub-tools");
   if (tools) {

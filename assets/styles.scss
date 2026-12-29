@@ -97,7 +97,10 @@ h1, h2, h3 { color: $wsu-black80; }
 
 // People
 .crg-person { text-align: left; }
-.crg-person img, .crg-person .crg-placeholder { width: 100%; height: 220px; object-fit: cover; }
+.crg-person img, .crg-person .crg-placeholder { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; }
+.crg-person img { display: block; }
+.crg-photo-fade { position: relative; }
+.crg-photo-fade img + img { position: absolute; inset: 0; height: 100%; opacity: 0; }
 .crg-alumni-list { columns: 2 320px; }
 .crg-alumni-list li { break-inside: avoid; margin-bottom: .5rem; }
 

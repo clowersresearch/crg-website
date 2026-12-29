@@ -1,6 +1,7 @@
 <%
 // Current members as cards. Header fields: title (name), role, start_year,
-// image, email, github, orcid, example.
+// image, email, github, orcid, example. `photos` (optional) lists two or more
+// files next to the page; the card fades between them (assets/site-script.html).
 const roleOrder = ["Principal investigator", "Postdoctoral researcher", "Graduate student", "Undergraduate researcher", "Staff", "Visiting researcher"];
 const sorted = items.slice().sort((a, b) => {
 const ra = roleOrder.indexOf(a.role), rb = roleOrder.indexOf(b.role);
@@ -12,7 +13,7 @@ return (ra === rb) ? String(a.title).localeCompare(String(b.title)) : ra - rb;
 <% for (const item of sorted) { %>
 <div class="crg-card crg-person" <%= metadataAttrs(item) %>>
 <a class="crg-card-link" href="<%- item.path %>">
-<% if (item.image) { %><img src="<%- item.image %>" alt="Photo of <%- item.title %>"><% } else { %><div class="crg-placeholder">Photo to add</div><% } %>
+<% const photos = Array.isArray(item.photos) ? item.photos : []; if (item.image && photos.length > 1) { const dir = item.image.replace(/[^\/]*$/, ""); %><div class="crg-photo-fade"><% photos.forEach((p, i) => { %><img src="<%- dir + p %>" alt="<%- i === 0 ? "Photo of " + item.title : "" %>"><% }); %></div><% } else if (item.image) { %><img src="<%- item.image %>" alt="Photo of <%- item.title %>"><% } else { %><div class="crg-placeholder">Photo to add</div><% } %>
 <div class="crg-card-body">
 <p class="crg-card-title"><%- item.title %><% if (item.example) { %><span class="crg-badge-example">example</span><% } %></p>
 <p class="crg-card-text"><%- item.role || "" %><% if (item.start_year) { %>, since <%- item.start_year %><% } %></p>
