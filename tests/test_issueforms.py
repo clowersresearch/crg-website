@@ -127,6 +127,9 @@ def remove_issue(link, reason="test", person_box=False):
 
 
 def test_remove_news_by_site_address(site):
+    page = site / "news/2026-12-06-example-news/index.qmd"
+    page.parent.mkdir(parents=True)
+    frontmatter.write(page, {"title": "Example", "date": "2026-12-06", "description": "Sample."}, "Sample.\n")
     res = issueforms.run(site, remove_issue(f"{SITE}/news/2026-12-06-example-news/"))
     assert res.problems == [] and res.changed == ["news/2026-12-06-example-news/index.qmd"]
     assert not (site / "news/2026-12-06-example-news").exists()

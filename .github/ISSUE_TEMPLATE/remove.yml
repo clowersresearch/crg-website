@@ -25,7 +25,7 @@ body:
     id: link
     attributes:
       label: Page link
-      description: Address of the page to remove, for example https://clowersresearch.github.io/crg-website/news/2026-12-07-new-hc3/
+      description: Address of the page to remove, for example https://clowersresearch.github.io/crg-website/news/2027-01-15-new-paper/
     validations:
       required: true
   - type: textarea
