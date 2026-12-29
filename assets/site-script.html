@@ -37,30 +37,50 @@
     if (!band.querySelector(".crg-featured-item")) { band.remove(); }
   });
 
-  // 2b. Member photos that fade from one to the next. The next photo fades in
-  // on top of the current one, so the background never shows through. Pauses
-  // under the pointer; stays on the first photo if the visitor asks their
-  // device for reduced motion.
+  // 2b. Extra member photos. The card shows its first photo. Pointing at the
+  // card, or reaching it with the keyboard, fades through the others; leaving
+  // fades back. On a touch screen the first tap on the photo plays them and the
+  // next tap opens the page. Nothing moves if the visitor's device asks for
+  // reduced motion. The first photo stays opaque underneath the others.
   var calm = window.matchMedia("(prefers-reduced-motion: reduce)");
   document.querySelectorAll(".crg-photo-fade").forEach(function (box) {
-    var imgs = box.querySelectorAll("img");
-    var now = 0;
-    if (imgs.length < 2) { return; }
-    setInterval(function () {
-      if (calm.matches || box.matches(":hover") || document.hidden) { return; }
-      var from = imgs[now];
-      now = (now + 1) % imgs.length;
-      var to = imgs[now];
-      if (!to.complete || !to.naturalWidth) { now = (now + imgs.length - 1) % imgs.length; return; }
-      from.style.zIndex = 1;
-      to.style.position = now === 0 ? "relative" : "";
-      to.style.zIndex = 2;
-      to.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 1800, easing: "ease-in-out" }).onfinish = function () {
-        from.style.opacity = 0;
-        from.style.zIndex = 0;
-      };
-      to.style.opacity = 1;
-    }, 5000);
+    var card = box.closest(".crg-card") || box;
+    var layers = Array.prototype.slice.call(box.querySelectorAll("img + img"));
+    var FADE = 1000, HOLD = 2200;
+    var now = 0, timer = null, tidy = null, playing = false;
+    function show(n) {
+      clearTimeout(tidy);
+      var top = layers[n - 1];
+      if (!top) { layers.forEach(function (l) { l.style.opacity = 0; }); return; }
+      layers.forEach(function (l) { l.style.zIndex = l === top ? 2 : 1; });
+      top.style.opacity = 1;
+      tidy = setTimeout(function () {
+        layers.forEach(function (l) { if (l !== top) { l.style.opacity = 0; } });
+      }, FADE);
+    }
+    function step() {
+      now = (now + 1) % (layers.length + 1);
+      show(now);
+      timer = setTimeout(step, HOLD);
+    }
+    function play() {
+      if (playing || calm.matches || !layers.length) { return; }
+      playing = true;
+      timer = setTimeout(step, 150);
+    }
+    function rest() { clearTimeout(timer); playing = false; now = 0; show(0); }
+    card.addEventListener("pointerenter", function (e) { if (e.pointerType !== "touch") { play(); } });
+    card.addEventListener("pointerleave", function (e) { if (e.pointerType !== "touch") { rest(); } });
+    card.addEventListener("focusin", function (e) { if (e.target.matches(":focus-visible")) { play(); } });
+    card.addEventListener("focusout", rest);
+    var touch = false;
+    box.addEventListener("pointerdown", function (e) { touch = e.pointerType === "touch"; });
+    box.addEventListener("click", function (e) {
+      if (touch && !playing && !calm.matches) { e.preventDefault(); play(); }
+    });
+    document.addEventListener("pointerdown", function (e) {
+      if (e.pointerType === "touch" && playing && !card.contains(e.target)) { rest(); }
+    });
   });
 
   // 3. Publication search and filters.

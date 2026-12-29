@@ -1,7 +1,7 @@
 <%
 // Current members as cards. Header fields: title (name), role, start_year,
 // image, email, github, orcid, example. `photos` (optional) lists two or more
-// files next to the page; the card fades between them (assets/site-script.html).
+// files next to the page; pointing at the card fades through them (assets/site-script.html).
 const roleOrder = ["Principal investigator", "Postdoctoral researcher", "Graduate student", "Undergraduate researcher", "Staff", "Visiting researcher"];
 const sorted = items.slice().sort((a, b) => {
 const ra = roleOrder.indexOf(a.role), rb = roleOrder.indexOf(b.role);

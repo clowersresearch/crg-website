@@ -7,8 +7,8 @@ email: brian.clowers@wsu.edu
 orcid: 0000-0002-5809-9379
 github: bhclowers
 scholar: https://scholar.google.com/citations?hl=en&user=AugbEVsAAAAJ
-image: portrait-1.jpg
-photos: [portrait-1.jpg, portrait-2.jpg, portrait-3.jpg]
+image: portrait-3.jpg
+photos: [portrait-3.jpg, portrait-2.jpg, portrait-1.jpg]
 ---
 
 Professor, Department of Chemistry, Washington State University.
