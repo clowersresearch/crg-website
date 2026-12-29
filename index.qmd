@@ -49,11 +49,11 @@ listing:
 
 [TODO: one or two sentences on the group's research, written by Brian.]
 
-[Research](research/index.qmd){.crg-btn .crg-btn-primary} [Code on GitHub](software/index.qmd){.crg-btn .crg-btn-outline}
+[Research](research/index.qmd){.crg-btn .crg-btn-primary} [`<i class="bi bi-github" aria-hidden="true"></i>`{=html}](https://github.com/bhclowers){.crg-btn-icon aria-label="Our code on GitHub" title="Our code on GitHub"}
 :::
 
 ::: {.crg-hero-image}
-![](assets/home-hero.jpg){fig-alt="Example SLIM board built at WSU"}
+![](assets/hero-slim.jpg){fig-alt="Example SLIM board built at WSU"}
 :::
 :::
 

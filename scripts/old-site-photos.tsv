@@ -1,7 +1,6 @@
 # Photos taken from the old WordPress site (clowersresearch.com/main).
 # Columns: source path under wp-content/uploads/  <TAB>  destination in this repository
 # Run scripts/fetch-old-site-photos.sh on a computer that can reach the old site.
-2023/03/Big_board-1-scaled.jpg	assets/home-hero.jpg
 2023/03/sample_SLIM_boards-1.jpg	research/ion-mobility-slim/featured.jpg
 2023/03/IMG_8145.jpg	research/gas-phase-hdx/featured.jpg
 2023/03/SLIM_ToF-1-scaled.jpg	research/ims-ms-instrumentation/featured.jpg
