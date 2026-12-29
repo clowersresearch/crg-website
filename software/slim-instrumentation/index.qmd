@@ -1,0 +1,16 @@
+---
+title: "SLIM-Instrumentation"
+description: "Design files for SLIM vacuum chambers, ion funnels, ion guides and vacuum feedthroughs."
+order: 12
+repo: bhclowers/SLIM-Instrumentation
+repo_confirmed: true
+group: hardware
+home: true
+topics: [ion-mobility-slim]
+---
+
+SLIM-Instrumentation is the design repository for the vacuum enclosures and related parts used with the group's SLIM boards. It includes a full SolidWorks chamber assembly, stacked-ring ion guides with their RF and DC coupling boards, and vacuum feedthroughs.
+
+Developed with support from NIGMS, award R01GM140129.
+
+[Repository](https://github.com/bhclowers/SLIM-Instrumentation)

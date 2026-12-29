@@ -1,0 +1,15 @@
+---
+title: "LP-IMS"
+description: "Design files for a low-pressure ion mobility spectrometer, including ion funnel boards and a rail mount."
+order: 11
+repo: bhclowers/LP-IMS
+repo_confirmed: true
+group: hardware
+topics: [ion-mobility-slim, ims-ms-instrumentation]
+---
+
+LP-IMS holds circuit board layouts for the ion funnels and spacers, SolidWorks parts and assemblies, and printable files for the rail mount that carries the drift tube.
+
+Developed with support from NIGMS, award R01GM138863.
+
+[Repository](https://github.com/bhclowers/LP-IMS)

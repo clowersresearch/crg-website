@@ -17,7 +17,8 @@
       .then(function (d) {
         var pushed = d.pushed_at ? new Date(d.pushed_at).toISOString().slice(0, 10) : "unknown";
         out.textContent = "";
-        [d.language || "Language not set", "★ " + d.stargazers_count, "Last commit " + pushed]
+        [d.language, "★ " + d.stargazers_count, "Last commit " + pushed]
+          .filter(Boolean)
           .forEach(function (t) { var s = document.createElement("span"); s.textContent = t; out.appendChild(s); });
       })
       .catch(function (err) {

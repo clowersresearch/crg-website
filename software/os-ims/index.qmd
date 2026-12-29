@@ -1,0 +1,16 @@
+---
+title: "OS-IMS"
+description: "Design files for an atmospheric pressure drift tube ion mobility spectrometer built from printed circuit boards."
+order: 10
+repo: bhclowers/OS-IMS
+repo_confirmed: true
+group: hardware
+home: true
+topics: [ion-mobility-slim]
+---
+
+OS-IMS holds the working design files for the atmospheric pressure ion mobility spectrometer used at Washington State University and Azusa Pacific University. It includes circuit board layouts for the electrodes and spacers, SolidWorks parts, assembly figures and the ion gate pulser.
+
+The [printed circuit board IMS page](../../hardware/pcb-ims/index.qmd) shows the assembly step by step.
+
+[Repository](https://github.com/bhclowers/OS-IMS)

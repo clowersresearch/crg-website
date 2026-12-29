@@ -1,9 +1,11 @@
 ---
 title: "ion_gym"
 description: "Ion simulation framework: electric field solutions for electrode geometries and ion trajectories in 2-D and 3-D, with teaching notebooks."
-order: 1
+order: 19
 repo: bhclowers/ion_gym
 repo_confirmed: true
+group: software
+home: true
 topics: [simulation-teaching, ion-mobility-slim]
 stack: Python
 ---

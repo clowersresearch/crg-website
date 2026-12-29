@@ -18,6 +18,8 @@ listing:
   template: ../../_templates/software-cards.ejs
   include:
     topics: simulation-teaching
+  exclude:
+    group: hardware
   sort: order
 image: featured.gif
 ---

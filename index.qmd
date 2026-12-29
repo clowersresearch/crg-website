@@ -16,6 +16,8 @@ listing:
   - id: repos
     contents: "software/*/index.qmd"
     template: _templates/software-cards.ejs
+    include:
+      home: true
     sort: "order"
     max-items: 4
     template-params:
@@ -62,7 +64,7 @@ We build the instruments needed to probe new questions about ions in the gas pha
 
 ::: {.crg-section}
 ::: {.crg-section-head}
-## Research areas
+## Research Areas
 [All research](research/index.qmd)
 :::
 
@@ -72,8 +74,8 @@ We build the instruments needed to probe new questions about ions in the gas pha
 
 ::: {.crg-section}
 ::: {.crg-section-head}
-## Open software
-[All software](software/index.qmd)
+## Open Hardware and Software
+[All hardware and software](software/index.qmd)
 :::
 
 ::: {#repos}
@@ -82,7 +84,7 @@ We build the instruments needed to probe new questions about ions in the gas pha
 
 ::: {.crg-section}
 ::: {.crg-section-head}
-## Recent publications
+## Recent Publications
 [Full list](publications/index.qmd)
 :::
 

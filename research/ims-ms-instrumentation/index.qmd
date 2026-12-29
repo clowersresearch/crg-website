@@ -18,6 +18,8 @@ listing:
   template: ../../_templates/software-cards.ejs
   include:
     topics: ims-ms-instrumentation
+  exclude:
+    group: hardware
   sort: order
 image: featured.jpg
 ---

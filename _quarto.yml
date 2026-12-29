@@ -39,7 +39,7 @@ website:
       - href: hardware/index.qmd
         text: Hardware
       - href: software/index.qmd
-        text: Software
+        text: Hardware and Software
       - href: people/index.qmd
         text: People
       - href: news/index.qmd
