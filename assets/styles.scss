@@ -115,3 +115,10 @@ h1, h2, h3 { color: $wsu-black80; }
 .crg-join-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
 .crg-join-card { background: #fff; border: 1px solid $wsu-black40; border-radius: $border-radius; padding: 1.25rem; }
 .crg-join-card h3 { color: $wsu-crimson; font-size: 1.1rem; margin-top: 0; }
+
+// Keep the seven menu items on one row on narrower laptops, just above the
+// width where the menu folds into a button.
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar .navbar-nav .nav-link { font-size: .92rem; padding-left: .45rem; padding-right: .45rem; white-space: nowrap; }
+  .navbar #quarto-search { max-width: 9.5rem; }
+}
