@@ -9,7 +9,7 @@ venue: Journal of the American Society for Mass Spectrometry
 volume: '36'
 page_range: 424-432
 doi: 10.1021/jasms.4c00490
-topics: []
+topics: [ion-mobility-slim, ims-ms-instrumentation]
 source: orcid
 ---
 

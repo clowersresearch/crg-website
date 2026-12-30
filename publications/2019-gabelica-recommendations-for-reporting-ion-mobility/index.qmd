@@ -41,7 +41,7 @@ venue: Mass Spectrometry Reviews
 volume: '38'
 page_range: 291-320
 doi: 10.1002/mas.21585
-topics: []
+topics: [ion-mobility-slim]
 source: orcid
 ---
 

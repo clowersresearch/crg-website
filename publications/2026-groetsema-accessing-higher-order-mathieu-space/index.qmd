@@ -12,7 +12,7 @@ venue: Journal of the American Society for Mass Spectrometry
 volume: '37'
 page_range: 238-247
 doi: 10.1021/jasms.5c00312
-topics: []
+topics: [ims-ms-instrumentation]
 source: orcid
 ---
 

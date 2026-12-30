@@ -11,7 +11,7 @@ venue: Journal of the American Society for Mass Spectrometry
 volume: '35'
 page_range: 1883-1890
 doi: 10.1021/jasms.4c00183
-topics: []
+topics: [ion-mobility-slim, gas-phase-hdx, ims-ms-instrumentation]
 source: orcid
 ---
 

@@ -116,6 +116,12 @@
       count.textContent = shown + " of " + pubs.length + " papers shown";
     }
     [q, topic, year].forEach(function (el) { el.addEventListener("input", apply); });
+    // Research pages link here with ?topic=... to show one topic.
+    var wanted = new URLSearchParams(location.search).get("topic");
+    if (wanted && Array.prototype.some.call(topic.options, function (o) { return o.value === wanted; })) {
+      topic.value = wanted;
+      apply();
+    }
     apply();
   }
 })();

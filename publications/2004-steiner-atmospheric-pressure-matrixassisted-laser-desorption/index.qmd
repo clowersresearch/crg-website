@@ -11,7 +11,7 @@ venue: Rapid Communications in Mass Spectrometry
 volume: '18'
 page_range: 882-888
 doi: 10.1002/rcm.1419
-topics: []
+topics: [ion-mobility-slim]
 source: orcid
 ---
 

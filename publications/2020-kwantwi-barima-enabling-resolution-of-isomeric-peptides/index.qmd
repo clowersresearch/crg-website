@@ -10,7 +10,7 @@ venue: International Journal for Ion Mobility Spectrometry
 volume: '23'
 page_range: 133-142
 doi: 10.1007/s12127-020-00261-4
-topics: []
+topics: [ion-mobility-slim, ims-ms-instrumentation]
 source: orcid
 ---
 

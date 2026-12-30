@@ -11,7 +11,7 @@ venue: The Journal of Physical Chemistry A
 volume: '127'
 page_range: 8849-8861
 doi: 10.1021/acs.jpca.3c04608
-topics: []
+topics: [gas-phase-hdx]
 source: orcid
 ---
 

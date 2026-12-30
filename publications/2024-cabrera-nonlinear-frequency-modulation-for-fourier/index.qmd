@@ -13,7 +13,7 @@ venue: International Journal of Mass Spectrometry
 volume: '497'
 page_range: '117197'
 doi: 10.1016/j.ijms.2024.117197
-topics: []
+topics: [ion-mobility-slim, ims-ms-instrumentation]
 source: orcid
 ---
 

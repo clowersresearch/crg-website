@@ -10,7 +10,7 @@ venue: The Journal of Physical Chemistry A
 volume: '123'
 page_range: 2957-2965
 doi: 10.1021/acs.jpca.8b11183
-topics: []
+topics: [ion-mobility-slim]
 source: orcid
 ---
 

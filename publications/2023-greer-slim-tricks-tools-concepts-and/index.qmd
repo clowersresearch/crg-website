@@ -10,7 +10,7 @@ venue: Journal of the American Society for Mass Spectrometry
 volume: '34'
 page_range: 1715-1723
 doi: 10.1021/jasms.3c00163
-topics: []
+topics: [ion-mobility-slim, simulation-teaching]
 source: orcid
 ---
 

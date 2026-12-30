@@ -14,7 +14,7 @@ venue: Journal of the American Society for Mass Spectrometry
 volume: '35'
 page_range: 1702-1712
 doi: 10.1021/jasms.4c00110
-topics: []
+topics: [ims-ms-instrumentation]
 source: orcid
 ---
 

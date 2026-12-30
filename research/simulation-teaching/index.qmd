@@ -8,6 +8,7 @@ listing:
   contents: ../../publications/*/index.qmd
   template: ../../_templates/pub-list.ejs
   page-size: 1000
+  max-items: 12
   include:
     topics: simulation-teaching
   sort: date desc
@@ -36,6 +37,8 @@ The group writes and maintains open-source software for solving electric fields 
 
 ::: {#papers}
 :::
+
+[See every paper on this topic](../../publications/index.html?topic=simulation-teaching)
 
 ## Software
 

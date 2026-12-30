@@ -10,7 +10,7 @@ venue: Analytical and Bioanalytical Chemistry
 volume: '375'
 page_range: 99-102
 doi: 10.1007/s00216-002-1622-2
-topics: []
+topics: [ion-mobility-slim]
 source: orcid
 ---
 
