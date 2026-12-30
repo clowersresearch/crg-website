@@ -9,7 +9,7 @@ venue: Talanta
 volume: '176'
 page_range: 140-150
 doi: 10.1016/j.talanta.2017.07.090
-topics: []
+topics: [ion-mobility-slim]
 source: orcid
 ---
 

@@ -11,7 +11,7 @@ venue: The Analyst
 volume: '140'
 page_range: 6862-6870
 doi: 10.1039/c5an00941c
-topics: []
+topics: [ion-mobility-slim, ims-ms-instrumentation]
 source: orcid
 ---
 

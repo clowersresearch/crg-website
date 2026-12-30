@@ -11,7 +11,7 @@ venue: International Journal for Ion Mobility Spectrometry
 volume: '14'
 page_range: '117'
 doi: 10.1007/s12127-011-0068-7
-topics: []
+topics: [ion-mobility-slim, ims-ms-instrumentation, simulation-teaching]
 source: orcid
 ---
 

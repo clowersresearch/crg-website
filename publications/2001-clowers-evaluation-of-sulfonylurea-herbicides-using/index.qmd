@@ -14,7 +14,7 @@ venue: Field Analytical Chemistry & Technology
 volume: '5'
 page_range: 302-312
 doi: 10.1002/fact.10010
-topics: []
+topics: [ion-mobility-slim]
 source: orcid
 ---
 

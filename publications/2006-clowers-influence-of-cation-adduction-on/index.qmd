@@ -9,7 +9,7 @@ venue: Journal of Mass Spectrometry
 volume: '41'
 page_range: 339-351
 doi: 10.1002/jms.994
-topics: []
+topics: [ion-mobility-slim]
 source: orcid
 ---
 

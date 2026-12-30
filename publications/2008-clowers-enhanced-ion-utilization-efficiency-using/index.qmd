@@ -13,7 +13,7 @@ venue: Analytical Chemistry
 volume: '80'
 page_range: 612-623
 doi: 10.1021/ac701648p
-topics: []
+topics: [ion-mobility-slim, ims-ms-instrumentation]
 source: orcid
 ---
 

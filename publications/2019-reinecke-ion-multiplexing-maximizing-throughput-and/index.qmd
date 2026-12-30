@@ -10,7 +10,7 @@ venue: TrAC Trends in Analytical Chemistry
 volume: '116'
 page_range: 340-345
 doi: 10.1016/j.trac.2019.03.014
-topics: []
+topics: [ion-mobility-slim]
 source: orcid
 ---
 

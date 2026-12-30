@@ -8,6 +8,7 @@ listing:
   contents: ../../publications/*/index.qmd
   template: ../../_templates/pub-list.ejs
   page-size: 1000
+  max-items: 12
   include:
     topics: ion-mobility-slim
   sort: date desc
@@ -34,6 +35,8 @@ The group builds and characterizes printed circuit board SLIM devices for travel
 
 ::: {#papers}
 :::
+
+[See every paper on this topic](../../publications/index.html?topic=ion-mobility-slim)
 
 ## Software
 

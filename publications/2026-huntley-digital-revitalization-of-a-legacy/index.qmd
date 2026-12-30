@@ -12,7 +12,7 @@ venue: Analytical Chemistry
 volume: '98'
 page_range: 20945-20954
 doi: 10.1021/acs.analchem.6c01829
-topics: []
+topics: [ims-ms-instrumentation]
 source: orcid
 ---
 

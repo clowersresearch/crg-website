@@ -15,7 +15,7 @@ venue: Rapid Communications in Mass Spectrometry
 volume: '15'
 page_range: 2221-2226
 doi: 10.1002/rcm.495
-topics: []
+topics: [ion-mobility-slim, ims-ms-instrumentation]
 source: orcid
 ---
 

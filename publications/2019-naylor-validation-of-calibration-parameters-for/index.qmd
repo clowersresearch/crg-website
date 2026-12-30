@@ -12,7 +12,7 @@ venue: Journal of the American Society for Mass Spectrometry
 volume: '30'
 page_range: 2152-2162
 doi: 10.1007/s13361-019-02289-1
-topics: []
+topics: [ion-mobility-slim]
 source: orcid
 ---
 

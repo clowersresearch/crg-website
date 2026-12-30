@@ -8,6 +8,7 @@ listing:
   contents: ../../publications/*/index.qmd
   template: ../../_templates/pub-list.ejs
   page-size: 1000
+  max-items: 12
   include:
     topics: ims-ms-instrumentation
   sort: date desc
@@ -34,6 +35,8 @@ Mobility separations are coupled to high resolution mass analyzers, including Th
 
 ::: {#papers}
 :::
+
+[See every paper on this topic](../../publications/index.html?topic=ims-ms-instrumentation)
 
 ## Software
 

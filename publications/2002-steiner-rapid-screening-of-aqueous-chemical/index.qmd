@@ -12,7 +12,7 @@ venue: Analytical Chemistry
 volume: '74'
 page_range: 4343-4352
 doi: 10.1021/ac025687f
-topics: []
+topics: [ion-mobility-slim]
 source: orcid
 ---
 

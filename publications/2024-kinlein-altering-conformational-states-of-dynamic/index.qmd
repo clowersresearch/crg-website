@@ -9,7 +9,7 @@ venue: Analytical Chemistry
 volume: '96'
 page_range: 6450-6458
 doi: 10.1021/acs.analchem.4c00692
-topics: []
+topics: [ion-mobility-slim]
 source: orcid
 ---
 

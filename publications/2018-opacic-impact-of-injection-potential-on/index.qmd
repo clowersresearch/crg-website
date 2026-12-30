@@ -11,7 +11,7 @@ venue: International Journal of Mass Spectrometry
 volume: '434'
 page_range: 1-6
 doi: 10.1016/j.ijms.2018.08.009
-topics: []
+topics: [ims-ms-instrumentation]
 source: orcid
 ---
 

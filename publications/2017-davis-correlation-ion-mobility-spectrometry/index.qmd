@@ -11,7 +11,7 @@ venue: The Analyst
 volume: '142'
 page_range: 292-301
 doi: 10.1039/c6an02249a
-topics: []
+topics: [ion-mobility-slim]
 source: orcid
 ---
 
