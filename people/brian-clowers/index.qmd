@@ -16,15 +16,16 @@ photo_zoom:   # starts close on the face, then eases back to show the seagull
 
 Professor, Department of Chemistry, Washington State University.
 
-[TODO: Brian to write a short bio.]
+Brian Clowers studies gas-phase ion chemistry using ion mobility and mass spectrometry. His recent papers cover SLIM separations, multiplexed ion mobility and hydrogen/deuterium exchange.
 
 **Previous positions**
 
 - Scientist, Pacific Northwest National Laboratory, 2008 to 2012
-- Postdoctoral fellow, 2006 to 2008 [TODO: add institution]
+- Postdoctoral fellow, Pacific Northwest National Laboratory, 2006 to 2008
+- Postdoctoral fellow, University of California, Davis, 2006
 
 **Education**
 
-- Ph.D., Washington State University [TODO: confirm year]
+- Ph.D., Washington State University, 2005
 
 [Email](mailto:brian.clowers@wsu.edu) · [ORCID](https://orcid.org/0000-0002-5809-9379) · [GitHub](https://github.com/bhclowers) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=AugbEVsAAAAJ)

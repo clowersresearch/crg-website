@@ -28,7 +28,7 @@ def test_listing_topics_must_match_config(site):
 
 
 def test_unknown_topic(site):
-    page = site / "software/tau/index.qmd"
+    page = site / "software/ion-gym/index.qmd"
     meta, b = frontmatter.read(page)
     meta["topics"] = ["astrology"]
     frontmatter.write(page, meta, b)
@@ -52,5 +52,5 @@ def test_stale_report(site):
     run("-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", "old",
         env={"GIT_COMMITTER_DATE": "2020-01-01T00:00:00", "GIT_AUTHOR_DATE": "2020-01-01T00:00:00", "PATH": "/usr/bin:/bin"})
     text, n = reports.stale(site, dt.date(2026, 12, 1), 18)
-    assert n > 0 and "`software/tau/index.qmd` last edited 2020-01-01" in text
+    assert n > 0 and "`software/ion-gym/index.qmd` last edited 2020-01-01" in text
     assert "cullen-greer" not in text  # former members are not checked
