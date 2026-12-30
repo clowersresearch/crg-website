@@ -16,9 +16,7 @@ photo_zoom:   # starts close on the face, then eases back to show the seagull
 
 Professor, Department of Chemistry, Washington State University.
 
-Brian Clowers develops ion mobility and mass spectrometry methods for studying molecules in the gas phase. The questions range from the structure of carbohydrates to how ions cluster with neutral vapors and how selective ion chemistry can help detect threats. Students in the group build instruments, design experiments and learn to analyze the data that come out of them.
-
-Before joining the WSU faculty, he spent six years at Pacific Northwest National Laboratory, first as a postdoctoral fellow and then as a scientist.
+Brian Clowers builds ion mobility and mass spectrometry instruments and uses them to study ion chemistry in the gas phase. His group's recent papers cover traveling wave separations in SLIM devices, multiplexed ion mobility, and hydrogen/deuterium exchange of ions that cluster with solvent vapor. The group shares many of its hardware designs and analysis code on GitHub.
 
 **Previous positions**
 
