@@ -31,7 +31,7 @@ Instrument designs and code shared by the group. Each card links to its GitHub r
 
 ## Hardware
 
-Photos and descriptions of the instruments are on the [Hardware](../hardware/index.qmd) page.
+Photos and descriptions of the instruments are on the [Instrumentation](../hardware/index.qmd) page.
 
 ::: {#hardware}
 :::

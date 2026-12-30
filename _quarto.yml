@@ -37,7 +37,7 @@ website:
       - href: publications/index.qmd
         text: Publications
       - href: hardware/index.qmd
-        text: Hardware
+        text: Instrumentation
       - href: software/index.qmd
         text: Hardware and Software
       - href: people/index.qmd

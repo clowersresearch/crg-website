@@ -1,5 +1,5 @@
 ---
-title: "Hardware"
+title: "Instrumentation"
 listing:
   id: hardware
   contents: "*/index.qmd"
