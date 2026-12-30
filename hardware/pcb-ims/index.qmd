@@ -16,24 +16,31 @@ Schematics, the FETPulser design and data processing code are on [GitHub](https:
 
 ## Assembly
 
-![Parts list](parts-list.png)
+The circuit boards can be ordered from a prototype board service. These are the specifications from one of the group's orders. All are two-layer FR-4 with 1 oz copper.
+
+| Board | Size | Thickness | Finish | Quantity ordered |
+|:------|:-----|:----------|:-------|-----------------:|
+| Detector (`Detector_v8`) | 4.14 × 4.14 cm | 1.2 mm | ENIG | 40 |
+| Spacer (`IMS_Spacer_Single`) | 4.2 × 4.2 cm | 1.6 mm | HASL | 420 |
+| Electrodes, V-groove (`IMS_Electrodes_R4`) | 4.7 × 8.3 cm | 1.6 mm | ENIG | 250 |
+| DC voltage divider (`CouplerR12`) | 4.8 × 10.4 cm | 1.2 mm | ENIG | 30 |
 
 ::: {layout-ncol=2}
-![Step 1](step1.jpg)
+![Step 1. Gather the parts: 0.25 in rods threaded 1/4-20 at the ends, Teflon spacers with a 1.25 in center hole, and 1.6 mm spacer and electrode boards. Rod holes are 0.275 in.](step1.jpg)
 
-![Step 2](step2.jpg)
+![Step 2. Stack the boards on the rods in the order electrode, Teflon, spacer, Teflon, electrode.](step2.jpg)
 
-![Step 3](step3.jpg)
+![Step 3. Snip the edges so the electrode tabs fit into the DC voltage divider.](step3.jpg)
 
-![Step 4](step4.jpg)
+![Step 4. Check the fit of the DC voltage divider before adding its components, leaving space where the grids go. If the boards are tightly compressed, loosen the nuts so the divider can pop on.](step4.jpg)
 :::
 
 ### Three-grid ion gate
 
 ::: {layout-ncol=3}
-![](gate1.jpg)
+![Gate assembly: three gate grids separated by two spacers.](gate1.jpg)
 
-![](gate2.jpg)
+![Gate wiring: high voltage wires to the + and − BNC terminals, with two 220 kΩ resistors.](gate2.jpg)
 
-![](gate3.jpg)
+![Solder the inner gate to the high voltage wire on + BNC, and the outer gates to the resistors.](gate3.jpg)
 :::
