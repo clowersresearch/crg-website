@@ -8,7 +8,7 @@ listing:
   date-format: iso
 ---
 
-News items are added with the "News item" issue form on GitHub.
+Papers, defenses, awards and other updates from the group.
 
 ::: {#news}
 :::
