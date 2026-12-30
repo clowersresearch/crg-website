@@ -4,7 +4,7 @@ description: Modular, low-cost drift tube ion mobility spectrometer built from p
 order: 2
 image: featured.jpg
 design_files: https://github.com/bhclowers/OS-IMS
-license: "[TODO: license of the OS-IMS repository]"
+license: "The PCB IMS design described in the HardwareX (2018) paper is shared under the CERN Open Hardware Licence v1.2."
 topics: [ion-mobility-slim]
 ---
 

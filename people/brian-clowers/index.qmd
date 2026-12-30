@@ -16,15 +16,18 @@ photo_zoom:   # starts close on the face, then eases back to show the seagull
 
 Professor, Department of Chemistry, Washington State University.
 
-[TODO: Brian to write a short bio.]
+Brian Clowers develops ion mobility and mass spectrometry methods for studying molecules in the gas phase. The questions range from the structure of carbohydrates to how ions cluster with neutral vapors and how selective ion chemistry can help detect threats. Students in the group build instruments, design experiments and learn to analyze the data that come out of them.
+
+Before joining the WSU faculty, he spent six years at Pacific Northwest National Laboratory, first as a postdoctoral fellow and then as a scientist.
 
 **Previous positions**
 
 - Scientist, Pacific Northwest National Laboratory, 2008 to 2012
-- Postdoctoral fellow, 2006 to 2008 [TODO: add institution]
+- Postdoctoral fellow, Pacific Northwest National Laboratory, 2006 to 2008
+- Postdoctoral fellow, University of California, Davis, 2006
 
 **Education**
 
-- Ph.D., Washington State University [TODO: confirm year]
+- Ph.D., Washington State University, 2005
 
 [Email](mailto:brian.clowers@wsu.edu) · [ORCID](https://orcid.org/0000-0002-5809-9379) · [GitHub](https://github.com/bhclowers) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=AugbEVsAAAAJ)
