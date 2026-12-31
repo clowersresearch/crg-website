@@ -4,6 +4,7 @@ description: "Separation science simulator for teaching chromatography and elect
 order: 25
 repo: bhclowers/drylab
 repo_confirmed: true
+unlisted: true   # shown on research pages only
 topics: [simulation-teaching]
 stack: Python
 ---

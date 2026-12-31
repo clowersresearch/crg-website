@@ -19,8 +19,6 @@ listing:
   template: ../../_templates/software-cards.ejs
   include:
     topics: gas-phase-hdx
-  exclude:
-    group: hardware
   sort: order
 image: featured.jpg
 ---

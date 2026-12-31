@@ -20,7 +20,7 @@ ROLES = ("Principal investigator", "Postdoctoral researcher", "Graduate student"
 # Header names Quarto reserves for its own use; using them breaks rendering
 # or changes behaviour without an error.
 RESERVED = {"journal": "venue", "pages": "page_range", "aliases": "name_variants", "language": "stack"}
-LISTING_PAGES = ("index.qmd", "software/index.qmd", "publications/index.qmd")
+LISTING_PAGES = ("index.qmd", "hardware/index.qmd", "software/index.qmd", "publications/index.qmd")
 REPO_RE = re.compile(r"^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$")
 URL_RE = re.compile(r"^https?://\S+$")
 
@@ -133,6 +133,11 @@ def check_software(root, page, rel, meta, topics, res):
 
 
 def check_hardware(root, page, rel, meta, topics, res):
+    if meta.get("kind") not in (None, "repository"):
+        res.errors.append(f"{rel}: 'kind' must be repository, or left out for an instrument")
+    if meta.get("kind") == "repository":  # shown with the same cards as software
+        check_software(root, page, rel, meta, topics, res)
+        return
     if not meta.get("description"):
         res.errors.append(f"{rel}: 'description' is missing")
     _topics(rel, meta, topics, res, required=False)

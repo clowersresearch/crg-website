@@ -1,23 +1,11 @@
 ---
-title: "Hardware and Software"
+title: "Software"
 listing:
-  - id: hardware
-    contents: "*/index.qmd"
-    template: ../_templates/software-cards.ejs
-    include:
-      group: hardware
-    sort: "order"
-    template-params:
-      topics:
-        ion-mobility-slim: Gas-Phase Ion Mobility and SLIM
-        gas-phase-hdx: Gas-Phase Hydrogen/Deuterium Exchange
-        ims-ms-instrumentation: Ion Mobility-Mass Spectrometry Instrumentation
-        simulation-teaching: Simulation and Instructional Tools
   - id: software
     contents: "*/index.qmd"
     template: ../_templates/software-cards.ejs
-    include:
-      group: software
+    exclude:
+      unlisted: true
     sort: "order"
     template-params:
       topics:
@@ -27,16 +15,7 @@ listing:
         simulation-teaching: Simulation and Instructional Tools
 ---
 
-Instrument designs and code shared by the group. Each card links to its GitHub repository. Stars and the date of the last commit are read live from GitHub.
-
-## Hardware
-
-Photos and descriptions of the instruments are on the [Hardware](../hardware/index.qmd) page.
-
-::: {#hardware}
-:::
-
-## Software
+Code shared by the group. Each card links to its GitHub repository. Language, stars and the date of the last commit are read live from GitHub.
 
 ::: {#software}
 :::

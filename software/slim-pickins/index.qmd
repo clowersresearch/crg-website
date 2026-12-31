@@ -4,7 +4,6 @@ description: "Interactive layout tools for planar ion guides such as SLIM, with 
 order: 20
 repo: bhclowers/SLIM-Pickins
 repo_confirmed: true
-group: software
 home: true
 topics: [ion-mobility-slim]
 ---

@@ -4,7 +4,6 @@ description: "Ion simulation framework: electric field solutions for electrode g
 order: 19
 repo: bhclowers/ion_gym
 repo_confirmed: true
-group: software
 home: true
 topics: [simulation-teaching, ion-mobility-slim]
 stack: Python

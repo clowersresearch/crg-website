@@ -4,7 +4,6 @@ description: "Browser-based viewer for mzML data: total ion current, mass spectr
 order: 23
 repo: bhclowers/peakachu
 repo_confirmed: true
-group: software
 home: true
 topics: [ims-ms-instrumentation]
 stack: Python

@@ -4,7 +4,7 @@ description: "A collection of smaller instrument designs, including a segmented 
 order: 13
 repo: bhclowers/Instrument-Design
 repo_confirmed: true
-group: hardware
+kind: repository
 topics: [ims-ms-instrumentation]
 ---
 
