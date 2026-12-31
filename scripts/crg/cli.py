@@ -63,6 +63,7 @@ def cmd_process_queue(a, root, cfg):
 CHECK = {
     "news": "Read the headline, date and summary. A featured item shows on the home page until its feature_until date.",
     "member": "Check the name, role, start year and bio, and the photo if one was attached.",
+    "alumni": "Check the name, role, end year, degree, thesis title and current position.",
     "departure": "Check the end year, degree, thesis title and next position. The person moves to Former members.",
     "publication": "Compare the title, authors, journal and year with the paper, and check the topics.",
     "toc": "Click the image file under Files changed to check it is the right graphic and is readable.",

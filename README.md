@@ -31,7 +31,7 @@ Steps 1 to 4 can only be done in the GitHub web interface.
 
 | Task | How | Who reviews |
 |---|---|---|
-| News item, new member, departure, paper | **Issues › New issue**, pick the form, submit. A pull request appears within a minute. | Brian or a maintainer merges |
+| News item, new member, former member, departure, paper | **Issues › New issue**, pick the form, submit. A pull request appears within a minute. | Brian or a maintainer merges |
 | Fix text on any page | "Edit this page" link at the bottom of the page, then propose the change | Same |
 | Paper not yet on the site | Wait for the Monday ORCID check, or add its DOI to `publications/queue.txt`, or use the paper form | Same |
 | Graphical abstract for a paper | **Add TOC graphic** link on the paper's page, then paste a screenshot (Cmd+V) into the form | Same |
@@ -50,7 +50,7 @@ Automated issues all carry the `maintenance` label and are assigned to the peopl
 
 Only issues opened by members and collaborators of the repository are turned into pull requests.
 
-All six automated forms (News item, New group member, Member departure, Add publication, Add TOC graphic, Remove an item) are handled by one workflow, **Intake**. It starts by itself when a form is submitted. To run it again for an issue, for example after fixing the issue's text, go to Actions › Intake › Run workflow and enter the issue number. The **Page correction** form has no automation: it stays an issue until someone fixes the page.
+All seven automated forms (News item, New group member, Add former member, Member departure, Add publication, Add TOC graphic, Remove an item) are handled by one workflow, **Intake**. It starts by itself when a form is submitted. To run it again for an issue, for example after fixing the issue's text, go to Actions › Intake › Run workflow and enter the issue number. The **Page correction** form has no automation: it stays an issue until someone fixes the page.
 
 The forms only work once their labels exist. After adding a new form, run Actions › Create labels.
 

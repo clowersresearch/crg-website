@@ -183,7 +183,8 @@ def check_forms(root: Path, topics: dict, res: Result) -> None:
     """Issue forms repeat the topic labels and roles; they must match the code and config."""
     import yaml
     forms = {".github/ISSUE_TEMPLATE/publication.yml": ("Research topics", sorted(topics.values())),
-             ".github/ISSUE_TEMPLATE/member.yml": ("Role", sorted(r for r in ROLES if r != "Principal investigator"))}
+             ".github/ISSUE_TEMPLATE/member.yml": ("Role", sorted(r for r in ROLES if r != "Principal investigator")),
+             ".github/ISSUE_TEMPLATE/former-member.yml": ("Role", sorted(r for r in ROLES if r != "Principal investigator"))}
     for rel, (label, expected) in forms.items():
         path = root / rel
         if not path.is_file():

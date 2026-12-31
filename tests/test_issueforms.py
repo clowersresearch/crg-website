@@ -65,6 +65,29 @@ def test_member_then_departure(site):
     assert validate.run(site, config.load(site)).errors == []
 
 
+def test_former_member_added_directly(site):
+    text = body(**{"Full name": "Ada Example", "Role": "Graduate student", "End year": "2019", "Degree earned": "Ph.D.",
+                   "Start year": "2014", "Thesis or dissertation title": "Ions: A Study", "Thesis link": "https://example.org/t",
+                   "Current position": "Scientist, Example Lab", "Short bio": "_No response_"})
+    res = issueforms.run(site, issue("intake:alumni", text))
+    assert res.problems == [] and res.changed == ["people/ada-example/index.qmd"]
+    meta, text_out = frontmatter.read(site / "people/ada-example/index.qmd")
+    assert (meta["status"], meta["degree"], meta["start_year"], meta["end_year"]) == ("alumni", "Ph.D.", 2014, 2019)
+    assert "Dissertation: [Ions: A Study](https://example.org/t)." in text_out
+    assert validate.run(site, config.load(site)).errors == []
+    again = issueforms.run(site, issue("intake:alumni", text))
+    assert again.changed == [] and "Member departure" in again.problems[0]
+
+
+def test_former_postdoc_and_bad_years(site):
+    base = {"Full name": "Grace Example", "Role": "Postdoctoral researcher", "End year": "2018", "Degree earned": "None"}
+    bad = issueforms.run(site, issue("intake:alumni", body(**base, **{"Start year": "2020"})))
+    assert bad.changed == [] and "after" in bad.problems[0]
+    res = issueforms.run(site, issue("intake:alumni", body(**base)))
+    meta, text_out = frontmatter.read(site / res.changed[0])
+    assert "degree" not in meta and "Postdoctoral researcher until 2018." in text_out
+
+
 def test_departure_unknown_person(site):
     res = issueforms.run(site, issue("intake:departure", body(Member="Nobody Here", **{"End year": "2030"})))
     assert res.changed == [] and "No person page matches" in res.problems[0]
