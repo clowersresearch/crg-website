@@ -4,7 +4,6 @@ description: "Data Analysis and Modeling Scripts: ion mobility calculators, mult
 order: 21
 repo: bhclowers/DAMS
 repo_confirmed: true
-group: software
 topics: [ion-mobility-slim, ims-ms-instrumentation]
 ---
 

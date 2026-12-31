@@ -4,7 +4,6 @@ description: "Interactive control and automation for MIPS electronics, starting 
 order: 24
 repo: bhclowers/mipster
 repo_confirmed: true
-group: software
 topics: [ims-ms-instrumentation]
 stack: Python
 ---

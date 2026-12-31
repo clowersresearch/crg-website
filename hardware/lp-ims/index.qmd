@@ -4,7 +4,7 @@ description: "Design files for a low-pressure ion mobility spectrometer, includi
 order: 11
 repo: bhclowers/LP-IMS
 repo_confirmed: true
-group: hardware
+kind: repository
 home: true
 topics: [ion-mobility-slim, ims-ms-instrumentation]
 ---

@@ -4,6 +4,7 @@ description: "Collision cross section calculator and ion mobility tutorial in a 
 order: 30
 repo: bhclowers/ccs-workbench
 repo_confirmed: false
+unlisted: true   # shown on research pages only
 topics: [simulation-teaching, ion-mobility-slim]
 stack: Python
 ---

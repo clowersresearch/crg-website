@@ -62,8 +62,8 @@ index.qmd, join.qmd      home page and Join page (_join-section.qmd is shared by
 research/<topic>/        one page per research area; folder name = topic slug
 publications/<slug>/     one folder per paper: index.qmd, plus featured.png if it has a TOC graphic
 publications/queue.txt   DOIs waiting to be added
-software/<name>/         one page per repository. `group: hardware` or `group: software` puts it on the Hardware and Software page, `home: true` on the home page
-hardware/<name>/         one page per instrument design
+software/<name>/         one page per code repository. `home: true` also shows it on the home page; `unlisted: true` keeps it off the Software page
+hardware/<name>/         one page per instrument, or per design file repository (`kind: repository`, with the same fields as software)
 people/<name>/           one page per person; status: current or alumni
 news/<date-slug>/        one page per news item
 _templates/              listing layouts
@@ -74,7 +74,7 @@ scripts/crg/             maintenance tool used by the workflows
 
 Header fields for each kind of page are documented by example in the existing pages and checked by `crg validate`. Some names are reserved by Quarto and must not be used: `journal` (use `venue`), `pages` (use `page_range`), `aliases`, `language`.
 
-Topic labels appear in `config/site.yml`, in three listing headers (`index.qmd`, `software/index.qmd`, `publications/index.qmd`) and in the publication issue form. `crg validate` fails if any copy differs from `config/site.yml`.
+Topic labels appear in `config/site.yml`, in four listing headers (`index.qmd`, `hardware/index.qmd`, `software/index.qmd`, `publications/index.qmd`) and in the publication issue form. `crg validate` fails if any copy differs from `config/site.yml`.
 
 ## Working locally
 

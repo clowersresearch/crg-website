@@ -14,7 +14,9 @@ listing:
     template: _templates/research-cards.ejs
     sort: "order"
   - id: repos
-    contents: "software/*/index.qmd"
+    contents:
+      - "hardware/*/index.qmd"
+      - "software/*/index.qmd"
     template: _templates/software-cards.ejs
     include:
       home: true
@@ -75,7 +77,7 @@ We build the instruments needed to probe new questions about ions in the gas pha
 ::: {.crg-section}
 ::: {.crg-section-head}
 ## Open Hardware and Software
-[All hardware and software](software/index.qmd)
+[[All hardware](hardware/index.qmd) · [All software](software/index.qmd)]{}
 :::
 
 ::: {#repos}

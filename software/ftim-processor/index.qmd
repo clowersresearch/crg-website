@@ -4,7 +4,6 @@ description: "Browser-based interface for processing mzML files from Fourier tra
 order: 22
 repo: bhclowers/FTIM-Processor
 repo_confirmed: true
-group: software
 topics: [ion-mobility-slim, ims-ms-instrumentation]
 ---
 
