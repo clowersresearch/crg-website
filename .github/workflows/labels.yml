@@ -19,6 +19,7 @@ jobs:
           gh label create intake --color A60F2D --description "Submitted through an issue form" --force
           gh label create intake:news --color CCCCCC --description "News item form" --force
           gh label create intake:member --color CCCCCC --description "New member form" --force
+          gh label create intake:alumni --color CCCCCC --description "Add former member form" --force
           gh label create intake:departure --color CCCCCC --description "Member departure form" --force
           gh label create intake:publication --color CCCCCC --description "Publication form" --force
           gh label create intake:toc --color CCCCCC --description "Add TOC graphic form" --force

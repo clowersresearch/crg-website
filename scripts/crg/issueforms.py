@@ -28,7 +28,7 @@ _IMG_HOSTS = ("https://github.com/user-attachments/", "https://user-images.githu
 _EXT = {b"\x89PNG": ".png", b"\xff\xd8\xff": ".jpg", b"RIFF": ".webp", b"GIF8": ".gif"}
 
 LABEL_KINDS = {"intake:news": "news", "intake:member": "member",
-               "intake:departure": "departure", "intake:publication": "publication",
+               "intake:alumni": "alumni", "intake:departure": "departure", "intake:publication": "publication",
                "intake:toc": "toc", "intake:remove": "remove"}
 
 # Sections whose entries the Remove form may delete. Research areas, section
@@ -171,6 +171,54 @@ def member(root: Path, fields: dict, token=None, get=net.get_bytes) -> Intake:
     frontmatter.write(page_dir / "index.qmd", meta, body)
     out.changed.append((page_dir / "index.qmd").relative_to(root).as_posix())
     out.title = f"New member: {name}"
+    return out
+
+
+def alumni(root: Path, fields: dict, token=None, get=net.get_bytes) -> Intake:
+    """Add someone who left before the site listed them, directly as a former member."""
+    out = Intake("alumni")
+    name = _require(fields, "Full name", out.problems)
+    role = _require(fields, "Role", out.problems)
+    end = _require(fields, "End year", out.problems)
+    start = fields.get("Start year", "").strip()
+    link = fields.get("Thesis link", "").strip()
+    if role and role not in ROLES:
+        out.problems.append(f"'Role' must be one of {list(ROLES)}, got '{role}'")
+    for label, year in (("End year", end), ("Start year", start)):
+        if year and not re.fullmatch(r"(19|20)\d\d", year):
+            out.problems.append(f"'{label}' must be a four-digit year, got '{year}'")
+    if link and not re.fullmatch(r"https?://\S+", link):
+        out.problems.append(f"'Thesis link' must be a full link starting with https://, got '{link}'")
+    if not out.problems and start and int(start) > int(end):
+        out.problems.append(f"'Start year' ({start}) is after 'End year' ({end})")
+    if out.problems:
+        return out
+    page_dir = Path(root) / "people" / frontmatter.slugify(name, 4)
+    if page_dir.exists():
+        out.problems.append(f"{page_dir.relative_to(root)} already exists. If this person is listed as a current "
+                            "member, use the Member departure form; otherwise edit that page")
+        return out
+    meta = {"title": name, "role": role, "status": "alumni", "end_year": int(end)}
+    if start:
+        meta["start_year"] = int(start)
+    degree = fields.get("Degree earned", "").strip()
+    degree = "" if degree == "None" else degree
+    thesis = fields.get("Thesis or dissertation title", "").strip()
+    position = fields.get("Current position", "").strip()
+    for key, val in (("degree", degree), ("thesis", thesis), ("thesis_link", link), ("next_position", position)):
+        if val:
+            meta[key] = val
+    body = fields.get("Short bio", "").strip()
+    if not body:
+        body = f"{degree}, Washington State University, {end}." if degree else f"{role} until {end}."
+        if thesis:
+            kind = "Dissertation" if degree == "Ph.D." else "Thesis"
+            body += f" {kind}: " + (f"[{thesis}]({link})." if link else f"{thesis}.")
+        if position:
+            body += f"\n\nCurrent position: {position}."
+    frontmatter.write(page_dir / "index.qmd", meta, body)
+    out.changed.append((page_dir / "index.qmd").relative_to(root).as_posix())
+    out.title = f"Former member: {name}"
     return out
 
 
@@ -344,7 +392,7 @@ def _topic_labels(root: Path) -> dict:
     return config.load(root)["topics"]
 
 
-HANDLERS = {"news": news, "member": member, "departure": departure, "publication": publication, "toc": toc,
+HANDLERS = {"news": news, "member": member, "alumni": alumni, "departure": departure, "publication": publication, "toc": toc,
             "remove": remove}
 
 

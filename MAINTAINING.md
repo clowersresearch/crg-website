@@ -23,6 +23,7 @@ If step 2 does not happen within five minutes, see "When something goes wrong" b
 |---|---|---|
 | News item | Awards, defenses, talks, new papers or grants | Headline, date and summary. Ticking *Feature this item* puts it on the home page until the *Feature until* date (30 days by default). |
 | New group member | Someone joining the group | Name, role, start year, bio and photo. |
+| Add former member | Someone who graduated or left before the site listed them | Name, role, end year, degree, thesis title and current position. |
 | Member departure | Someone who graduated or left | End year, degree, thesis title and next position. The person moves to Former members. Nothing is deleted. |
 | Add publication | A paper that should appear now, before the weekly ORCID check | Title, authors, journal and year against the paper, and the topics. |
 | Add TOC graphic | A graphical abstract for a paper already on the site | That the image is the right one and is readable. |
@@ -42,7 +43,7 @@ Open the paper on the website and click **Add TOC graphic** under its title. The
 Open the page on the website, copy its address from the browser, and paste it into the **Remove an item** form with a short reason.
 
 - **Papers:** the DOI is added to `publications/excluded.txt`, so the weekly ORCID check does not add the paper back. Delete that line to allow it again.
-- **People:** use **Member departure** for anyone who graduated or left. Remove a person completely only by ticking the box under *People only*. The PI's page cannot be removed this way.
+- **People:** use **Member departure** for anyone listed who graduated or left, and **Add former member** for anyone who left before the site listed them. Remove a person completely only by ticking the box under *People only*. The PI's page cannot be removed this way.
 - **Research areas, section pages, the home page and Join** cannot be removed with the form. They are part of the site's structure.
 - **Undoing a removal:** open the merged pull request and click **Revert**. That opens a new pull request that puts the files back.
 
